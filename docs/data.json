@@ -1,6 +1,1534 @@
 {
-  "updated": "2026-12-08T19:49:13.256646+00:00",
+  "updated": "2026-12-08T20:48:57.965637+00:00",
   "tokens": [
+    {
+      "source": "DexScreener",
+      "chain": "solana",
+      "address": "9Mgo8Z75s7cAfDtbhJbr2V7ibr3ProxtHVyXjT4n7U3Q",
+      "name": "?",
+      "symbol": "?",
+      "listed_at": "2026-12-08T20:52:31.073525+00:00",
+      "source_url": "https://dexscreener.com/solana/9mgo8z75s7cafdtbhjbr2v7ibr3proxthvyxjt4n7u3q",
+      "chain_label": "Solana",
+      "market": null,
+      "score": 0,
+      "notes": [
+        "Noch keine Handelsdaten"
+      ],
+      "breakthrough": false
+    },
+    {
+      "source": "DexScreener",
+      "chain": "solana",
+      "address": "5N5FqbHubQojvAK61ajYoUF6HSriVMGgPKjPwZvGxuoj",
+      "name": "CASERINHADACASA",
+      "symbol": "FAVELA",
+      "listed_at": "2026-12-08T20:52:31.073450+00:00",
+      "source_url": "https://dexscreener.com/solana/5n5fqbhubqojvak61ajyouf6hsrivmggpkjpwzvgxuoj",
+      "chain_label": "Solana",
+      "market": {
+        "price_usd": 0.0004384,
+        "liquidity_usd": 403.3,
+        "volume_24h_usd": 3339.56,
+        "marketcap_usd": 438,
+        "change_24h": 154,
+        "buys_24h": 171,
+        "sells_24h": 173,
+        "dex_url": "https://dexscreener.com/solana/9dzzjjgj8jdf73grntodjipanq3kz3ps85phxksxmu6r",
+        "pair_age_hours": 3.9,
+        "token_name": "CASERINHADACASA",
+        "token_symbol": "FAVELA"
+      },
+      "score": 15,
+      "notes": [
+        "Wenig Liquidität"
+      ],
+      "breakthrough": false
+    },
+    {
+      "source": "DexScreener",
+      "chain": "solana",
+      "address": "4yEyTEr63Xmfgpe6NergWTZvXyzxLhDmKHwukheewxKA",
+      "name": "Dog Invest",
+      "symbol": "401K9",
+      "listed_at": "2026-12-08T20:52:30.537200+00:00",
+      "source_url": "https://dexscreener.com/solana/4yeyter63xmfgpe6nergwtzvxyzxlhdmkhwukheewxka",
+      "chain_label": "Solana",
+      "market": {
+        "price_usd": 2.522e-05,
+        "liquidity_usd": 9282.67,
+        "volume_24h_usd": 54743.17,
+        "marketcap_usd": 25186,
+        "change_24h": 1.14,
+        "buys_24h": 1093,
+        "sells_24h": 887,
+        "dex_url": "https://dexscreener.com/solana/bp7bdmt9en4tp1cla4tjgckmze7dfebm9jd1nkdfvivi",
+        "pair_age_hours": 1.5,
+        "token_name": "Dog Invest",
+        "token_symbol": "401K9"
+      },
+      "score": 14,
+      "notes": [
+        "Kaufdruck 55%",
+        "Wenig Liquidität"
+      ],
+      "breakthrough": false
+    },
+    {
+      "source": "DexScreener",
+      "chain": "solana",
+      "address": "D5eLK5mWs6naKiuSujzeW3zQ5hHvnANhmixbYvArpump",
+      "name": "SPURDO",
+      "symbol": "SPURDO",
+      "listed_at": "2026-12-08T20:52:30.537197+00:00",
+      "source_url": "https://dexscreener.com/solana/d5elk5mws6nakiusujzew3zq5hhvnanhmixbyvarpump",
+      "chain_label": "Solana",
+      "market": {
+        "price_usd": 1.846e-05,
+        "liquidity_usd": 8061.98,
+        "volume_24h_usd": 250552.68,
+        "marketcap_usd": 18434,
+        "change_24h": -31.86,
+        "buys_24h": 5504,
+        "sells_24h": 4839,
+        "dex_url": "https://dexscreener.com/solana/2nvq3im1ntw5xxzhwj2ccqdmqx4mx2qkg4oz9d414kv8",
+        "pair_age_hours": 0.8,
+        "token_name": "SPURDO",
+        "token_symbol": "SPURDO"
+      },
+      "score": 19,
+      "notes": [
+        "Volumen sehr hoch im Verhältnis zur Liquidität, Vorsicht",
+        "Wenig Liquidität"
+      ],
+      "breakthrough": false
+    },
+    {
+      "source": "DexScreener",
+      "chain": "solana",
+      "address": "jEmmHvxtPyp8RxSxuXKenZH5dGqFVB3piotA84ipump",
+      "name": "Tamtry Launchpad",
+      "symbol": "Tamtry",
+      "listed_at": "2026-12-08T20:52:30.537195+00:00",
+      "source_url": "https://dexscreener.com/solana/jemmhvxtpyp8rxsxuxkenzh5dgqfvb3piota84ipump",
+      "chain_label": "Solana",
+      "market": {
+        "price_usd": 3.24e-05,
+        "liquidity_usd": 11125.99,
+        "volume_24h_usd": 305589.05,
+        "marketcap_usd": 32357,
+        "change_24h": 19.38,
+        "buys_24h": 4569,
+        "sells_24h": 3440,
+        "dex_url": "https://dexscreener.com/solana/2xfbshhsgvfddztjhbnjwi5eaqymyccsyxtgqpzltxup",
+        "pair_age_hours": 0.3,
+        "token_name": "Tamtry Launchpad",
+        "token_symbol": "Tamtry"
+      },
+      "score": 23,
+      "notes": [
+        "Kaufdruck 57%",
+        "Volumen sehr hoch im Verhältnis zur Liquidität, Vorsicht",
+        "Wenig Liquidität"
+      ],
+      "breakthrough": false
+    },
+    {
+      "source": "DexScreener",
+      "chain": "solana",
+      "address": "7SZAguuHAEDZe7aFS8QK6SmMjxR5YD7hhftB9vi2PQBX",
+      "name": "Qubix",
+      "symbol": "QUBIX",
+      "listed_at": "2026-12-08T20:52:30.537193+00:00",
+      "source_url": "https://dexscreener.com/solana/7szaguuhaedze7afs8qk6smmjxr5yd7hhftb9vi2pqbx",
+      "chain_label": "Solana",
+      "market": {
+        "price_usd": 1.689e-06,
+        "liquidity_usd": 0,
+        "volume_24h_usd": 14980.79,
+        "marketcap_usd": 1689.16,
+        "change_24h": 0.75,
+        "buys_24h": 246,
+        "sells_24h": 217,
+        "dex_url": "https://dexscreener.com/solana/t19k3ezjtknpkxzyjtz4ugvenzdmuzvdnbvlxmspexd",
+        "pair_age_hours": 0.8,
+        "token_name": "Qubix",
+        "token_symbol": "QUBIX"
+      },
+      "score": 7,
+      "notes": [],
+      "breakthrough": false
+    },
+    {
+      "source": "DexScreener",
+      "chain": "solana",
+      "address": "DZmXWwSuzxfCw7WFVT4V2WqUYeFogYnbnYKiru7JETCH",
+      "name": "sats",
+      "symbol": "SATS",
+      "listed_at": "2026-12-08T20:52:30.537190+00:00",
+      "source_url": "https://dexscreener.com/solana/dzmxwwsuzxfcw7wfvt4v2wquyefogynbnykiru7jetch",
+      "chain_label": "Solana",
+      "market": {
+        "price_usd": 0.0002585,
+        "liquidity_usd": 42375.03,
+        "volume_24h_usd": 483767.34,
+        "marketcap_usd": 258539,
+        "change_24h": 517,
+        "buys_24h": 5140,
+        "sells_24h": 3815,
+        "dex_url": "https://dexscreener.com/solana/2tudx36xs36grmvtjfs7m9kwmk3sdpqfzaptdmbnwg4q",
+        "pair_age_hours": 23.7,
+        "token_name": "sats",
+        "token_symbol": "SATS"
+      },
+      "score": 44,
+      "notes": [
+        "Kaufdruck 57%"
+      ],
+      "breakthrough": false
+    },
+    {
+      "source": "DexScreener",
+      "chain": "solana",
+      "address": "Yd2WuFb2dBiiSbtY4m5kwBpfPdzLVtQaAUPv1ThqUmB",
+      "name": "Satstats",
+      "symbol": "STATS",
+      "listed_at": "2026-12-08T20:52:30.537187+00:00",
+      "source_url": "https://dexscreener.com/solana/yd2wufb2dbiisbty4m5kwbpfpdzlvtqaaupv1thqumb",
+      "chain_label": "Solana",
+      "market": {
+        "price_usd": 2.954e-05,
+        "liquidity_usd": 11132.03,
+        "volume_24h_usd": 1894.05,
+        "marketcap_usd": 29540,
+        "change_24h": 27.72,
+        "buys_24h": 39,
+        "sells_24h": 29,
+        "dex_url": "https://dexscreener.com/solana/ad8zgd97kdpphy77wwyjeipcjbgcgny3fvap2evnw1sh",
+        "pair_age_hours": 272.4,
+        "token_name": "Satstats",
+        "token_symbol": "STATS"
+      },
+      "score": 3,
+      "notes": [
+        "Wenig Liquidität"
+      ],
+      "breakthrough": false
+    },
+    {
+      "source": "DexScreener",
+      "chain": "solana",
+      "address": "FB8FFXxjiuyniZxw5mzedhu3GwZJsqHM3Looy3dkpump",
+      "name": "Angel Tree",
+      "symbol": "GIFTS",
+      "listed_at": "2026-12-08T20:52:30.537184+00:00",
+      "source_url": "https://dexscreener.com/solana/fb8ffxxjiuynizxw5mzedhu3gwzjsqhm3looy3dkpump",
+      "chain_label": "Solana",
+      "market": {
+        "price_usd": 1.156e-05,
+        "liquidity_usd": 6039.74,
+        "volume_24h_usd": 139113.84,
+        "marketcap_usd": 11552,
+        "change_24h": -56.1,
+        "buys_24h": 2056,
+        "sells_24h": 2041,
+        "dex_url": "https://dexscreener.com/solana/har6bhkbhekgeabbkl6xvpmtuifs3subnze822zrtfgk",
+        "pair_age_hours": 0.7,
+        "token_name": "Angel Tree",
+        "token_symbol": "GIFTS"
+      },
+      "score": 11,
+      "notes": [
+        "Volumen sehr hoch im Verhältnis zur Liquidität, Vorsicht",
+        "Starker Preiseinbruch",
+        "Wenig Liquidität"
+      ],
+      "breakthrough": false
+    },
+    {
+      "source": "DexScreener",
+      "chain": "solana",
+      "address": "6iMWzS4Ps16J6VikY4bFUn1dYJuShUR4N4k9758vgQBu",
+      "name": "?",
+      "symbol": "?",
+      "listed_at": "2026-12-08T20:52:30.537180+00:00",
+      "source_url": "https://dexscreener.com/solana/6imwzs4ps16j6viky4bfun1dyjushur4n4k9758vgqbu",
+      "chain_label": "Solana",
+      "market": null,
+      "score": 0,
+      "notes": [
+        "Noch keine Handelsdaten"
+      ],
+      "breakthrough": false
+    },
+    {
+      "source": "DexScreener",
+      "chain": "solana",
+      "address": "AMp8jfBW5pMyYSe3ya5TbkcjeBtkcKS1rzK889Mupump",
+      "name": "?",
+      "symbol": "?",
+      "listed_at": "2026-12-08T20:52:30.537166+00:00",
+      "source_url": "https://dexscreener.com/solana/amp8jfbw5pmyyse3ya5tbkcjebtkcks1rzk889mupump",
+      "chain_label": "Solana",
+      "market": null,
+      "score": 0,
+      "notes": [
+        "Noch keine Handelsdaten"
+      ],
+      "breakthrough": false
+    },
+    {
+      "source": "BNB Meme",
+      "chain": "bsc",
+      "address": "0xa83e8cfef09093b7adbfa1928b9df8a88acd0662",
+      "name": "PQSP",
+      "symbol": "PQSP",
+      "listed_at": "2026-12-08T20:49:58Z",
+      "source_url": "https://dexscreener.com/bsc/0xa83e8cfef09093b7adbfa1928b9df8a88acd0662",
+      "chain_label": "BNB Chain",
+      "market": {
+        "price_usd": 1.366e-05,
+        "liquidity_usd": 122247.97,
+        "volume_24h_usd": 2976.96,
+        "marketcap_usd": 64244,
+        "change_24h": 8.29,
+        "buys_24h": 6,
+        "sells_24h": 0,
+        "dex_url": "https://dexscreener.com/bsc/0xb0fe8ed1bfcdfa0708f1d6c4b9f22ee18f105750",
+        "pair_age_hours": 0.1,
+        "token_name": "PQSP",
+        "token_symbol": "PQSP"
+      },
+      "score": 16,
+      "notes": [],
+      "breakthrough": false
+    },
+    {
+      "source": "BNB Meme",
+      "chain": "bsc",
+      "address": "0x4b2fab12086a40cd5e783ce65036517f3735ffff",
+      "name": "Asian Lives Matter",
+      "symbol": "ALM",
+      "listed_at": "2026-12-08T20:49:06Z",
+      "source_url": "https://dexscreener.com/bsc/0x4b2fab12086a40cd5e783ce65036517f3735ffff",
+      "chain_label": "BNB Chain",
+      "market": {
+        "price_usd": 6.155e-05,
+        "liquidity_usd": 11705.64,
+        "volume_24h_usd": 15460.52,
+        "marketcap_usd": 12803,
+        "change_24h": 346,
+        "buys_24h": 88,
+        "sells_24h": 70,
+        "dex_url": "https://dexscreener.com/bsc/0xf8e0cd2a159a3a58a827f4f17f4937c14545b31c",
+        "pair_age_hours": 0.1,
+        "token_name": "Asian Lives Matter",
+        "token_symbol": "ALM"
+      },
+      "score": 18,
+      "notes": [
+        "Kaufdruck 56%",
+        "Wenig Liquidität"
+      ],
+      "breakthrough": false
+    },
+    {
+      "source": "Pump.fun",
+      "chain": "solana",
+      "address": "fCjwk9aqGwYyJSpjJK3griY15gdXsVzWo7jgUypLZ4K",
+      "name": "Justice for Liang Jie Cai",
+      "symbol": "LIANG",
+      "listed_at": "2026-12-08T20:48:41Z",
+      "source_url": "https://pump.fun/coin/fCjwk9aqGwYyJSpjJK3griY15gdXsVzWo7jgUypLZ4K",
+      "chain_label": "Solana",
+      "market": null,
+      "score": 0,
+      "notes": [
+        "Noch keine Handelsdaten"
+      ],
+      "breakthrough": false
+    },
+    {
+      "source": "Pump.fun",
+      "chain": "solana",
+      "address": "ECf2W3GjdRTufaJcRFmNVPMfDPa5pR1Nb1eFeb5bpump",
+      "name": "WOOLWORTHS CRAB",
+      "symbol": "WOOLCRAB",
+      "listed_at": "2026-12-08T20:48:31Z",
+      "source_url": "https://pump.fun/coin/ECf2W3GjdRTufaJcRFmNVPMfDPa5pR1Nb1eFeb5bpump",
+      "chain_label": "Solana",
+      "market": null,
+      "score": 0,
+      "notes": [
+        "Noch keine Handelsdaten"
+      ],
+      "breakthrough": false
+    },
+    {
+      "source": "BNB Meme",
+      "chain": "bsc",
+      "address": "0x02fed300cab9225b7528d8f7fb943f0568d4c302",
+      "name": "FUN",
+      "symbol": "FUN",
+      "listed_at": "2026-12-08T20:46:08Z",
+      "source_url": "https://dexscreener.com/bsc/0x02fed300cab9225b7528d8f7fb943f0568d4c302",
+      "chain_label": "BNB Chain",
+      "market": {
+        "price_usd": 7.461e-06,
+        "liquidity_usd": 24681.53,
+        "volume_24h_usd": 2140.76,
+        "marketcap_usd": 14924,
+        "change_24h": 45.12,
+        "buys_24h": 30,
+        "sells_24h": 0,
+        "dex_url": "https://dexscreener.com/bsc/0x1aa85904b46a0b8241213322d7d62662b2901d7a",
+        "pair_age_hours": 0.1,
+        "token_name": "FUN",
+        "token_symbol": "FUN"
+      },
+      "score": 5,
+      "notes": [
+        "Wenig Liquidität"
+      ],
+      "breakthrough": false
+    },
+    {
+      "source": "BNB Meme",
+      "chain": "bsc",
+      "address": "0xba8f44b7af99bb4b1330c734e2b11c2b02ecffb6",
+      "name": "Fluffy Mouse",
+      "symbol": "FLUFFMOUSE",
+      "listed_at": "2026-12-08T20:46:00Z",
+      "source_url": "https://dexscreener.com/bsc/0xba8f44b7af99bb4b1330c734e2b11c2b02ecffb6",
+      "chain_label": "BNB Chain",
+      "market": {
+        "price_usd": 1.002e-06,
+        "liquidity_usd": 769.3,
+        "volume_24h_usd": 310.82,
+        "marketcap_usd": 1002,
+        "change_24h": 538,
+        "buys_24h": 57,
+        "sells_24h": 7,
+        "dex_url": "https://dexscreener.com/bsc/0x7386d8b8ac28ed19c733adc3d4f63eb4f2c0282e",
+        "pair_age_hours": 0.1,
+        "token_name": "Fluffy Mouse",
+        "token_symbol": "FLUFFMOUSE"
+      },
+      "score": 10,
+      "notes": [
+        "Wenig Liquidität"
+      ],
+      "breakthrough": false
+    },
+    {
+      "source": "BNB Meme",
+      "chain": "bsc",
+      "address": "0xfe349a557f3e996a357d233fef48facc44de473f",
+      "name": "PearlX",
+      "symbol": "PRX",
+      "listed_at": "2026-12-08T20:45:16Z",
+      "source_url": "https://dexscreener.com/bsc/0xfe349a557f3e996a357d233fef48facc44de473f",
+      "chain_label": "BNB Chain",
+      "market": {
+        "price_usd": 4.764e-06,
+        "liquidity_usd": 8118.9,
+        "volume_24h_usd": 1044.61,
+        "marketcap_usd": 4765,
+        "change_24h": 37.79,
+        "buys_24h": 17,
+        "sells_24h": 7,
+        "dex_url": "https://dexscreener.com/bsc/0x49b3a05ba39fe9f0d0613742d9b1c2487210a141",
+        "pair_age_hours": 0.1,
+        "token_name": "PearlX",
+        "token_symbol": "PRX"
+      },
+      "score": 4,
+      "notes": [
+        "Wenig Liquidität"
+      ],
+      "breakthrough": false
+    },
+    {
+      "source": "BNB Meme",
+      "chain": "bsc",
+      "address": "0xdd20b7d51a6f47e279435531706c457208e5f762",
+      "name": "本命年大佬",
+      "symbol": "本命年大",
+      "listed_at": "2026-12-08T20:45:11Z",
+      "source_url": "https://dexscreener.com/bsc/0xdd20b7d51a6f47e279435531706c457208e5f762",
+      "chain_label": "BNB Chain",
+      "market": {
+        "price_usd": 9.482e-05,
+        "liquidity_usd": 22950.88,
+        "volume_24h_usd": 23403.38,
+        "marketcap_usd": 18965,
+        "change_24h": 169,
+        "buys_24h": 69,
+        "sells_24h": 40,
+        "dex_url": "https://dexscreener.com/bsc/0xef765afc342559551f27e1e2e45b5ad44760ff16",
+        "pair_age_hours": 0.1,
+        "token_name": "本命年大佬",
+        "token_symbol": "本命年大"
+      },
+      "score": 22,
+      "notes": [
+        "Kaufdruck 63%",
+        "Wenig Liquidität"
+      ],
+      "breakthrough": false
+    },
+    {
+      "source": "BNB Meme",
+      "chain": "bsc",
+      "address": "0x78c207d022356e0d5e2201880d4bad6f22f57777",
+      "name": "Universal Epic Income",
+      "symbol": "UEI",
+      "listed_at": "2026-12-08T20:44:35Z",
+      "source_url": "https://dexscreener.com/bsc/0x78c207d022356e0d5e2201880d4bad6f22f57777",
+      "chain_label": "BNB Chain",
+      "market": {
+        "price_usd": 0.0001253,
+        "liquidity_usd": 28209.05,
+        "volume_24h_usd": 27849.6,
+        "marketcap_usd": 26068,
+        "change_24h": 217,
+        "buys_24h": 125,
+        "sells_24h": 99,
+        "dex_url": "https://dexscreener.com/bsc/0xeb5d41e82e2b897a9c54e0a2a3ddc9a0cc8575b6",
+        "pair_age_hours": 0.1,
+        "token_name": "Universal Epic Income",
+        "token_symbol": "UEI"
+      },
+      "score": 25,
+      "notes": [
+        "Kaufdruck 56%"
+      ],
+      "breakthrough": false
+    },
+    {
+      "source": "BNB Meme",
+      "chain": "bsc",
+      "address": "0x680f4a987d8000d2d3155af9c0f5c4c949d47777",
+      "name": "VERT",
+      "symbol": "VERT",
+      "listed_at": "2026-12-08T20:44:04Z",
+      "source_url": "https://dexscreener.com/bsc/0x680f4a987d8000d2d3155af9c0f5c4c949d47777",
+      "chain_label": "BNB Chain",
+      "market": {
+        "price_usd": 5.843e-05,
+        "liquidity_usd": 11398.33,
+        "volume_24h_usd": 12371.07,
+        "marketcap_usd": 12155,
+        "change_24h": 323,
+        "buys_24h": 128,
+        "sells_24h": 103,
+        "dex_url": "https://dexscreener.com/bsc/0x5d9e3bf6d0dc35449d4df671482f91c417ea737c",
+        "pair_age_hours": 0.2,
+        "token_name": "VERT",
+        "token_symbol": "VERT"
+      },
+      "score": 18,
+      "notes": [
+        "Kaufdruck 55%",
+        "Wenig Liquidität"
+      ],
+      "breakthrough": false
+    },
+    {
+      "source": "BNB Meme",
+      "chain": "bsc",
+      "address": "0x085c031077db408f1aac0d3a209f214f13bc7777",
+      "name": "Universal Epic Income",
+      "symbol": "UEI",
+      "listed_at": "2026-12-08T20:43:54Z",
+      "source_url": "https://dexscreener.com/bsc/0x085c031077db408f1aac0d3a209f214f13bc7777",
+      "chain_label": "BNB Chain",
+      "market": {
+        "price_usd": 4.546e-10,
+        "liquidity_usd": 0.04,
+        "volume_24h_usd": 17516.82,
+        "marketcap_usd": 0,
+        "change_24h": -100,
+        "buys_24h": 99,
+        "sells_24h": 82,
+        "dex_url": "https://dexscreener.com/bsc/0x3ed6c78c1881871d26d90e60a1693d91b6c9c7a5",
+        "pair_age_hours": 0.2,
+        "token_name": "Universal Epic Income",
+        "token_symbol": "UEI"
+      },
+      "score": 7,
+      "notes": [
+        "Volumen sehr hoch im Verhältnis zur Liquidität, Vorsicht",
+        "Starker Preiseinbruch",
+        "Wenig Liquidität"
+      ],
+      "breakthrough": false
+    },
+    {
+      "source": "BNB Meme",
+      "chain": "bsc",
+      "address": "0x5506bd6ea023b89851e16f34bedba46475717777",
+      "name": "Universal Epic Income",
+      "symbol": "UEI",
+      "listed_at": "2026-12-08T20:41:06Z",
+      "source_url": "https://dexscreener.com/bsc/0x5506bd6ea023b89851e16f34bedba46475717777",
+      "chain_label": "BNB Chain",
+      "market": {
+        "price_usd": 3.493e-10,
+        "liquidity_usd": 0.02,
+        "volume_24h_usd": 16612.55,
+        "marketcap_usd": 0,
+        "change_24h": -100,
+        "buys_24h": 75,
+        "sells_24h": 65,
+        "dex_url": "https://dexscreener.com/bsc/0xff83d5ef1a1b908a9bd67f0c46fa0904d94dca61",
+        "pair_age_hours": 0.2,
+        "token_name": "Universal Epic Income",
+        "token_symbol": "UEI"
+      },
+      "score": 7,
+      "notes": [
+        "Volumen sehr hoch im Verhältnis zur Liquidität, Vorsicht",
+        "Starker Preiseinbruch",
+        "Wenig Liquidität"
+      ],
+      "breakthrough": false
+    },
+    {
+      "source": "BNB Meme",
+      "chain": "bsc",
+      "address": "0xd6461d70ff04daf21273b87fa1a531a2f7323829",
+      "name": "NIKE",
+      "symbol": "NIKE",
+      "listed_at": "2026-12-08T20:39:34Z",
+      "source_url": "https://dexscreener.com/bsc/0xd6461d70ff04daf21273b87fa1a531a2f7323829",
+      "chain_label": "BNB Chain",
+      "market": {
+        "price_usd": 6.377e-05,
+        "liquidity_usd": 10896.33,
+        "volume_24h_usd": 1821.6,
+        "marketcap_usd": 6378,
+        "change_24h": 32.85,
+        "buys_24h": 18,
+        "sells_24h": 14,
+        "dex_url": "https://dexscreener.com/bsc/0xacb2b7e05ce96eb08cd5e30dba363d6180604c35",
+        "pair_age_hours": 0.2,
+        "token_name": "NIKE",
+        "token_symbol": "NIKE"
+      },
+      "score": 3,
+      "notes": [
+        "Wenig Liquidität"
+      ],
+      "breakthrough": false
+    },
+    {
+      "source": "BNB Meme",
+      "chain": "bsc",
+      "address": "0x112d95ac10e8eb0eb3b27a4b55474aaa8c8a5ce7",
+      "name": "LightningMM BSC Standard A1",
+      "symbol": "LMSBSC",
+      "listed_at": "2026-12-08T20:39:15Z",
+      "source_url": "https://dexscreener.com/bsc/0x112d95ac10e8eb0eb3b27a4b55474aaa8c8a5ce7",
+      "chain_label": "BNB Chain",
+      "market": {
+        "price_usd": 4.049,
+        "liquidity_usd": 0,
+        "volume_24h_usd": 0,
+        "marketcap_usd": 4049042,
+        "change_24h": 39693480,
+        "buys_24h": 4,
+        "sells_24h": 2,
+        "dex_url": "https://dexscreener.com/bsc/0xfb33785abd6143f3069ba2e0948040f1aad35dec",
+        "pair_age_hours": 0.2,
+        "token_name": "LightningMM BSC Standard A1",
+        "token_symbol": "LMSBSC"
+      },
+      "score": 20,
+      "notes": [],
+      "breakthrough": false
+    },
+    {
+      "source": "BNB Meme",
+      "chain": "bsc",
+      "address": "0x0ae8edfbfba80e13370b3d783e3da3341a5f7777",
+      "name": "Universal Epic Income",
+      "symbol": "UEI",
+      "listed_at": "2026-12-08T20:39:13Z",
+      "source_url": "https://dexscreener.com/bsc/0x0ae8edfbfba80e13370b3d783e3da3341a5f7777",
+      "chain_label": "BNB Chain",
+      "market": {
+        "price_usd": 4.417e-10,
+        "liquidity_usd": 0.04,
+        "volume_24h_usd": 15374.43,
+        "marketcap_usd": 0,
+        "change_24h": -100,
+        "buys_24h": 90,
+        "sells_24h": 75,
+        "dex_url": "https://dexscreener.com/bsc/0x540f0553675337beb6645c8292b0c7b089b3e2bf",
+        "pair_age_hours": 0.2,
+        "token_name": "Universal Epic Income",
+        "token_symbol": "UEI"
+      },
+      "score": 7,
+      "notes": [
+        "Volumen sehr hoch im Verhältnis zur Liquidität, Vorsicht",
+        "Starker Preiseinbruch",
+        "Wenig Liquidität"
+      ],
+      "breakthrough": false
+    },
+    {
+      "source": "BNB Meme",
+      "chain": "bsc",
+      "address": "0x00dadb4f13a794ff9f72f2bba50e9c8627771777",
+      "name": "National Jacky Liang Day",
+      "symbol": "1212",
+      "listed_at": "2026-12-08T20:38:53Z",
+      "source_url": "https://dexscreener.com/bsc/0x00dadb4f13a794ff9f72f2bba50e9c8627771777",
+      "chain_label": "BNB Chain",
+      "market": {
+        "price_usd": 2.758e-10,
+        "liquidity_usd": 0.02,
+        "volume_24h_usd": 14251.57,
+        "marketcap_usd": 0,
+        "change_24h": -100,
+        "buys_24h": 113,
+        "sells_24h": 98,
+        "dex_url": "https://dexscreener.com/bsc/0xd1e7397e0e7463e92de6d156c766bb1680c67ebf",
+        "pair_age_hours": 0.2,
+        "token_name": "National Jacky Liang Day",
+        "token_symbol": "1212"
+      },
+      "score": 7,
+      "notes": [
+        "Volumen sehr hoch im Verhältnis zur Liquidität, Vorsicht",
+        "Starker Preiseinbruch",
+        "Wenig Liquidität"
+      ],
+      "breakthrough": false
+    },
+    {
+      "source": "BNB Meme",
+      "chain": "bsc",
+      "address": "0xb0fe644fcf7894fcb42f3a6638b135deaa2522cf",
+      "name": "ZKNoir",
+      "symbol": "ZKN",
+      "listed_at": "2026-12-08T20:36:39Z",
+      "source_url": "https://dexscreener.com/bsc/0xb0fe644fcf7894fcb42f3a6638b135deaa2522cf",
+      "chain_label": "BNB Chain",
+      "market": {
+        "price_usd": 0.0004627,
+        "liquidity_usd": 7050.55,
+        "volume_24h_usd": 1461.13,
+        "marketcap_usd": 4627,
+        "change_24h": 66.58,
+        "buys_24h": 18,
+        "sells_24h": 5,
+        "dex_url": "https://dexscreener.com/bsc/0xed7969eeae8665e7e8da5761c2c4362102428793",
+        "pair_age_hours": 0.3,
+        "token_name": "ZKNoir ",
+        "token_symbol": "ZKN"
+      },
+      "score": 7,
+      "notes": [
+        "Wenig Liquidität"
+      ],
+      "breakthrough": false
+    },
+    {
+      "source": "BNB Meme",
+      "chain": "bsc",
+      "address": "0x70033a2705ef9e32775cd3987d10c6125cc36618",
+      "name": "iShares MSCI Indonesia ETF (Derivatives)",
+      "symbol": "EIDO",
+      "listed_at": "2026-12-08T20:36:21Z",
+      "source_url": "https://dexscreener.com/bsc/0x70033a2705ef9e32775cd3987d10c6125cc36618",
+      "chain_label": "BNB Chain",
+      "market": {
+        "price_usd": 6.674e-17,
+        "liquidity_usd": 0.1,
+        "volume_24h_usd": 15662.25,
+        "marketcap_usd": 0,
+        "change_24h": -100,
+        "buys_24h": 29,
+        "sells_24h": 4,
+        "dex_url": "https://dexscreener.com/bsc/0xaf92c28b36e951f7864c95eec5d3acef94d92ee6",
+        "pair_age_hours": 0.3,
+        "token_name": "iShares MSCI Indonesia ETF (Derivatives)",
+        "token_symbol": "EIDO"
+      },
+      "score": 0,
+      "notes": [
+        "Volumen sehr hoch im Verhältnis zur Liquidität, Vorsicht",
+        "Starker Preiseinbruch",
+        "Wenig Liquidität"
+      ],
+      "breakthrough": false
+    },
+    {
+      "source": "BNB Meme",
+      "chain": "bsc",
+      "address": "0x85fbcfff89e6f20a9996f25b392dba204778821e",
+      "name": "MEME",
+      "symbol": "MEME",
+      "listed_at": "2026-12-08T20:35:43Z",
+      "source_url": "https://dexscreener.com/bsc/0x85fbcfff89e6f20a9996f25b392dba204778821e",
+      "chain_label": "BNB Chain",
+      "market": {
+        "price_usd": 2.132e-12,
+        "liquidity_usd": 0,
+        "volume_24h_usd": 4003.88,
+        "marketcap_usd": 0,
+        "change_24h": -100,
+        "buys_24h": 46,
+        "sells_24h": 2,
+        "dex_url": "https://dexscreener.com/bsc/0xb1c4dd2cd7c17352234809c7eb3b239ccc305c09",
+        "pair_age_hours": 0.3,
+        "token_name": "MEME",
+        "token_symbol": "MEME"
+      },
+      "score": 0,
+      "notes": [
+        "Starker Preiseinbruch"
+      ],
+      "breakthrough": false
+    },
+    {
+      "source": "BNB Meme",
+      "chain": "bsc",
+      "address": "0x1d42dccd4f991b7bbbcd8c71b2569df79e59cf2e",
+      "name": "Fluffy Whale",
+      "symbol": "FLUFFWHALE",
+      "listed_at": "2026-12-08T20:35:29Z",
+      "source_url": "https://dexscreener.com/bsc/0x1d42dccd4f991b7bbbcd8c71b2569df79e59cf2e",
+      "chain_label": "BNB Chain",
+      "market": {
+        "price_usd": 4.141e-09,
+        "liquidity_usd": 0.02,
+        "volume_24h_usd": 298.64,
+        "marketcap_usd": 4,
+        "change_24h": -97.37,
+        "buys_24h": 60,
+        "sells_24h": 10,
+        "dex_url": "https://dexscreener.com/bsc/0x34ccc1508f3ee6a4b62c95e4cd863cba82a8dc33",
+        "pair_age_hours": 0.3,
+        "token_name": "Fluffy Whale",
+        "token_symbol": "FLUFFWHALE"
+      },
+      "score": 0,
+      "notes": [
+        "Volumen sehr hoch im Verhältnis zur Liquidität, Vorsicht",
+        "Starker Preiseinbruch",
+        "Wenig Liquidität"
+      ],
+      "breakthrough": false
+    },
+    {
+      "source": "BNB Meme",
+      "chain": "bsc",
+      "address": "0xb742852349fdb3d5353c4ab6e55a5ee449430172",
+      "name": "Rakuten Kino Network and Streaming",
+      "symbol": "RKNS",
+      "listed_at": "2026-12-08T20:34:44Z",
+      "source_url": "https://dexscreener.com/bsc/0xb742852349fdb3d5353c4ab6e55a5ee449430172",
+      "chain_label": "BNB Chain",
+      "market": {
+        "price_usd": 8.188e-07,
+        "liquidity_usd": 14823.84,
+        "volume_24h_usd": 927.07,
+        "marketcap_usd": 8189,
+        "change_24h": 16.37,
+        "buys_24h": 11,
+        "sells_24h": 3,
+        "dex_url": "https://dexscreener.com/bsc/0xa073861b2281956b517f47ef67544bff0c81c0e4",
+        "pair_age_hours": 0.3,
+        "token_name": "Rakuten Kino Network and Streaming",
+        "token_symbol": "RKNS"
+      },
+      "score": 2,
+      "notes": [
+        "Wenig Liquidität"
+      ],
+      "breakthrough": false
+    },
+    {
+      "source": "BNB Meme",
+      "chain": "bsc",
+      "address": "0x3f2be76692a190c0bd4cbab9b75a4c64effbccaf",
+      "name": "SQUARE COIN",
+      "symbol": "SQUARE",
+      "listed_at": "2026-12-08T20:33:42Z",
+      "source_url": "https://dexscreener.com/bsc/0x3f2be76692a190c0bd4cbab9b75a4c64effbccaf",
+      "chain_label": "BNB Chain",
+      "market": {
+        "price_usd": 8.739e-06,
+        "liquidity_usd": 1771.32,
+        "volume_24h_usd": 980.4,
+        "marketcap_usd": 8740,
+        "change_24h": 223,
+        "buys_24h": 24,
+        "sells_24h": 9,
+        "dex_url": "https://dexscreener.com/bsc/0xc587e735559925f7cecc0341cc7e91fb40c3e1cc",
+        "pair_age_hours": 0.3,
+        "token_name": "SQUARE COIN",
+        "token_symbol": "SQUARE"
+      },
+      "score": 10,
+      "notes": [
+        "Wenig Liquidität"
+      ],
+      "breakthrough": false
+    },
+    {
+      "source": "BNB Meme",
+      "chain": "bsc",
+      "address": "0x81d1d71a5924054b269857c2beae30bbc79a29ea",
+      "name": "小蚂蚁",
+      "symbol": "小蚂蚁",
+      "listed_at": "2026-12-08T20:33:35Z",
+      "source_url": "https://dexscreener.com/bsc/0x81d1d71a5924054b269857c2beae30bbc79a29ea",
+      "chain_label": "BNB Chain",
+      "market": {
+        "price_usd": 1.236e-12,
+        "liquidity_usd": 0,
+        "volume_24h_usd": 16104.63,
+        "marketcap_usd": 0,
+        "change_24h": -100,
+        "buys_24h": 38,
+        "sells_24h": 1,
+        "dex_url": "https://dexscreener.com/bsc/0xc4f80b50e669a2680ca5086e1e4d8b09cc741707",
+        "pair_age_hours": 0.3,
+        "token_name": "小蚂蚁",
+        "token_symbol": "小蚂蚁"
+      },
+      "score": 0,
+      "notes": [
+        "Starker Preiseinbruch"
+      ],
+      "breakthrough": false
+    },
+    {
+      "source": "BNB Meme",
+      "chain": "bsc",
+      "address": "0x8dc7ca96e1ec647e8998e8fa688596548b4c7777",
+      "name": "z0",
+      "symbol": "z0",
+      "listed_at": "2026-12-08T20:33:10Z",
+      "source_url": "https://dexscreener.com/bsc/0x8dc7ca96e1ec647e8998e8fa688596548b4c7777",
+      "chain_label": "BNB Chain",
+      "market": {
+        "price_usd": 4.023e-10,
+        "liquidity_usd": 0.03,
+        "volume_24h_usd": 12878.26,
+        "marketcap_usd": 0,
+        "change_24h": -100,
+        "buys_24h": 138,
+        "sells_24h": 111,
+        "dex_url": "https://dexscreener.com/bsc/0xae8dc32d2ac8828db90c9ab8079e08ebb9ef0027",
+        "pair_age_hours": 0.3,
+        "token_name": "z0",
+        "token_symbol": "z0"
+      },
+      "score": 8,
+      "notes": [
+        "Kaufdruck 55%",
+        "Volumen sehr hoch im Verhältnis zur Liquidität, Vorsicht",
+        "Starker Preiseinbruch",
+        "Wenig Liquidität"
+      ],
+      "breakthrough": false
+    },
+    {
+      "source": "BNB Meme",
+      "chain": "bsc",
+      "address": "0x8312f04857268116840b7b37cb183a53c0896600",
+      "name": "V4COIN",
+      "symbol": "V4COIN",
+      "listed_at": "2026-12-08T20:31:27Z",
+      "source_url": "https://dexscreener.com/bsc/0x8312f04857268116840b7b37cb183a53c0896600",
+      "chain_label": "BNB Chain",
+      "market": {
+        "price_usd": 4.413e-13,
+        "liquidity_usd": 0,
+        "volume_24h_usd": 3001.38,
+        "marketcap_usd": 0,
+        "change_24h": -100,
+        "buys_24h": 44,
+        "sells_24h": 1,
+        "dex_url": "https://dexscreener.com/bsc/0x95a479c6c1c5092d5511ccef098503cde1c948c7",
+        "pair_age_hours": 0.4,
+        "token_name": "V4COIN",
+        "token_symbol": "V4COIN"
+      },
+      "score": 0,
+      "notes": [
+        "Starker Preiseinbruch"
+      ],
+      "breakthrough": false
+    },
+    {
+      "source": "BNB Meme",
+      "chain": "bsc",
+      "address": "0x02c044af65eadc849c752648789981b5674cc08b",
+      "name": "UNIVERSE (universe.meme)",
+      "symbol": "UNIVERSE",
+      "listed_at": "2026-12-08T20:31:26Z",
+      "source_url": "https://dexscreener.com/bsc/0x02c044af65eadc849c752648789981b5674cc08b",
+      "chain_label": "BNB Chain",
+      "market": {
+        "price_usd": 1.83e-10,
+        "liquidity_usd": 28635.28,
+        "volume_24h_usd": 9219.82,
+        "marketcap_usd": 18308,
+        "change_24h": 63.49,
+        "buys_24h": 43,
+        "sells_24h": 14,
+        "dex_url": "https://dexscreener.com/bsc/0x65e5cd27a9b6fb4c43cdc17b6c0b61b02991fa6d",
+        "pair_age_hours": 0.4,
+        "token_name": "UNIVERSE (universe.meme)",
+        "token_symbol": "UNIVERSE"
+      },
+      "score": 14,
+      "notes": [],
+      "breakthrough": false
+    },
+    {
+      "source": "BNB Meme",
+      "chain": "bsc",
+      "address": "0x2c6655c011113b1ccb60bdd28b348acc9646d9c7",
+      "name": "Leverage Shares 2x Short Anthropic Daily ETF (Derivatives)",
+      "symbol": "ANDD",
+      "listed_at": "2026-12-08T20:30:47Z",
+      "source_url": "https://dexscreener.com/bsc/0x2c6655c011113b1ccb60bdd28b348acc9646d9c7",
+      "chain_label": "BNB Chain",
+      "market": {
+        "price_usd": 7.72e-07,
+        "liquidity_usd": 14393.66,
+        "volume_24h_usd": 806.86,
+        "marketcap_usd": 7720,
+        "change_24h": 13.74,
+        "buys_24h": 14,
+        "sells_24h": 3,
+        "dex_url": "https://dexscreener.com/bsc/0xab7486818d359d66f50e1c2281d0cd1116b6b4a0",
+        "pair_age_hours": 0.4,
+        "token_name": "Leverage Shares 2x Short Anthropic Daily ETF (Derivatives)",
+        "token_symbol": "ANDD"
+      },
+      "score": 1,
+      "notes": [
+        "Wenig Liquidität"
+      ],
+      "breakthrough": false
+    },
+    {
+      "source": "BNB Meme",
+      "chain": "bsc",
+      "address": "0x40259f8502a549265bfc936a97ddf496fbb6f940",
+      "name": "Shadow Burger",
+      "symbol": "SHADOBURGE",
+      "listed_at": "2026-12-08T20:30:39Z",
+      "source_url": "https://dexscreener.com/bsc/0x40259f8502a549265bfc936a97ddf496fbb6f940",
+      "chain_label": "BNB Chain",
+      "market": {
+        "price_usd": 7.555e-10,
+        "liquidity_usd": 0,
+        "volume_24h_usd": 221.21,
+        "marketcap_usd": 1,
+        "change_24h": -99.52,
+        "buys_24h": 37,
+        "sells_24h": 8,
+        "dex_url": "https://dexscreener.com/bsc/0xeff092d0cdf94f720c3aec3bcc0af7518638311d",
+        "pair_age_hours": 0.4,
+        "token_name": "Shadow Burger",
+        "token_symbol": "SHADOBURGE"
+      },
+      "score": 0,
+      "notes": [
+        "Starker Preiseinbruch"
+      ],
+      "breakthrough": false
+    },
+    {
+      "source": "BNB Meme",
+      "chain": "bsc",
+      "address": "0xeaa16ce4ba819bdb8f2d3e4d97f18f64ca9c0eb7",
+      "name": "小蚂蚁",
+      "symbol": "小蚂蚁",
+      "listed_at": "2026-12-08T20:29:31Z",
+      "source_url": "https://dexscreener.com/bsc/0xeaa16ce4ba819bdb8f2d3e4d97f18f64ca9c0eb7",
+      "chain_label": "BNB Chain",
+      "market": {
+        "price_usd": 7.591e-14,
+        "liquidity_usd": 0,
+        "volume_24h_usd": 1621.68,
+        "marketcap_usd": 0,
+        "change_24h": -100,
+        "buys_24h": 9,
+        "sells_24h": 1,
+        "dex_url": "https://dexscreener.com/bsc/0x12f7227115253442ffeb1c6530b6f77650b7bb80",
+        "pair_age_hours": 0.4,
+        "token_name": "小蚂蚁",
+        "token_symbol": "小蚂蚁"
+      },
+      "score": 0,
+      "notes": [
+        "Starker Preiseinbruch"
+      ],
+      "breakthrough": false
+    },
+    {
+      "source": "BNB Meme",
+      "chain": "bsc",
+      "address": "0xa45ee01b8eb4291f93dc1d717898fa42b3ec35e4",
+      "name": "FalconX",
+      "symbol": "FLX",
+      "listed_at": "2026-12-08T20:28:55Z",
+      "source_url": "https://dexscreener.com/bsc/0xa45ee01b8eb4291f93dc1d717898fa42b3ec35e4",
+      "chain_label": "BNB Chain",
+      "market": {
+        "price_usd": 6.624e-07,
+        "liquidity_usd": 0.04,
+        "volume_24h_usd": 1391.97,
+        "marketcap_usd": 7,
+        "change_24h": -99.8,
+        "buys_24h": 33,
+        "sells_24h": 14,
+        "dex_url": "https://dexscreener.com/bsc/0x4191d06d4f29a7d161a55654af45eb7e1466135c",
+        "pair_age_hours": 0.4,
+        "token_name": "FalconX",
+        "token_symbol": "FLX"
+      },
+      "score": 0,
+      "notes": [
+        "Volumen sehr hoch im Verhältnis zur Liquidität, Vorsicht",
+        "Starker Preiseinbruch",
+        "Wenig Liquidität"
+      ],
+      "breakthrough": false
+    },
+    {
+      "source": "BNB Meme",
+      "chain": "bsc",
+      "address": "0xe619bccd033fdef553bd572ef6c2f2b259d62777",
+      "name": "Year of the fire goat",
+      "symbol": "GOAT",
+      "listed_at": "2026-12-08T20:28:52Z",
+      "source_url": "https://dexscreener.com/bsc/0xe619bccd033fdef553bd572ef6c2f2b259d62777",
+      "chain_label": "BNB Chain",
+      "market": {
+        "price_usd": 2.747e-10,
+        "liquidity_usd": 0.02,
+        "volume_24h_usd": 12799.73,
+        "marketcap_usd": 0,
+        "change_24h": -100,
+        "buys_24h": 105,
+        "sells_24h": 87,
+        "dex_url": "https://dexscreener.com/bsc/0x14933ce36611e5fc2f80156b82ae929cf182a4ce",
+        "pair_age_hours": 0.4,
+        "token_name": "Year of the fire goat",
+        "token_symbol": "GOAT"
+      },
+      "score": 7,
+      "notes": [
+        "Volumen sehr hoch im Verhältnis zur Liquidität, Vorsicht",
+        "Starker Preiseinbruch",
+        "Wenig Liquidität"
+      ],
+      "breakthrough": false
+    },
+    {
+      "source": "BNB Meme",
+      "chain": "bsc",
+      "address": "0x31d3d0e5da841b83e562fa518317d9e9e83a465a",
+      "name": "Trump Meme",
+      "symbol": "TRUMP",
+      "listed_at": "2026-12-08T20:28:40Z",
+      "source_url": "https://dexscreener.com/bsc/0x31d3d0e5da841b83e562fa518317d9e9e83a465a",
+      "chain_label": "BNB Chain",
+      "market": {
+        "price_usd": 0.003009,
+        "liquidity_usd": 12573.1,
+        "volume_24h_usd": 60453.26,
+        "marketcap_usd": 872698428,
+        "change_24h": 1914609250068,
+        "buys_24h": 44,
+        "sells_24h": 13,
+        "dex_url": "https://dexscreener.com/bsc/0xa6ef6820b8b22c06e3fa2b110a415ac013adcb7f",
+        "pair_age_hours": 0.4,
+        "token_name": "Trump Meme",
+        "token_symbol": "TRUMP"
+      },
+      "score": 36,
+      "notes": [
+        "Wenig Liquidität"
+      ],
+      "breakthrough": false
+    },
+    {
+      "source": "BNB Meme",
+      "chain": "bsc",
+      "address": "0x384eb0485161d2adec3a1a0a5d97f74df0c67777",
+      "name": "Universal Epic Income",
+      "symbol": "UEI",
+      "listed_at": "2026-12-08T20:28:30Z",
+      "source_url": "https://dexscreener.com/bsc/0x384eb0485161d2adec3a1a0a5d97f74df0c67777",
+      "chain_label": "BNB Chain",
+      "market": {
+        "price_usd": 5.844e-10,
+        "liquidity_usd": 0.07,
+        "volume_24h_usd": 26584.91,
+        "marketcap_usd": 0,
+        "change_24h": -100,
+        "buys_24h": 137,
+        "sells_24h": 110,
+        "dex_url": "https://dexscreener.com/bsc/0x0913d500667b44e75c76091ab97d540bf3fef09d",
+        "pair_age_hours": 0.4,
+        "token_name": "Universal Epic Income",
+        "token_symbol": "UEI"
+      },
+      "score": 8,
+      "notes": [
+        "Kaufdruck 55%",
+        "Volumen sehr hoch im Verhältnis zur Liquidität, Vorsicht",
+        "Starker Preiseinbruch",
+        "Wenig Liquidität"
+      ],
+      "breakthrough": false
+    },
+    {
+      "source": "BNB Meme",
+      "chain": "bsc",
+      "address": "0xb00e4d33d9d27eb4b588ea8f98d169dd869c7777",
+      "name": "Universal Epic Income",
+      "symbol": "UEI",
+      "listed_at": "2026-12-08T20:28:00Z",
+      "source_url": "https://dexscreener.com/bsc/0xb00e4d33d9d27eb4b588ea8f98d169dd869c7777",
+      "chain_label": "BNB Chain",
+      "market": {
+        "price_usd": 3.432e-10,
+        "liquidity_usd": 0.04,
+        "volume_24h_usd": 27340.5,
+        "marketcap_usd": 0,
+        "change_24h": -100,
+        "buys_24h": 139,
+        "sells_24h": 108,
+        "dex_url": "https://dexscreener.com/bsc/0x11a8bea6410b7a69c59c6d9093461f30025cfa20",
+        "pair_age_hours": 0.4,
+        "token_name": "Universal Epic Income",
+        "token_symbol": "UEI"
+      },
+      "score": 8,
+      "notes": [
+        "Kaufdruck 56%",
+        "Volumen sehr hoch im Verhältnis zur Liquidität, Vorsicht",
+        "Starker Preiseinbruch",
+        "Wenig Liquidität"
+      ],
+      "breakthrough": false
+    },
+    {
+      "source": "BNB Meme",
+      "chain": "bsc",
+      "address": "0xf5a0abb5cb474068ecde8d7df82f5111c0a2751f",
+      "name": "Rich Bear🌙",
+      "symbol": "RB🌙",
+      "listed_at": "2026-12-08T20:27:39Z",
+      "source_url": "https://dexscreener.com/bsc/0xf5a0abb5cb474068ecde8d7df82f5111c0a2751f",
+      "chain_label": "BNB Chain",
+      "market": {
+        "price_usd": 4.54e-10,
+        "liquidity_usd": 0.17,
+        "volume_24h_usd": 160184.96,
+        "marketcap_usd": 0,
+        "change_24h": -100,
+        "buys_24h": 396,
+        "sells_24h": 346,
+        "dex_url": "https://dexscreener.com/bsc/0xb081e9ad1ccbcf227a364439cf2b8ce89df8bf11",
+        "pair_age_hours": 0.4,
+        "token_name": "Rich Bear🌙",
+        "token_symbol": "RB🌙"
+      },
+      "score": 13,
+      "notes": [
+        "Volumen sehr hoch im Verhältnis zur Liquidität, Vorsicht",
+        "Starker Preiseinbruch",
+        "Wenig Liquidität"
+      ],
+      "breakthrough": false
+    },
+    {
+      "source": "BNB Meme",
+      "chain": "bsc",
+      "address": "0x1fcf0a05ed10b89463f8d9ff7a92af5c18e01567",
+      "name": "小蚂蚁",
+      "symbol": "小蚂蚁",
+      "listed_at": "2026-12-08T20:24:51Z",
+      "source_url": "https://dexscreener.com/bsc/0x1fcf0a05ed10b89463f8d9ff7a92af5c18e01567",
+      "chain_label": "BNB Chain",
+      "market": {
+        "price_usd": 5.799e-14,
+        "liquidity_usd": 0,
+        "volume_24h_usd": 2627.03,
+        "marketcap_usd": 0,
+        "change_24h": -100,
+        "buys_24h": 11,
+        "sells_24h": 1,
+        "dex_url": "https://dexscreener.com/bsc/0xdf38a951b9d072e60764652f3c55d97b9a20b898",
+        "pair_age_hours": 0.5,
+        "token_name": "小蚂蚁",
+        "token_symbol": "小蚂蚁"
+      },
+      "score": 0,
+      "notes": [
+        "Starker Preiseinbruch"
+      ],
+      "breakthrough": false
+    },
+    {
+      "source": "BNB Meme",
+      "chain": "bsc",
+      "address": "0x41c9269bbf4a124f5e2b6ea1308e9d7d2a165786",
+      "name": "MP Materials Corp (Derivatives)",
+      "symbol": "MP",
+      "listed_at": "2026-12-08T20:22:56Z",
+      "source_url": "https://dexscreener.com/bsc/0x41c9269bbf4a124f5e2b6ea1308e9d7d2a165786",
+      "chain_label": "BNB Chain",
+      "market": {
+        "price_usd": 3.176e-20,
+        "liquidity_usd": 0.37,
+        "volume_24h_usd": 12595.84,
+        "marketcap_usd": 0,
+        "change_24h": -100,
+        "buys_24h": 10,
+        "sells_24h": 1,
+        "dex_url": "https://dexscreener.com/bsc/0x38b46d780924e12d91438b6e4b1b61af433cc8d4",
+        "pair_age_hours": 0.5,
+        "token_name": "MP Materials Corp (Derivatives)",
+        "token_symbol": "MP"
+      },
+      "score": 0,
+      "notes": [
+        "Volumen sehr hoch im Verhältnis zur Liquidität, Vorsicht",
+        "Starker Preiseinbruch",
+        "Wenig Liquidität"
+      ],
+      "breakthrough": false
+    },
+    {
+      "source": "BNB Meme",
+      "chain": "bsc",
+      "address": "0x8de59217fb367d2a3e724f77d34d536c747c7e84",
+      "name": "Jolly Unicorn",
+      "symbol": "JOLLYUNICO",
+      "listed_at": "2026-12-08T20:22:10Z",
+      "source_url": "https://dexscreener.com/bsc/0x8de59217fb367d2a3e724f77d34d536c747c7e84",
+      "chain_label": "BNB Chain",
+      "market": {
+        "price_usd": 5.845e-10,
+        "liquidity_usd": 0,
+        "volume_24h_usd": 277.34,
+        "marketcap_usd": 1,
+        "change_24h": -99.63,
+        "buys_24h": 53,
+        "sells_24h": 8,
+        "dex_url": "https://dexscreener.com/bsc/0x84f592f9e911922ad9ec212525bcb03832df2fa5",
+        "pair_age_hours": 0.5,
+        "token_name": "Jolly Unicorn",
+        "token_symbol": "JOLLYUNICO"
+      },
+      "score": 0,
+      "notes": [
+        "Starker Preiseinbruch"
+      ],
+      "breakthrough": false
+    },
+    {
+      "source": "BNB Meme",
+      "chain": "bsc",
+      "address": "0x0ff3fab11d9d77602816219b1a5e4034d7767777",
+      "name": "Billy The Bass",
+      "symbol": "BILLY",
+      "listed_at": "2026-12-08T20:21:19Z",
+      "source_url": "https://dexscreener.com/bsc/0x0ff3fab11d9d77602816219b1a5e4034d7767777",
+      "chain_label": "BNB Chain",
+      "market": {
+        "price_usd": 3.831e-10,
+        "liquidity_usd": 0.03,
+        "volume_24h_usd": 14037.57,
+        "marketcap_usd": 0,
+        "change_24h": -100,
+        "buys_24h": 135,
+        "sells_24h": 113,
+        "dex_url": "https://dexscreener.com/bsc/0x51db25c2186c3f6ddb01fbef8e5956c5c3415c4f",
+        "pair_age_hours": 0.5,
+        "token_name": "Billy The Bass",
+        "token_symbol": "BILLY"
+      },
+      "score": 7,
+      "notes": [
+        "Volumen sehr hoch im Verhältnis zur Liquidität, Vorsicht",
+        "Starker Preiseinbruch",
+        "Wenig Liquidität"
+      ],
+      "breakthrough": false
+    },
+    {
+      "source": "BNB Meme",
+      "chain": "bsc",
+      "address": "0x1fff28d6dea775cc84f5f20faf542294b456db0c",
+      "name": "小蚂蚁",
+      "symbol": "小蚂蚁",
+      "listed_at": "2026-12-08T20:21:14Z",
+      "source_url": "https://dexscreener.com/bsc/0x1fff28d6dea775cc84f5f20faf542294b456db0c",
+      "chain_label": "BNB Chain",
+      "market": {
+        "price_usd": 7.53e-14,
+        "liquidity_usd": 0,
+        "volume_24h_usd": 1601.19,
+        "marketcap_usd": 0,
+        "change_24h": -100,
+        "buys_24h": 11,
+        "sells_24h": 2,
+        "dex_url": "https://dexscreener.com/bsc/0xf0d3fec530785d052a7c1da5c90282777c1e36f9",
+        "pair_age_hours": 0.5,
+        "token_name": "小蚂蚁",
+        "token_symbol": "小蚂蚁"
+      },
+      "score": 0,
+      "notes": [
+        "Starker Preiseinbruch"
+      ],
+      "breakthrough": false
+    },
+    {
+      "source": "BNB Meme",
+      "chain": "bsc",
+      "address": "0x790833d3dcce50aa3549ec6aefb383203214e801",
+      "name": "ZKPhantom",
+      "symbol": "ZKP",
+      "listed_at": "2026-12-08T20:20:52Z",
+      "source_url": "https://dexscreener.com/bsc/0x790833d3dcce50aa3549ec6aefb383203214e801",
+      "chain_label": "BNB Chain",
+      "market": {
+        "price_usd": 6.192e-08,
+        "liquidity_usd": 0.03,
+        "volume_24h_usd": 863.56,
+        "marketcap_usd": 6,
+        "change_24h": -99.76,
+        "buys_24h": 21,
+        "sells_24h": 6,
+        "dex_url": "https://dexscreener.com/bsc/0x630abe78aa71e2217122e2228500e27d7695fad7",
+        "pair_age_hours": 0.5,
+        "token_name": "ZKPhantom ",
+        "token_symbol": "ZKP"
+      },
+      "score": 0,
+      "notes": [
+        "Volumen sehr hoch im Verhältnis zur Liquidität, Vorsicht",
+        "Starker Preiseinbruch",
+        "Wenig Liquidität"
+      ],
+      "breakthrough": false
+    },
+    {
+      "source": "BNB Meme",
+      "chain": "bsc",
+      "address": "0x446aee8b7894162b70885c9e44258aafe7311777",
+      "name": "Universal Epic Income",
+      "symbol": "UEI",
+      "listed_at": "2026-12-08T20:18:48Z",
+      "source_url": "https://dexscreener.com/bsc/0x446aee8b7894162b70885c9e44258aafe7311777",
+      "chain_label": "BNB Chain",
+      "market": {
+        "price_usd": 6.72e-05,
+        "liquidity_usd": 20626.8,
+        "volume_24h_usd": 11673.63,
+        "marketcap_usd": 13979,
+        "change_24h": 70.2,
+        "buys_24h": 98,
+        "sells_24h": 81,
+        "dex_url": "https://dexscreener.com/bsc/0x9f4d1ca9c0b43d81afef35cfc35011b875205dfb",
+        "pair_age_hours": 0.6,
+        "token_name": "Universal Epic Income",
+        "token_symbol": "UEI"
+      },
+      "score": 14,
+      "notes": [
+        "Wenig Liquidität"
+      ],
+      "breakthrough": false
+    },
+    {
+      "source": "BNB Meme",
+      "chain": "bsc",
+      "address": "0x80e348a6df73097de39fadfa4dddb1261f1e3e93",
+      "name": "GoatAI",
+      "symbol": "GoatAI",
+      "listed_at": "2026-12-08T20:17:53Z",
+      "source_url": "https://dexscreener.com/bsc/0x80e348a6df73097de39fadfa4dddb1261f1e3e93",
+      "chain_label": "BNB Chain",
+      "market": {
+        "price_usd": 8.103e-06,
+        "liquidity_usd": 25469.25,
+        "volume_24h_usd": 2734.62,
+        "marketcap_usd": 16207,
+        "change_24h": 56.64,
+        "buys_24h": 30,
+        "sells_24h": 0,
+        "dex_url": "https://dexscreener.com/bsc/0x3cd9659a2ea250ef8280c140ac3b9a6e73ddd69b",
+        "pair_age_hours": 0.6,
+        "token_name": "GoatAI",
+        "token_symbol": "GoatAI"
+      },
+      "score": 13,
+      "notes": [],
+      "breakthrough": false
+    },
+    {
+      "source": "BNB Meme",
+      "chain": "bsc",
+      "address": "0xe32ded5ad03fdee7b3860e8927efb5b1f916933e",
+      "name": "Montra",
+      "symbol": "MONTRA",
+      "listed_at": "2026-12-08T20:17:17Z",
+      "source_url": "https://dexscreener.com/bsc/0xe32ded5ad03fdee7b3860e8927efb5b1f916933e",
+      "chain_label": "BNB Chain",
+      "market": {
+        "price_usd": 2.271e-07,
+        "liquidity_usd": 3188.06,
+        "volume_24h_usd": 636.77,
+        "marketcap_usd": 2272,
+        "change_24h": 78.43,
+        "buys_24h": 6,
+        "sells_24h": 1,
+        "dex_url": "https://dexscreener.com/bsc/0x14908b45500ee7455e1f7b65eff05b9e8eac2044",
+        "pair_age_hours": 0.6,
+        "token_name": "Montra",
+        "token_symbol": "MONTRA"
+      },
+      "score": 8,
+      "notes": [
+        "Wenig Liquidität"
+      ],
+      "breakthrough": false
+    },
+    {
+      "source": "Pump.fun",
+      "chain": "solana",
+      "address": "QP86LHfmaXMV2wxtbfYihvNvbDz5w2h3CHQqvw4C7oM",
+      "name": "STONK",
+      "symbol": "STONK",
+      "listed_at": "2026-12-08T20:09:45Z",
+      "source_url": "https://pump.fun/coin/QP86LHfmaXMV2wxtbfYihvNvbDz5w2h3CHQqvw4C7oM",
+      "chain_label": "Solana",
+      "market": null,
+      "score": 0,
+      "notes": [
+        "Noch keine Handelsdaten"
+      ],
+      "breakthrough": false
+    },
     {
       "source": "DexScreener",
       "chain": "solana",
@@ -735,7 +2263,7 @@
         "buys_24h": 15,
         "sells_24h": 11,
         "dex_url": "https://dexscreener.com/bsc/0x051a6358e7a324c23cb301f0e88cac4bd6c54e21",
-        "pair_age_hours": 0.2,
+        "pair_age_hours": 1.2,
         "token_name": "Scarab",
         "token_symbol": "屎壳郎"
       },
@@ -755,20 +2283,22 @@
       "source_url": "https://dexscreener.com/bsc/0x85e0024e3b9c04b27a5619edd63f772c534422df",
       "chain_label": "BNB Chain",
       "market": {
-        "price_usd": 9.723e-06,
-        "liquidity_usd": 140280.91,
-        "volume_24h_usd": 12025.14,
-        "marketcap_usd": 84593,
-        "change_24h": 41.98,
-        "buys_24h": 28,
-        "sells_24h": 0,
+        "price_usd": 1.194e-12,
+        "liquidity_usd": 0,
+        "volume_24h_usd": 16721.66,
+        "marketcap_usd": 0,
+        "change_24h": -100,
+        "buys_24h": 44,
+        "sells_24h": 1,
         "dex_url": "https://dexscreener.com/bsc/0xf5abfd7e7f213a84c81e8dfd209df55439cd15cb",
-        "pair_age_hours": 0.2,
+        "pair_age_hours": 1.2,
         "token_name": "龙井",
         "token_symbol": "龙井"
       },
-      "score": 19,
-      "notes": [],
+      "score": 0,
+      "notes": [
+        "Starker Preiseinbruch"
+      ],
       "breakthrough": false
     },
     {
@@ -781,20 +2311,22 @@
       "source_url": "https://dexscreener.com/bsc/0xbbb81303d1385ad1f799a5ba4904863043ac7d04",
       "chain_label": "BNB Chain",
       "market": {
-        "price_usd": 9.791e-06,
-        "liquidity_usd": 28000,
-        "volume_24h_usd": 4000,
-        "marketcap_usd": 19584,
-        "change_24h": 92.74,
-        "buys_24h": 40,
-        "sells_24h": 0,
+        "price_usd": 4.767e-12,
+        "liquidity_usd": 0,
+        "volume_24h_usd": 4001.9,
+        "marketcap_usd": 0,
+        "change_24h": -100,
+        "buys_24h": 44,
+        "sells_24h": 1,
         "dex_url": "https://dexscreener.com/bsc/0xe011e7ab62d8298384848cc56911b92d6c823af3",
-        "pair_age_hours": 0.2,
+        "pair_age_hours": 1.2,
         "token_name": "rabbit",
         "token_symbol": "FLOAT"
       },
-      "score": 17,
-      "notes": [],
+      "score": 0,
+      "notes": [
+        "Starker Preiseinbruch"
+      ],
       "breakthrough": false
     },
     {
@@ -807,20 +2339,22 @@
       "source_url": "https://dexscreener.com/bsc/0x22e07b013aefd6975a237e301f3a2526a623b36d",
       "chain_label": "BNB Chain",
       "market": {
-        "price_usd": 0.005447,
-        "liquidity_usd": 8831.47,
-        "volume_24h_usd": 1762.37,
-        "marketcap_usd": 5447,
-        "change_24h": 52.15,
-        "buys_24h": 28,
-        "sells_24h": 13,
+        "price_usd": 5.844e-06,
+        "liquidity_usd": 0.05,
+        "volume_24h_usd": 1796.18,
+        "marketcap_usd": 6,
+        "change_24h": -99.84,
+        "buys_24h": 32,
+        "sells_24h": 15,
         "dex_url": "https://dexscreener.com/bsc/0x017a0c989582f312b4db1f2fd9c946ed1e9b7acf",
-        "pair_age_hours": 0.2,
+        "pair_age_hours": 1.2,
         "token_name": "Arab Vault",
         "token_symbol": "AVT"
       },
-      "score": 5,
+      "score": 0,
       "notes": [
+        "Volumen sehr hoch im Verhältnis zur Liquidität, Vorsicht",
+        "Starker Preiseinbruch",
         "Wenig Liquidität"
       ],
       "breakthrough": false
@@ -843,7 +2377,7 @@
         "buys_24h": 44,
         "sells_24h": 1,
         "dex_url": "https://dexscreener.com/bsc/0x58c55c3529614eb1e3cbfafcaf20f30aa39c3973",
-        "pair_age_hours": 0.3,
+        "pair_age_hours": 1.3,
         "token_name": "QI",
         "token_symbol": "QI"
       },
@@ -865,20 +2399,22 @@
       "source_url": "https://dexscreener.com/bsc/0xadff154fd48928d64b3f75f703fdf027defc2b10",
       "chain_label": "BNB Chain",
       "market": {
-        "price_usd": 4.714e-06,
-        "liquidity_usd": 7014,
-        "volume_24h_usd": 1435.65,
-        "marketcap_usd": 4714,
-        "change_24h": 69.09,
-        "buys_24h": 18,
-        "sells_24h": 5,
+        "price_usd": 1.052e-08,
+        "liquidity_usd": 0.06,
+        "volume_24h_usd": 1436.31,
+        "marketcap_usd": 11,
+        "change_24h": -99.62,
+        "buys_24h": 22,
+        "sells_24h": 6,
         "dex_url": "https://dexscreener.com/bsc/0x233b82503fec20055a49a0a280d8fccc203dc338",
-        "pair_age_hours": 0.3,
+        "pair_age_hours": 1.3,
         "token_name": "ZKMask ",
         "token_symbol": "ZKM"
       },
-      "score": 7,
+      "score": 0,
       "notes": [
+        "Volumen sehr hoch im Verhältnis zur Liquidität, Vorsicht",
+        "Starker Preiseinbruch",
         "Wenig Liquidität"
       ],
       "breakthrough": false
@@ -901,7 +2437,7 @@
         "buys_24h": 15,
         "sells_24h": 2,
         "dex_url": "https://dexscreener.com/bsc/0x0402ec27464fb66e7704667de46af95d3e8b6ef2",
-        "pair_age_hours": 0.3,
+        "pair_age_hours": 1.3,
         "token_name": "龙井",
         "token_symbol": "龙井"
       },
@@ -929,7 +2465,7 @@
         "buys_24h": 133,
         "sells_24h": 102,
         "dex_url": "https://dexscreener.com/bsc/0x6fc8a766151be5c996c41bc1a4067dc7b9df4517",
-        "pair_age_hours": 0.3,
+        "pair_age_hours": 1.3,
         "token_name": "cepsey",
         "token_symbol": "cepsey"
       },
@@ -952,20 +2488,24 @@
       "source_url": "https://dexscreener.com/bsc/0x23b4db0a2fb9890fd824ddd06ec3ee4b6b37c846",
       "chain_label": "BNB Chain",
       "market": {
-        "price_usd": 0.0002415,
-        "liquidity_usd": 70671.91,
-        "volume_24h_usd": 127525.54,
-        "marketcap_usd": 50729,
-        "change_24h": 105,
-        "buys_24h": 312,
-        "sells_24h": 257,
+        "price_usd": 4.188e-10,
+        "liquidity_usd": 0.16,
+        "volume_24h_usd": 157051.21,
+        "marketcap_usd": 0,
+        "change_24h": -100,
+        "buys_24h": 379,
+        "sells_24h": 333,
         "dex_url": "https://dexscreener.com/bsc/0x114f2538a331fd2a5af66be8703b93c8593a54d5",
-        "pair_age_hours": 0.3,
+        "pair_age_hours": 1.3,
         "token_name": "属牛链🐶",
         "token_symbol": "属牛链🐶"
       },
-      "score": 31,
-      "notes": [],
+      "score": 13,
+      "notes": [
+        "Volumen sehr hoch im Verhältnis zur Liquidität, Vorsicht",
+        "Starker Preiseinbruch",
+        "Wenig Liquidität"
+      ],
       "breakthrough": false
     },
     {
@@ -986,7 +2526,7 @@
         "buys_24h": 134,
         "sells_24h": 108,
         "dex_url": "https://dexscreener.com/bsc/0x3b9dc51fe2d176206f1e99b64d231b5f4e2d13b1",
-        "pair_age_hours": 0.3,
+        "pair_age_hours": 1.3,
         "token_name": "Scarab",
         "token_symbol": "屎壳郎"
       },
@@ -1017,7 +2557,7 @@
         "buys_24h": 91,
         "sells_24h": 78,
         "dex_url": "https://dexscreener.com/bsc/0x75dccd8cea7a8f3c0fce432a31529981b85e47dc",
-        "pair_age_hours": 0.3,
+        "pair_age_hours": 1.3,
         "token_name": "千问大小姐",
         "token_symbol": "千问大"
       },
@@ -1047,7 +2587,7 @@
         "buys_24h": 140,
         "sells_24h": 109,
         "dex_url": "https://dexscreener.com/bsc/0x7b36481ca87c86a8a99106ce9bd725712ad06fc1",
-        "pair_age_hours": 0.3,
+        "pair_age_hours": 1.3,
         "token_name": "Scarab",
         "token_symbol": "屎壳郎"
       },
@@ -1070,20 +2610,22 @@
       "source_url": "https://dexscreener.com/bsc/0x1cad25150ee7bd34fc5d825173e5dbdb579a541b",
       "chain_label": "BNB Chain",
       "market": {
-        "price_usd": 8.443e-06,
-        "liquidity_usd": 15051.44,
-        "volume_24h_usd": 1318.11,
-        "marketcap_usd": 8443,
-        "change_24h": 26.03,
-        "buys_24h": 16,
-        "sells_24h": 3,
+        "price_usd": 8.831e-16,
+        "liquidity_usd": 0.15,
+        "volume_24h_usd": 9167.93,
+        "marketcap_usd": 0,
+        "change_24h": -100,
+        "buys_24h": 21,
+        "sells_24h": 4,
         "dex_url": "https://dexscreener.com/bsc/0x2c43df822fc14bfe7c974d1f9111737025f1be6c",
-        "pair_age_hours": 0.4,
+        "pair_age_hours": 1.4,
         "token_name": "Dow Jones Industrial Average (Derivatives)",
         "token_symbol": "DJIA"
       },
-      "score": 3,
+      "score": 0,
       "notes": [
+        "Volumen sehr hoch im Verhältnis zur Liquidität, Vorsicht",
+        "Starker Preiseinbruch",
         "Wenig Liquidität"
       ],
       "breakthrough": false
@@ -1098,15 +2640,15 @@
       "source_url": "https://dexscreener.com/bsc/0x24a76175d8b614a356b8438fb4d1d948ad2858b0",
       "chain_label": "BNB Chain",
       "market": {
-        "price_usd": 1.154e-05,
-        "liquidity_usd": 5400.86,
-        "volume_24h_usd": 2165.29,
-        "marketcap_usd": 8082,
-        "change_24h": 133,
-        "buys_24h": 38,
-        "sells_24h": 5,
+        "price_usd": 1.519e-05,
+        "liquidity_usd": 6198.09,
+        "volume_24h_usd": 3232.63,
+        "marketcap_usd": 10634,
+        "change_24h": 207,
+        "buys_24h": 49,
+        "sells_24h": 10,
         "dex_url": "https://dexscreener.com/bsc/0xa7e763f689cf613b159feacd575c59e04bc272c2",
-        "pair_age_hours": 0.4,
+        "pair_age_hours": 1.4,
         "token_name": "Jim Rainbow",
         "token_symbol": "jim"
       },
@@ -1134,7 +2676,7 @@
         "buys_24h": 10,
         "sells_24h": 1,
         "dex_url": "https://dexscreener.com/bsc/0x8d80d77b24b0bca64ada21a07242399e5e825f4f",
-        "pair_age_hours": 0.4,
+        "pair_age_hours": 1.4,
         "token_name": "CAT",
         "token_symbol": "CAT"
       },
@@ -1162,7 +2704,7 @@
         "buys_24h": 14,
         "sells_24h": 2,
         "dex_url": "https://dexscreener.com/bsc/0xfd8130e49a71ead7c21eb8a65792edb9e99d6b0e",
-        "pair_age_hours": 0.4,
+        "pair_age_hours": 1.4,
         "token_name": "龙井",
         "token_symbol": "龙井"
       },
@@ -1190,7 +2732,7 @@
         "buys_24h": 33,
         "sells_24h": 22,
         "dex_url": "https://dexscreener.com/bsc/0x4643321532db3d8e9f797487d3e0fe2a041e09fc",
-        "pair_age_hours": 0.4,
+        "pair_age_hours": 1.4,
         "token_name": "ADIDAS",
         "token_symbol": "ADIDAS"
       },
@@ -1212,20 +2754,22 @@
       "source_url": "https://dexscreener.com/bsc/0xc6061589c8423df3a95e18d867ad3ead3e22d609",
       "chain_label": "BNB Chain",
       "market": {
-        "price_usd": 8.94e-05,
-        "liquidity_usd": 15490.01,
-        "volume_24h_usd": 1905.3,
-        "marketcap_usd": 8941,
-        "change_24h": 28.85,
-        "buys_24h": 17,
-        "sells_24h": 3,
+        "price_usd": 3.471e-14,
+        "liquidity_usd": 0.3,
+        "volume_24h_usd": 9830.9,
+        "marketcap_usd": 0,
+        "change_24h": -100,
+        "buys_24h": 22,
+        "sells_24h": 4,
         "dex_url": "https://dexscreener.com/bsc/0xbe0f98f82567c5c2b4e302660dc88e5abd83e1a6",
-        "pair_age_hours": 0.4,
+        "pair_age_hours": 1.4,
         "token_name": "紧跟马斯克叙事，TeslaSI启航",
         "token_symbol": "TESLASI"
       },
-      "score": 3,
+      "score": 0,
       "notes": [
+        "Volumen sehr hoch im Verhältnis zur Liquidität, Vorsicht",
+        "Starker Preiseinbruch",
         "Wenig Liquidität"
       ],
       "breakthrough": false
@@ -1240,21 +2784,22 @@
       "source_url": "https://dexscreener.com/bsc/0xa96ce1826b4f0a0451cf3d22e7a25f7e4230c9bb",
       "chain_label": "BNB Chain",
       "market": {
-        "price_usd": 0.007803,
-        "liquidity_usd": 19905.46,
-        "volume_24h_usd": 65765.31,
-        "marketcap_usd": 2184906766,
-        "change_24h": 4790991318820,
-        "buys_24h": 51,
-        "sells_24h": 16,
+        "price_usd": 2.238e-19,
+        "liquidity_usd": 0,
+        "volume_24h_usd": 163098.47,
+        "marketcap_usd": 0,
+        "change_24h": -100,
+        "buys_24h": 110,
+        "sells_24h": 39,
         "dex_url": "https://dexscreener.com/bsc/0xcf61a2e92d8710a5a2c1ca4eb96b2c3d94782e7a",
-        "pair_age_hours": 0.5,
+        "pair_age_hours": 1.5,
         "token_name": "Trump Meme",
         "token_symbol": "TRUMP"
       },
-      "score": 36,
+      "score": 21,
       "notes": [
-        "Wenig Liquidität"
+        "Kaufdruck 74%",
+        "Starker Preiseinbruch"
       ],
       "breakthrough": false
     },
@@ -1276,13 +2821,29 @@
         "buys_24h": 43,
         "sells_24h": 1,
         "dex_url": "https://dexscreener.com/bsc/0xa12a6b6b6cab13d6dd6d7ade5db1714a95fe2720",
-        "pair_age_hours": 0.5,
+        "pair_age_hours": 1.5,
         "token_name": "Fxsale",
         "token_symbol": "Fxsale"
       },
       "score": 0,
       "notes": [
         "Starker Preiseinbruch"
+      ],
+      "breakthrough": false
+    },
+    {
+      "source": "Pump.fun",
+      "chain": "solana",
+      "address": "6dUDWsrv2LcVtyAzntyiBfuSgnHExcKtBjEfE1YYoiaa",
+      "name": "Pump Fun Pills",
+      "symbol": "PFP",
+      "listed_at": "2026-12-08T18:47:54Z",
+      "source_url": "https://pump.fun/coin/6dUDWsrv2LcVtyAzntyiBfuSgnHExcKtBjEfE1YYoiaa",
+      "chain_label": "Solana",
+      "market": null,
+      "score": 0,
+      "notes": [
+        "Noch keine Handelsdaten"
       ],
       "breakthrough": false
     },
@@ -1815,7 +3376,7 @@
         "buys_24h": 98,
         "sells_24h": 81,
         "dex_url": "https://dexscreener.com/bsc/0x1574132d0adc24af1fc10577d559d79cba1e4e32",
-        "pair_age_hours": 1.3,
+        "pair_age_hours": 2.3,
         "token_name": "Scarab",
         "token_symbol": "屎壳郎"
       },
@@ -1901,7 +3462,7 @@
         "buys_24h": 0,
         "sells_24h": 2,
         "dex_url": "https://dexscreener.com/bsc/0xc5aee29b2c2b4752e48dfbb189d6bdee954d59a1",
-        "pair_age_hours": 1.3,
+        "pair_age_hours": 2.3,
         "token_name": "MELSIS",
         "token_symbol": "MELS"
       },
@@ -2015,7 +3576,7 @@
         "buys_24h": 44,
         "sells_24h": 1,
         "dex_url": "https://dexscreener.com/bsc/0x3a840274134e22435ac0e3c1c49c6330702fa4df",
-        "pair_age_hours": 1.3,
+        "pair_age_hours": 2.3,
         "token_name": "HSQ",
         "token_symbol": "HSQ"
       },
@@ -2043,7 +3604,7 @@
         "buys_24h": 33,
         "sells_24h": 15,
         "dex_url": "https://dexscreener.com/bsc/0x93b8ffd01285bb30e0ca3996a53d32704e701e59",
-        "pair_age_hours": 1.3,
+        "pair_age_hours": 2.3,
         "token_name": "Pinnacle Gulf",
         "token_symbol": "PNG"
       },
@@ -2073,7 +3634,7 @@
         "buys_24h": 136,
         "sells_24h": 108,
         "dex_url": "https://dexscreener.com/bsc/0x977fe02228145bf7b3cbe4c72b14e7c05e66b8c6",
-        "pair_age_hours": 1.3,
+        "pair_age_hours": 2.3,
         "token_name": "Asian Lives Matter",
         "token_symbol": "ALM"
       },
@@ -2104,7 +3665,7 @@
         "buys_24h": 131,
         "sells_24h": 111,
         "dex_url": "https://dexscreener.com/bsc/0x081493ac94a7c395c17ee397fe90c2744e5ce037",
-        "pair_age_hours": 1.3,
+        "pair_age_hours": 2.3,
         "token_name": "Justice For Poppy",
         "token_symbol": "Poppy"
       },
@@ -2134,7 +3695,7 @@
         "buys_24h": 20,
         "sells_24h": 6,
         "dex_url": "https://dexscreener.com/bsc/0xa54fe5288456a90bf46a12f416079ae29e61a932",
-        "pair_age_hours": 1.3,
+        "pair_age_hours": 2.3,
         "token_name": "Shade Protocol ",
         "token_symbol": "SHDP"
       },
@@ -2164,7 +3725,7 @@
         "buys_24h": 3,
         "sells_24h": 3,
         "dex_url": "https://dexscreener.com/bsc/0x5cd96a91d6b617cb57a70b60fbddf14763a221d7",
-        "pair_age_hours": 1.4,
+        "pair_age_hours": 2.4,
         "token_name": "T2",
         "token_symbol": "T2"
       },
@@ -2192,7 +3753,7 @@
         "buys_24h": 137,
         "sells_24h": 107,
         "dex_url": "https://dexscreener.com/bsc/0x31767b793ca27025269716f48c2fa4d260d369ae",
-        "pair_age_hours": 1.4,
+        "pair_age_hours": 2.4,
         "token_name": "Asian Lives Matter",
         "token_symbol": "ALM"
       },
@@ -2223,7 +3784,7 @@
         "buys_24h": 19,
         "sells_24h": 6,
         "dex_url": "https://dexscreener.com/bsc/0x95fff4c63cda345934d6231a72f00c6361bf1252",
-        "pair_age_hours": 1.4,
+        "pair_age_hours": 2.4,
         "token_name": "Leverage Shares 2x Long Anthropic Daily ETF (Derivatives)",
         "token_symbol": "ANUU"
       },
@@ -2253,7 +3814,7 @@
         "buys_24h": 22,
         "sells_24h": 1,
         "dex_url": "https://dexscreener.com/bsc/0xe2a447892bca3fd3f4c0141f3f6cfe5b2e840256",
-        "pair_age_hours": 1.4,
+        "pair_age_hours": 2.4,
         "token_name": "ANT Coin ",
         "token_symbol": "ANT Coin"
       },
@@ -2281,7 +3842,7 @@
         "buys_24h": 409,
         "sells_24h": 296,
         "dex_url": "https://dexscreener.com/bsc/0x666fe6631cf236bce7a776202a24aaed58b57d2f",
-        "pair_age_hours": 1.4,
+        "pair_age_hours": 2.4,
         "token_name": "🐶Mini Super",
         "token_symbol": "🐶MS"
       },
@@ -2291,6 +3852,22 @@
         "Volumen sehr hoch im Verhältnis zur Liquidität, Vorsicht",
         "Starker Preiseinbruch",
         "Wenig Liquidität"
+      ],
+      "breakthrough": false
+    },
+    {
+      "source": "Pump.fun",
+      "chain": "solana",
+      "address": "Bq1eCMZAJWFrRDusempk2ADGxRzX1zBL2GEmJDvbjCo6",
+      "name": "Quantum Resistant Ledger",
+      "symbol": "QRL",
+      "listed_at": "2026-12-08T18:26:55Z",
+      "source_url": "https://pump.fun/coin/Bq1eCMZAJWFrRDusempk2ADGxRzX1zBL2GEmJDvbjCo6",
+      "chain_label": "Solana",
+      "market": null,
+      "score": 0,
+      "notes": [
+        "Noch keine Handelsdaten"
       ],
       "breakthrough": false
     },
@@ -2341,7 +3918,7 @@
         "buys_24h": 103,
         "sells_24h": 85,
         "dex_url": "https://dexscreener.com/bsc/0x669c24e2ba6d0db50e1b3310fecc2b3eef4459ef",
-        "pair_age_hours": 1.5,
+        "pair_age_hours": 2.5,
         "token_name": "The Asian American Foundation",
         "token_symbol": "TAAF"
       },
@@ -2371,7 +3948,7 @@
         "buys_24h": 21,
         "sells_24h": 5,
         "dex_url": "https://dexscreener.com/bsc/0x59886d3db6bcfd11fb73b2b4bdb0898671646fb1",
-        "pair_age_hours": 1.5,
+        "pair_age_hours": 2.5,
         "token_name": "Monolithic Power Systems Inc tokenized stock (xStock)",
         "token_symbol": "MPWRx"
       },
@@ -2467,6 +4044,22 @@
         "Volumen sehr hoch im Verhältnis zur Liquidität, Vorsicht",
         "Starker Preiseinbruch",
         "Wenig Liquidität"
+      ],
+      "breakthrough": false
+    },
+    {
+      "source": "Pump.fun",
+      "chain": "solana",
+      "address": "BqK8Sy5ihFhCrnnMJL4eNcQCKpNZkaEkANLhmAUuADdA",
+      "name": "Antseed",
+      "symbol": "ANTS",
+      "listed_at": "2026-12-08T18:21:07Z",
+      "source_url": "https://pump.fun/coin/BqK8Sy5ihFhCrnnMJL4eNcQCKpNZkaEkANLhmAUuADdA",
+      "chain_label": "Solana",
+      "market": null,
+      "score": 0,
+      "notes": [
+        "Noch keine Handelsdaten"
       ],
       "breakthrough": false
     },
@@ -3208,15 +4801,15 @@
       "source_url": "https://dexscreener.com/bsc/0x949593883d972cd65ef3a0f9548568e2766d7777",
       "chain_label": "BNB Chain",
       "market": {
-        "price_usd": 7.621e-06,
-        "liquidity_usd": 8123.95,
-        "volume_24h_usd": 222445.92,
-        "marketcap_usd": 7622,
-        "change_24h": 261,
-        "buys_24h": 1793,
-        "sells_24h": 1871,
+        "price_usd": 6.27e-06,
+        "liquidity_usd": 7375.16,
+        "volume_24h_usd": 223483.61,
+        "marketcap_usd": 6270,
+        "change_24h": 197,
+        "buys_24h": 1800,
+        "sells_24h": 1884,
         "dex_url": "https://dexscreener.com/bsc/0xd57d80f9219b1bc0188bdad55eed9190d2dd6ec3",
-        "pair_age_hours": 1995.7,
+        "pair_age_hours": 1996.7,
         "token_name": "狗老大",
         "token_symbol": "狗哥"
       },
@@ -3351,15 +4944,15 @@
       "source_url": "https://dexscreener.com/solana/c22vxj3mrxmmgytddhewcwhmybeuqhwc1swzgbztssfb",
       "chain_label": "Solana",
       "market": {
-        "price_usd": 2.259e-06,
-        "liquidity_usd": 2149.51,
-        "volume_24h_usd": 345657.17,
-        "marketcap_usd": 2257,
-        "change_24h": -90.91,
-        "buys_24h": 7721,
-        "sells_24h": 6614,
+        "price_usd": 2.236e-06,
+        "liquidity_usd": 2131.05,
+        "volume_24h_usd": 345991.48,
+        "marketcap_usd": 2235,
+        "change_24h": -91,
+        "buys_24h": 7744,
+        "sells_24h": 6633,
         "dex_url": "https://dexscreener.com/solana/4awcyvveg3uxpawvf3rot9ktaw95q6m58jzycfs3xj2q",
-        "pair_age_hours": 3.1,
+        "pair_age_hours": 4.2,
         "token_name": "Olive",
         "token_symbol": "Olive"
       },
@@ -3381,21 +4974,21 @@
       "source_url": "https://dexscreener.com/solana/c51owzmvkapqh2fsptbjmqf3qc7jw4enghbqjjr3mbfh",
       "chain_label": "Solana",
       "market": {
-        "price_usd": 2.415e-05,
+        "price_usd": 3.308e-05,
         "liquidity_usd": 0,
-        "volume_24h_usd": 60624.75,
-        "marketcap_usd": 24158.61,
-        "change_24h": 539,
-        "buys_24h": 610,
-        "sells_24h": 474,
+        "volume_24h_usd": 73135.46,
+        "marketcap_usd": 33085.92,
+        "change_24h": 775,
+        "buys_24h": 794,
+        "sells_24h": 601,
         "dex_url": "https://dexscreener.com/solana/2mkmwfwp2blnhv2c9javxcpxregi8zq1rkgyomuzppzj",
-        "pair_age_hours": 3.1,
+        "pair_age_hours": 4.2,
         "token_name": "Do Alpacas Really Wear Socks?",
         "token_symbol": "ALPACAS"
       },
-      "score": 24,
+      "score": 25,
       "notes": [
-        "Kaufdruck 56%"
+        "Kaufdruck 57%"
       ],
       "breakthrough": false
     },
@@ -3409,15 +5002,15 @@
       "source_url": "https://dexscreener.com/solana/911oehxioratlxpf262kjmjhc8xzcgjarlebyt8xe67f",
       "chain_label": "Solana",
       "market": {
-        "price_usd": 5.385e-06,
+        "price_usd": 5.383e-06,
         "liquidity_usd": 0,
-        "volume_24h_usd": 38635.03,
-        "marketcap_usd": 5385.18,
-        "change_24h": 60.97,
+        "volume_24h_usd": 38639.27,
+        "marketcap_usd": 5383.72,
+        "change_24h": 60.92,
         "buys_24h": 503,
-        "sells_24h": 397,
+        "sells_24h": 399,
         "dex_url": "https://dexscreener.com/solana/5wy2jsqdwnfv5csqtxrhcd2c8ok8weer7xqofskojd1a",
-        "pair_age_hours": 5.5,
+        "pair_age_hours": 6.6,
         "token_name": "CyberBucks",
         "token_symbol": "eCash"
       },
@@ -3437,15 +5030,15 @@
       "source_url": "https://dexscreener.com/solana/drm6aztc1j9fh3msud7uwp5jauh9ivvfeztf89fy5wv4",
       "chain_label": "Solana",
       "market": {
-        "price_usd": 1.916e-05,
-        "liquidity_usd": 10427.19,
-        "volume_24h_usd": 70232.64,
-        "marketcap_usd": 19146,
-        "change_24h": -60.59,
-        "buys_24h": 780,
-        "sells_24h": 640,
+        "price_usd": 1.826e-05,
+        "liquidity_usd": 10141.72,
+        "volume_24h_usd": 77064.14,
+        "marketcap_usd": 18252,
+        "change_24h": -62.43,
+        "buys_24h": 869,
+        "sells_24h": 716,
         "dex_url": "https://dexscreener.com/solana/4mrwekr7ab2mz2sv8z9wwkffvlftr7bo6vt3pf4vkudr",
-        "pair_age_hours": 1.7,
+        "pair_age_hours": 2.7,
         "token_name": "Ecchi",
         "token_symbol": "ECCHI"
       },
@@ -3466,15 +5059,15 @@
       "source_url": "https://dexscreener.com/solana/efzrri2yybcwgvudttbsauuplzjeugelbkz7ryfapump",
       "chain_label": "Solana",
       "market": {
-        "price_usd": 2.267e-06,
+        "price_usd": 2.26e-06,
         "liquidity_usd": 0,
-        "volume_24h_usd": 61808.63,
-        "marketcap_usd": 2267.62,
-        "change_24h": -9.33,
+        "volume_24h_usd": 61808.95,
+        "marketcap_usd": 2260.91,
+        "change_24h": -9.6,
         "buys_24h": 1165,
-        "sells_24h": 860,
+        "sells_24h": 861,
         "dex_url": "https://dexscreener.com/solana/bbhuvcvtienzz1wuaxcjdwnuy2jbvqyecuyndzmmixte",
-        "pair_age_hours": 2.7,
+        "pair_age_hours": 3.7,
         "token_name": "The Last Night",
         "token_symbol": "NOX"
       },
@@ -3494,15 +5087,15 @@
       "source_url": "https://dexscreener.com/solana/ammyox1olhutnhggv9a4mw8nyym9dkd3pbw5iefapump",
       "chain_label": "Solana",
       "market": {
-        "price_usd": 1.778e-05,
-        "liquidity_usd": 7890.97,
-        "volume_24h_usd": 259134.19,
-        "marketcap_usd": 17788,
-        "change_24h": -28.41,
-        "buys_24h": 4904,
-        "sells_24h": 4053,
+        "price_usd": 1.557e-05,
+        "liquidity_usd": 7300.78,
+        "volume_24h_usd": 261808.69,
+        "marketcap_usd": 15574,
+        "change_24h": -37.32,
+        "buys_24h": 4983,
+        "sells_24h": 4121,
         "dex_url": "https://dexscreener.com/solana/ftnhucvmrksgzr7embw1eyr3eanssbh4z3qtis2xt7z2",
-        "pair_age_hours": 2.8,
+        "pair_age_hours": 3.8,
         "token_name": "SHIPORDIE",
         "token_symbol": "SHIPORDIE"
       },
@@ -3531,7 +5124,7 @@
         "buys_24h": 436,
         "sells_24h": 392,
         "dex_url": "https://dexscreener.com/solana/awfpfctz1qs9nv38yriz3jrsus8hitdznbohcauzekfn",
-        "pair_age_hours": 2.4,
+        "pair_age_hours": 3.5,
         "token_name": "Quip Link",
         "token_symbol": "Quip"
       },
@@ -3557,7 +5150,7 @@
         "buys_24h": 358,
         "sells_24h": 366,
         "dex_url": "https://dexscreener.com/solana/2a3k4zxhxmh26gtgcxnulnefcodkbqcwkwpwyu3xsubt",
-        "pair_age_hours": 2.3,
+        "pair_age_hours": 3.3,
         "token_name": "millymas",
         "token_symbol": "millymas"
       },
@@ -3586,7 +5179,7 @@
         "buys_24h": 2137,
         "sells_24h": 985,
         "dex_url": "https://dexscreener.com/solana/chtfrpn4kdyaoacxj1qtipja35u7yz1c15nqunuubsu",
-        "pair_age_hours": 2.3,
+        "pair_age_hours": 3.3,
         "token_name": "梁杰财",
         "token_symbol": "梁杰财"
       },
@@ -3614,7 +5207,7 @@
         "buys_24h": 59,
         "sells_24h": 53,
         "dex_url": "https://dexscreener.com/solana/eqr16fz9kmvcjz8s1ijkhaesmz1onygelh5rtxp4qvun",
-        "pair_age_hours": 2.3,
+        "pair_age_hours": 3.3,
         "token_name": "Screaming Vandal",
         "token_symbol": "SCRVAN"
       },
@@ -3643,7 +5236,7 @@
         "buys_24h": 1,
         "sells_24h": 0,
         "dex_url": "https://dexscreener.com/solana/grrnufzrgwsbzlf5bc3tosftfykwfmfbpjdlmtzw9ulf",
-        "pair_age_hours": 2.3,
+        "pair_age_hours": 3.3,
         "token_name": "SHRINCS",
         "token_symbol": "SHRINCS"
       },
@@ -3669,7 +5262,7 @@
         "buys_24h": 138,
         "sells_24h": 109,
         "dex_url": "https://dexscreener.com/bsc/0x37e661b2bb01277c7b1fbeed7706381f9f919295",
-        "pair_age_hours": 2.3,
+        "pair_age_hours": 3.3,
         "token_name": "狗哥",
         "token_symbol": "狗哥"
       },
@@ -3700,7 +5293,7 @@
         "buys_24h": 22,
         "sells_24h": 1,
         "dex_url": "https://dexscreener.com/bsc/0xfc51ed6695755492513ccb00b0c7ff13032227bc",
-        "pair_age_hours": 2.3,
+        "pair_age_hours": 3.3,
         "token_name": "HOPE",
         "token_symbol": "HOPE"
       },
@@ -3728,7 +5321,7 @@
         "buys_24h": 139,
         "sells_24h": 111,
         "dex_url": "https://dexscreener.com/bsc/0xce79c2c23b4ab8a2a85d29096edf6f3b9ba46152",
-        "pair_age_hours": 2.3,
+        "pair_age_hours": 3.3,
         "token_name": "Be Like Joe",
         "token_symbol": "Joe"
       },
@@ -3759,7 +5352,7 @@
         "buys_24h": 26,
         "sells_24h": 7,
         "dex_url": "https://dexscreener.com/bsc/0xd677eca792ce8c6c72e4880a7dfbcaedb3a5c143",
-        "pair_age_hours": 2.3,
+        "pair_age_hours": 3.3,
         "token_name": "Cameco Corp (Derivatives)",
         "token_symbol": "CCJ"
       },
@@ -3789,7 +5382,7 @@
         "buys_24h": 304,
         "sells_24h": 331,
         "dex_url": "https://dexscreener.com/bsc/0x3b1b15ea74c006bcf98a1902bf3a4e843596ef65",
-        "pair_age_hours": 2.3,
+        "pair_age_hours": 3.3,
         "token_name": "buy and retire",
         "token_symbol": "401k"
       },
@@ -3819,7 +5412,7 @@
         "buys_24h": 22,
         "sells_24h": 6,
         "dex_url": "https://dexscreener.com/bsc/0x402794fd41d0cead2c044da710f19edc4b8f7c52",
-        "pair_age_hours": 2.3,
+        "pair_age_hours": 3.3,
         "token_name": "Obsidian Token ",
         "token_symbol": "OBSD"
       },
@@ -3849,7 +5442,7 @@
         "buys_24h": 46,
         "sells_24h": 1,
         "dex_url": "https://dexscreener.com/bsc/0x3cff623fe5e59a81c149bc326fce54c7a5825245",
-        "pair_age_hours": 2.3,
+        "pair_age_hours": 3.3,
         "token_name": "MEME",
         "token_symbol": "MEME"
       },
@@ -3877,7 +5470,7 @@
         "buys_24h": 127,
         "sells_24h": 161,
         "dex_url": "https://dexscreener.com/bsc/0xb45694beec864ffee8bea35d4fc9865aab46c62c",
-        "pair_age_hours": 2.4,
+        "pair_age_hours": 3.4,
         "token_name": "Shitcoin",
         "token_symbol": "Shitcoin"
       },
@@ -3907,7 +5500,7 @@
         "buys_24h": 101,
         "sells_24h": 83,
         "dex_url": "https://dexscreener.com/bsc/0x6419c9bc7460868b5306186dffc0afc2ef026eef",
-        "pair_age_hours": 2.4,
+        "pair_age_hours": 3.4,
         "token_name": "Miaomiaocoin",
         "token_symbol": "喵喵"
       },
@@ -3937,7 +5530,7 @@
         "buys_24h": 137,
         "sells_24h": 108,
         "dex_url": "https://dexscreener.com/bsc/0xb1d3cbf4fd0b0bbf08c9c7ac93d5d326c99737ec",
-        "pair_age_hours": 2.4,
+        "pair_age_hours": 3.4,
         "token_name": "狗哥",
         "token_symbol": "狗哥"
       },
@@ -3968,7 +5561,7 @@
         "buys_24h": 32,
         "sells_24h": 22,
         "dex_url": "https://dexscreener.com/bsc/0x7442c6c306cfdf652a6993000cfd2db57a0f7194",
-        "pair_age_hours": 2.5,
+        "pair_age_hours": 3.5,
         "token_name": "AI Ape",
         "token_symbol": "AAI"
       },
@@ -3998,7 +5591,7 @@
         "buys_24h": 35,
         "sells_24h": 16,
         "dex_url": "https://dexscreener.com/bsc/0x0ab23198d46abfbe9431967398999a342095d38a",
-        "pair_age_hours": 2.5,
+        "pair_age_hours": 3.5,
         "token_name": "Alpha Gulf",
         "token_symbol": "AGP"
       },
@@ -4028,7 +5621,7 @@
         "buys_24h": 135,
         "sells_24h": 104,
         "dex_url": "https://dexscreener.com/bsc/0x9be42143241a7d906e9706ae3a0ad6c1c1f5b3fe",
-        "pair_age_hours": 2.5,
+        "pair_age_hours": 3.5,
         "token_name": "Buy and retire",
         "token_symbol": "401k"
       },
@@ -4059,7 +5652,7 @@
         "buys_24h": 19,
         "sells_24h": 6,
         "dex_url": "https://dexscreener.com/bsc/0x0acb1be166dfb5021ea1e9d3198e2ed093df6dc4",
-        "pair_age_hours": 2.5,
+        "pair_age_hours": 3.5,
         "token_name": "FLORK",
         "token_symbol": "FLORK"
       },
@@ -4089,7 +5682,7 @@
         "buys_24h": 141,
         "sells_24h": 109,
         "dex_url": "https://dexscreener.com/bsc/0x49ba8be40bc8baaf93db5dc005d3d563eb376317",
-        "pair_age_hours": 2.5,
+        "pair_age_hours": 3.5,
         "token_name": "狗哥",
         "token_symbol": "狗哥"
       },
@@ -4148,7 +5741,7 @@
         "buys_24h": 9,
         "sells_24h": 3,
         "dex_url": "https://dexscreener.com/bsc/0x198d109e96e9dfd551ae4f89c1dc6bed1c50b60b",
-        "pair_age_hours": 2.5,
+        "pair_age_hours": 3.5,
         "token_name": "Token22",
         "token_symbol": "T2"
       },
@@ -4174,7 +5767,7 @@
         "buys_24h": 45,
         "sells_24h": 1,
         "dex_url": "https://dexscreener.com/bsc/0xc75ddbd610c05ba89bb245b0b7a47093eb27dd07",
-        "pair_age_hours": 2.5,
+        "pair_age_hours": 3.5,
         "token_name": "BOSSDoge",
         "token_symbol": "BOSSDoge"
       },
@@ -4202,7 +5795,7 @@
         "buys_24h": 26,
         "sells_24h": 1,
         "dex_url": "https://dexscreener.com/bsc/0x3a4a15b5d55a3bd2dcdea34c1ea24715364f867f",
-        "pair_age_hours": 2.5,
+        "pair_age_hours": 3.5,
         "token_name": "CLM",
         "token_symbol": "CLM"
       },
@@ -4230,7 +5823,7 @@
         "buys_24h": 22,
         "sells_24h": 4,
         "dex_url": "https://dexscreener.com/bsc/0x74723a2f3d53bd64d3a75c17bae17c963b7cf987",
-        "pair_age_hours": 2.5,
+        "pair_age_hours": 3.5,
         "token_name": "InoAi",
         "token_symbol": "INO"
       },
@@ -4260,7 +5853,7 @@
         "buys_24h": 183,
         "sells_24h": 119,
         "dex_url": "https://dexscreener.com/bsc/0x8402cbb44e8868f28ed42e8c7b677d1ed623a101",
-        "pair_age_hours": 2.5,
+        "pair_age_hours": 3.5,
         "token_name": "Token22",
         "token_symbol": "T2"
       },
@@ -4288,7 +5881,7 @@
         "buys_24h": 44,
         "sells_24h": 1,
         "dex_url": "https://dexscreener.com/bsc/0x1edf7f8be047c317e18a85bd637cf3cb1dfba1da",
-        "pair_age_hours": 2.5,
+        "pair_age_hours": 3.5,
         "token_name": "Cat",
         "token_symbol": "Cat"
       },
@@ -4316,7 +5909,7 @@
         "buys_24h": 44,
         "sells_24h": 1,
         "dex_url": "https://dexscreener.com/bsc/0x32896755feb73fbcd286887b752f671ecad3d29d",
-        "pair_age_hours": 2.6,
+        "pair_age_hours": 3.6,
         "token_name": "LONG",
         "token_symbol": "LONG"
       },
@@ -4344,7 +5937,7 @@
         "buys_24h": 105,
         "sells_24h": 83,
         "dex_url": "https://dexscreener.com/bsc/0x5f1c6dc1ae5110e5264f75b0327a96420aaaddba",
-        "pair_age_hours": 2.6,
+        "pair_age_hours": 3.6,
         "token_name": "Shitcoin",
         "token_symbol": "Shitcoin"
       },
@@ -4375,7 +5968,7 @@
         "buys_24h": 19,
         "sells_24h": 6,
         "dex_url": "https://dexscreener.com/bsc/0xdb4ae5755b4f0cf3f8bce07d00bef8ec325ac633",
-        "pair_age_hours": 2.6,
+        "pair_age_hours": 3.6,
         "token_name": "Eclipse Chain ",
         "token_symbol": "ECLP"
       },
@@ -4405,7 +5998,7 @@
         "buys_24h": 107,
         "sells_24h": 89,
         "dex_url": "https://dexscreener.com/bsc/0x7f0f4548239f9a23ea751c0c0077b68845918bcd",
-        "pair_age_hours": 2.6,
+        "pair_age_hours": 3.6,
         "token_name": "为梁杰财伸张正义",
         "token_symbol": "梁杰财"
       },
@@ -4435,7 +6028,7 @@
         "buys_24h": 14,
         "sells_24h": 2,
         "dex_url": "https://dexscreener.com/bsc/0x721ef07fedb94d5ced90b7b33de88e971492cf17",
-        "pair_age_hours": 2.6,
+        "pair_age_hours": 3.6,
         "token_name": "BOSSDoge",
         "token_symbol": "BOSSDoge"
       },
@@ -4463,7 +6056,7 @@
         "buys_24h": 27,
         "sells_24h": 6,
         "dex_url": "https://dexscreener.com/bsc/0x9471fe5c4326d88c7a6c5e21adde54952347d63d",
-        "pair_age_hours": 2.6,
+        "pair_age_hours": 3.6,
         "token_name": "UNIVERSE (universe.meme)",
         "token_symbol": "UNIVERSE"
       },
@@ -4493,7 +6086,7 @@
         "buys_24h": 143,
         "sells_24h": 112,
         "dex_url": "https://dexscreener.com/bsc/0x31df7fa2c09b1b437f7ea60c1547132032f51258",
-        "pair_age_hours": 2.6,
+        "pair_age_hours": 3.6,
         "token_name": "狗哥",
         "token_symbol": "狗哥"
       },
@@ -4524,7 +6117,7 @@
         "buys_24h": 97,
         "sells_24h": 79,
         "dex_url": "https://dexscreener.com/bsc/0x81a44174f1351654f54308984d87dd158604d60b",
-        "pair_age_hours": 2.6,
+        "pair_age_hours": 3.6,
         "token_name": "The Last Night",
         "token_symbol": "NOX"
       },
@@ -4555,7 +6148,7 @@
         "buys_24h": 110,
         "sells_24h": 39,
         "dex_url": "https://dexscreener.com/bsc/0x791aa27d0b475ae8b48426e3fd0fb997fe7771c2",
-        "pair_age_hours": 2.6,
+        "pair_age_hours": 3.6,
         "token_name": "Trump Meme",
         "token_symbol": "TRUMP"
       },
@@ -4584,7 +6177,7 @@
         "buys_24h": 82,
         "sells_24h": 67,
         "dex_url": "https://dexscreener.com/bsc/0xbd197cce680e70183bca81effafc42beba2face5",
-        "pair_age_hours": 2.7,
+        "pair_age_hours": 3.6,
         "token_name": "Asian Lives Matter",
         "token_symbol": "ALM"
       },
@@ -4664,21 +6257,22 @@
       "source_url": "https://dexscreener.com/solana/meszkdpumf5mvnhnk66htz2j8a5dauxbubq31awpump",
       "chain_label": "Solana",
       "market": {
-        "price_usd": 1.593e-05,
-        "liquidity_usd": 7161.23,
-        "volume_24h_usd": 15299.16,
-        "marketcap_usd": 15909,
-        "change_24h": -35.46,
-        "buys_24h": 390,
-        "sells_24h": 309,
+        "price_usd": 1.408e-05,
+        "liquidity_usd": 6664.65,
+        "volume_24h_usd": 19538.16,
+        "marketcap_usd": 14054,
+        "change_24h": -42.98,
+        "buys_24h": 470,
+        "sells_24h": 362,
         "dex_url": "https://dexscreener.com/solana/7tz8rlagaysvquafve8wkwshmzr9ezb2u4uxsw88fqcb",
-        "pair_age_hours": 4.8,
+        "pair_age_hours": 5.8,
         "token_name": "1000x Before Christmas",
         "token_symbol": "1000XMAS"
       },
       "score": 8,
       "notes": [
         "Kaufdruck 56%",
+        "Starker Preiseinbruch",
         "Wenig Liquidität"
       ],
       "breakthrough": false
@@ -4693,19 +6287,19 @@
       "source_url": "https://dexscreener.com/solana/dx45qv8npshifsthermevuwrhjz4nrneequdxanmpump",
       "chain_label": "Solana",
       "market": {
-        "price_usd": 1.546e-05,
-        "liquidity_usd": 7079.41,
-        "volume_24h_usd": 48155.58,
-        "marketcap_usd": 15467,
-        "change_24h": -35.05,
-        "buys_24h": 1089,
-        "sells_24h": 948,
+        "price_usd": 2.281e-05,
+        "liquidity_usd": 8803.08,
+        "volume_24h_usd": 50959.78,
+        "marketcap_usd": 22815,
+        "change_24h": -4.2,
+        "buys_24h": 1175,
+        "sells_24h": 1029,
         "dex_url": "https://dexscreener.com/solana/g3bg98pmf3rxvjsvzdy3ghwsfcpnyw841r8mcdsuu2kz",
-        "pair_age_hours": 2.9,
+        "pair_age_hours": 4.0,
         "token_name": "POPDOG",
         "token_symbol": "POPDOG"
       },
-      "score": 7,
+      "score": 13,
       "notes": [
         "Wenig Liquidität"
       ],
@@ -4721,19 +6315,19 @@
       "source_url": "https://dexscreener.com/solana/gabctxa7oyhbcek1qxwk64avkr8wpgmdnr4av8htpump",
       "chain_label": "Solana",
       "market": {
-        "price_usd": 0.0001359,
-        "liquidity_usd": 23748.59,
-        "volume_24h_usd": 352145.57,
-        "marketcap_usd": 135932,
-        "change_24h": 381,
-        "buys_24h": 9481,
-        "sells_24h": 3973,
+        "price_usd": 0.000125,
+        "liquidity_usd": 22755.58,
+        "volume_24h_usd": 386520.25,
+        "marketcap_usd": 125026,
+        "change_24h": 342,
+        "buys_24h": 10457,
+        "sells_24h": 4589,
         "dex_url": "https://dexscreener.com/solana/4aknxle1fduyezryqfiruwpqsfmnvy2zahjjzxcnxer2",
-        "pair_age_hours": 7.2,
+        "pair_age_hours": 8.2,
         "token_name": "Satoshit Coin",
         "token_symbol": "SATOSHIT"
       },
-      "score": 38,
+      "score": 37,
       "notes": [
         "Kaufdruck 70%",
         "Wenig Liquidität"
@@ -4750,21 +6344,22 @@
       "source_url": "https://dexscreener.com/solana/bpxbov3pw4rnw47lcp7fafnymsalbcypr4wswsbarkek",
       "chain_label": "Solana",
       "market": {
-        "price_usd": 1.774e-05,
-        "liquidity_usd": 9109.89,
-        "volume_24h_usd": 175893.84,
-        "marketcap_usd": 17749,
-        "change_24h": -27.83,
-        "buys_24h": 3589,
-        "sells_24h": 2658,
+        "price_usd": 1.743e-05,
+        "liquidity_usd": 9000.83,
+        "volume_24h_usd": 233454.47,
+        "marketcap_usd": 17433,
+        "change_24h": -29.12,
+        "buys_24h": 4367,
+        "sells_24h": 3315,
         "dex_url": "https://dexscreener.com/solana/dmt4djygjkaiasvfckan2646x2gjgr9phmqhbuaamyyp",
-        "pair_age_hours": 4.3,
+        "pair_age_hours": 5.3,
         "token_name": "Neuralese",
         "token_symbol": "NEURALESE"
       },
       "score": 15,
       "notes": [
         "Kaufdruck 57%",
+        "Volumen sehr hoch im Verhältnis zur Liquidität, Vorsicht",
         "Wenig Liquidität"
       ],
       "breakthrough": false
@@ -4779,15 +6374,15 @@
       "source_url": "https://dexscreener.com/solana/b5qhfefdkxs4wbht87miyqxwdedgj34c6j5h5kt5pump",
       "chain_label": "Solana",
       "market": {
-        "price_usd": 7.143e-06,
+        "price_usd": 7.079e-06,
         "liquidity_usd": 0,
-        "volume_24h_usd": 36259.66,
-        "marketcap_usd": 7143.48,
-        "change_24h": 125,
+        "volume_24h_usd": 36282.87,
+        "marketcap_usd": 7079,
+        "change_24h": 123,
         "buys_24h": 406,
-        "sells_24h": 348,
+        "sells_24h": 349,
         "dex_url": "https://dexscreener.com/solana/drr4pbfdehuwjj51a6d3izvy8r2yrrytv2yci9snctqg",
-        "pair_age_hours": 4.3,
+        "pair_age_hours": 5.3,
         "token_name": "Womby",
         "token_symbol": "Womby"
       },
@@ -4805,20 +6400,22 @@
       "source_url": "https://dexscreener.com/solana/4hbwtg7hfswcwv9js8p3j5ryxxuuevovbnxniwjqpump",
       "chain_label": "Solana",
       "market": {
-        "price_usd": 1.812e-06,
+        "price_usd": 1.714e-06,
         "liquidity_usd": 0,
-        "volume_24h_usd": 41719.49,
-        "marketcap_usd": 1812.6,
-        "change_24h": -37.47,
+        "volume_24h_usd": 41764.59,
+        "marketcap_usd": 1714.77,
+        "change_24h": -40.84,
         "buys_24h": 788,
-        "sells_24h": 652,
+        "sells_24h": 655,
         "dex_url": "https://dexscreener.com/solana/ahxvobcofa3jx1z71alcduxi5rdhxqacczmzqzz569bj",
-        "pair_age_hours": 4.1,
+        "pair_age_hours": 5.1,
         "token_name": "TrenchTown",
         "token_symbol": "TRENCHTOWN"
       },
       "score": 7,
-      "notes": [],
+      "notes": [
+        "Starker Preiseinbruch"
+      ],
       "breakthrough": false
     },
     {
@@ -4839,7 +6436,7 @@
         "buys_24h": 421,
         "sells_24h": 367,
         "dex_url": "https://dexscreener.com/solana/3mssayaztlj3jbxe3igl3qkvsmdzmbfquu2db9czpuqu",
-        "pair_age_hours": 3.8,
+        "pair_age_hours": 4.8,
         "token_name": "FORK",
         "token_symbol": "fork"
       },
@@ -4865,7 +6462,7 @@
         "buys_24h": 765,
         "sells_24h": 784,
         "dex_url": "https://dexscreener.com/solana/78gxvswbxsbe8piluwgydqcuiy4pgtwn89rv4xqt4rwi",
-        "pair_age_hours": 3.5,
+        "pair_age_hours": 4.5,
         "token_name": "羊年",
         "token_symbol": "Sheep"
       },
@@ -4883,15 +6480,15 @@
       "source_url": "https://dexscreener.com/solana/uh6jukzdovsjrw5fbnz4ihvggt1mphcgxtvf8smpump",
       "chain_label": "Solana",
       "market": {
-        "price_usd": 1.171e-06,
-        "liquidity_usd": 1192.21,
-        "volume_24h_usd": 82272.17,
-        "marketcap_usd": 1171,
-        "change_24h": -95.29,
-        "buys_24h": 1159,
-        "sells_24h": 1385,
+        "price_usd": 1.175e-06,
+        "liquidity_usd": 1196.65,
+        "volume_24h_usd": 82289.89,
+        "marketcap_usd": 1176,
+        "change_24h": -95.27,
+        "buys_24h": 1160,
+        "sells_24h": 1386,
         "dex_url": "https://dexscreener.com/solana/5zs18hgssgddiagwkemz65iixsvvnxckpdubcernqquw",
-        "pair_age_hours": 3.4,
+        "pair_age_hours": 4.4,
         "token_name": "Miaomiaocoin",
         "token_symbol": "MIAOMIAO"
       },
@@ -5075,7 +6672,7 @@
         "buys_24h": 89,
         "sells_24h": 67,
         "dex_url": "https://dexscreener.com/solana/4f7gadwahmww8dbngvbwmmxp7pnf1btyhtbfuwojrpxr",
-        "pair_age_hours": 3.3,
+        "pair_age_hours": 4.3,
         "token_name": "67%",
         "token_symbol": "SXSN"
       },
@@ -5106,7 +6703,7 @@
         "buys_24h": 4202,
         "sells_24h": 1599,
         "dex_url": "https://dexscreener.com/solana/4uybhlbjal4xxavfmpnyhd8vahtyxahqwucasvrozktp",
-        "pair_age_hours": 3.3,
+        "pair_age_hours": 4.3,
         "token_name": "Justice for Liang Jie Cai",
         "token_symbol": "梁杰财"
       },
@@ -5135,7 +6732,7 @@
         "buys_24h": 42,
         "sells_24h": 19,
         "dex_url": "https://dexscreener.com/solana/ahvqv8f5fjqrsubrjwsvrhj35mvvwdclqejpbrryg5j3",
-        "pair_age_hours": 3.3,
+        "pair_age_hours": 4.3,
         "token_name": "URANUS",
         "token_symbol": "URANUS"
       },
@@ -5163,7 +6760,7 @@
         "buys_24h": 187,
         "sells_24h": 53,
         "dex_url": "https://dexscreener.com/solana/5qcvcewjgqjdgxkmbxw3ltienu7pqdqssgdrjuc2wao1",
-        "pair_age_hours": 3.3,
+        "pair_age_hours": 4.3,
         "token_name": "TRAFIGURA TREASURE",
         "token_symbol": "TRATRE"
       },
@@ -5191,7 +6788,7 @@
         "buys_24h": 186,
         "sells_24h": 231,
         "dex_url": "https://dexscreener.com/solana/fh8uvtjk2lbq2gdcmcutnsozpkf4e4k9nysawr6hdxcn",
-        "pair_age_hours": 3.3,
+        "pair_age_hours": 4.3,
         "token_name": "Glumlot",
         "token_symbol": "GLUMLOT"
       },
@@ -5219,7 +6816,7 @@
         "buys_24h": 137,
         "sells_24h": 121,
         "dex_url": "https://dexscreener.com/solana/dxd174m7ymg3mzyquxpcvv7parcudklpmcswcxjrifhb",
-        "pair_age_hours": 3.3,
+        "pair_age_hours": 4.3,
         "token_name": "Christmas Cat",
         "token_symbol": "Xmas Cat"
       },
@@ -5363,7 +6960,7 @@
         "buys_24h": 15,
         "sells_24h": 6,
         "dex_url": "https://dexscreener.com/bsc/0xabdcc0301eb1b5e603b92184b322d23660fbb0ef",
-        "pair_age_hours": 3.4,
+        "pair_age_hours": 4.3,
         "token_name": "Horizon MENA",
         "token_symbol": "HMN"
       },
@@ -5393,7 +6990,7 @@
         "buys_24h": 21,
         "sells_24h": 1,
         "dex_url": "https://dexscreener.com/bsc/0x4e5453606eda5523f25b71f5cccc091e2cea32b7",
-        "pair_age_hours": 3.4,
+        "pair_age_hours": 4.4,
         "token_name": "MEME",
         "token_symbol": "MEME"
       },
@@ -5450,7 +7047,7 @@
         "buys_24h": 139,
         "sells_24h": 110,
         "dex_url": "https://dexscreener.com/bsc/0x99fac20b664f6d1cecacd5babb9878dfba091e11",
-        "pair_age_hours": 3.4,
+        "pair_age_hours": 4.4,
         "token_name": "Miaomiaocoin",
         "token_symbol": "MIAOMIAO"
       },
@@ -5481,7 +7078,7 @@
         "buys_24h": 116,
         "sells_24h": 93,
         "dex_url": "https://dexscreener.com/bsc/0x18156c33c0cf33af6fe75a29d694e3810c574d4b",
-        "pair_age_hours": 3.4,
+        "pair_age_hours": 4.4,
         "token_name": "狗哥",
         "token_symbol": "狗哥"
       },
@@ -5512,7 +7109,7 @@
         "buys_24h": 31,
         "sells_24h": 22,
         "dex_url": "https://dexscreener.com/bsc/0x402d00ae6dc6fb96c50006d1cf76613a998338ba",
-        "pair_age_hours": 3.4,
+        "pair_age_hours": 4.4,
         "token_name": "Spicy Shark",
         "token_symbol": "SPIS"
       },
@@ -5542,7 +7139,7 @@
         "buys_24h": 10,
         "sells_24h": 1,
         "dex_url": "https://dexscreener.com/bsc/0x2b8adf86907e386f17f2c585b5a6ba643a27bb0a",
-        "pair_age_hours": 3.4,
+        "pair_age_hours": 4.4,
         "token_name": "MEME",
         "token_symbol": "MEME"
       },
@@ -5570,7 +7167,7 @@
         "buys_24h": 102,
         "sells_24h": 86,
         "dex_url": "https://dexscreener.com/bsc/0xdbc763b51cf3c4c220579ca876585638602efd3c",
-        "pair_age_hours": 3.4,
+        "pair_age_hours": 4.4,
         "token_name": "Frog Coin",
         "token_symbol": "Frog"
       },
@@ -5600,7 +7197,7 @@
         "buys_24h": 303,
         "sells_24h": 193,
         "dex_url": "https://dexscreener.com/bsc/0x91eb62369adb5f6d66452c8efca51e23a2c12fdc",
-        "pair_age_hours": 3.5,
+        "pair_age_hours": 4.5,
         "token_name": "SatoshiCoin",
         "token_symbol": "SAT"
       },
@@ -5631,7 +7228,7 @@
         "buys_24h": 140,
         "sells_24h": 111,
         "dex_url": "https://dexscreener.com/bsc/0x4f01d2340ef0ea3594820f4de1b8f258eb246418",
-        "pair_age_hours": 3.5,
+        "pair_age_hours": 4.5,
         "token_name": "狗哥",
         "token_symbol": "狗哥"
       },
@@ -5662,7 +7259,7 @@
         "buys_24h": 24,
         "sells_24h": 0,
         "dex_url": "https://dexscreener.com/bsc/0x954b07c41ecf0018728009a8a15a98682581d46f",
-        "pair_age_hours": 3.5,
+        "pair_age_hours": 4.5,
         "token_name": "狗哥",
         "token_symbol": "狗哥"
       },
@@ -5691,7 +7288,7 @@
         "buys_24h": 23,
         "sells_24h": 2,
         "dex_url": "https://dexscreener.com/bsc/0x843668cde618ad32a4ebf9969f519b4722d6f03b",
-        "pair_age_hours": 3.5,
+        "pair_age_hours": 4.5,
         "token_name": "UNIVERSE (universe.meme)",
         "token_symbol": "UNIVERSE"
       },
@@ -5721,7 +7318,7 @@
         "buys_24h": 421,
         "sells_24h": 138,
         "dex_url": "https://dexscreener.com/bsc/0x63d0ab3d5928611c41bc504d162e487f48462c2c",
-        "pair_age_hours": 3.6,
+        "pair_age_hours": 4.6,
         "token_name": "Asian Lives Matter",
         "token_symbol": "ALM"
       },
@@ -5801,15 +7398,15 @@
       "source_url": "https://dexscreener.com/bsc/0xa972b54d70dd704727087801cfe95b7ebeb07777",
       "chain_label": "BNB Chain",
       "market": {
-        "price_usd": 1.544e-05,
-        "liquidity_usd": 10037.62,
-        "volume_24h_usd": 357934.01,
-        "marketcap_usd": 15441,
-        "change_24h": -30.43,
-        "buys_24h": 4072,
-        "sells_24h": 3740,
+        "price_usd": 1.526e-05,
+        "liquidity_usd": 9791.05,
+        "volume_24h_usd": 360095.39,
+        "marketcap_usd": 15268,
+        "change_24h": -31.21,
+        "buys_24h": 4103,
+        "sells_24h": 3763,
         "dex_url": "https://dexscreener.com/bsc/0x49b28edbd565bcb3280c0ca2eb0c207fa1b97fd2",
-        "pair_age_hours": 3.7,
+        "pair_age_hours": 4.7,
         "token_name": "狗哥",
         "token_symbol": "狗哥"
       },
@@ -5838,7 +7435,7 @@
         "buys_24h": 9089,
         "sells_24h": 7128,
         "dex_url": "https://dexscreener.com/solana/wtrxd84leejjobrhhqzgky6ww14levlm88v88sefavb",
-        "pair_age_hours": 3.8,
+        "pair_age_hours": 4.8,
         "token_name": "𝕏",
         "token_symbol": "𝕏"
       },
@@ -5867,7 +7464,7 @@
         "buys_24h": 18834,
         "sells_24h": 9613,
         "dex_url": "https://dexscreener.com/solana/aaw5pltyy86rpgptevgi2516xmkeu2x6s2qvvkhjafwp",
-        "pair_age_hours": 3.9,
+        "pair_age_hours": 4.9,
         "token_name": "401kat",
         "token_symbol": "401k"
       },
@@ -5896,7 +7493,7 @@
         "buys_24h": 18568,
         "sells_24h": 14750,
         "dex_url": "https://dexscreener.com/solana/hscgbbvaezbgwazvhdwvetocexg3egessepa5aollvt7",
-        "pair_age_hours": 3.9,
+        "pair_age_hours": 5.0,
         "token_name": "Antseed",
         "token_symbol": "ANTS"
       },
@@ -5984,7 +7581,7 @@
         "buys_24h": 77,
         "sells_24h": 44,
         "dex_url": "https://dexscreener.com/solana/e158l54ftrzrusp6goefy7uzalcnbqfapwsnw4knpvxr",
-        "pair_age_hours": 6.7,
+        "pair_age_hours": 7.7,
         "token_name": "AI-Nexus",
         "token_symbol": "ANEX"
       },
@@ -6006,19 +7603,19 @@
       "source_url": "https://dexscreener.com/solana/43yakhc3tcsutgsxnxfgw8ukl8vkulufa4m6bninpump",
       "chain_label": "Solana",
       "market": {
-        "price_usd": 0.0007488,
-        "liquidity_usd": 106306.57,
-        "volume_24h_usd": 107258.53,
-        "marketcap_usd": 748762,
-        "change_24h": 22.31,
-        "buys_24h": 3504,
-        "sells_24h": 1449,
+        "price_usd": 0.0007752,
+        "liquidity_usd": 107817.44,
+        "volume_24h_usd": 108469.38,
+        "marketcap_usd": 775166,
+        "change_24h": 26.63,
+        "buys_24h": 3510,
+        "sells_24h": 1451,
         "dex_url": "https://dexscreener.com/solana/caysl4cju1bub9ecvhq4ynqbvt7eug3gczjndcjdf5ju",
-        "pair_age_hours": 16340.4,
+        "pair_age_hours": 16341.5,
         "token_name": "LC SHIB",
         "token_symbol": "LC"
       },
-      "score": 43,
+      "score": 44,
       "notes": [
         "Kaufdruck 71%"
       ],
@@ -6034,19 +7631,19 @@
       "source_url": "https://dexscreener.com/solana/3fwp9a3qxu5kkcsgpnazezmj7ze99w15nktbist8pump",
       "chain_label": "Solana",
       "market": {
-        "price_usd": 3.886e-05,
-        "liquidity_usd": 13103.05,
-        "volume_24h_usd": 1193453.14,
-        "marketcap_usd": 38862,
-        "change_24h": 55.28,
-        "buys_24h": 17533,
-        "sells_24h": 13879,
+        "price_usd": 2.941e-05,
+        "liquidity_usd": 11250.09,
+        "volume_24h_usd": 1200048.45,
+        "marketcap_usd": 29419,
+        "change_24h": 17.55,
+        "buys_24h": 17674,
+        "sells_24h": 13961,
         "dex_url": "https://dexscreener.com/solana/9dzawbwrdryrnrgp3j4wsp3tz5ihzqqsw5qjqmjxjfqf",
-        "pair_age_hours": 18.2,
+        "pair_age_hours": 19.3,
         "token_name": "BALLHOG",
         "token_symbol": "ballhog"
       },
-      "score": 32,
+      "score": 28,
       "notes": [
         "Kaufdruck 56%",
         "Volumen sehr hoch im Verhältnis zur Liquidität, Vorsicht",
@@ -6072,7 +7669,7 @@
         "buys_24h": 592,
         "sells_24h": 487,
         "dex_url": "https://dexscreener.com/solana/dgehw5ebpagfdvkgxdtufsvz6oyu3yohfcybkmbkwdtq",
-        "pair_age_hours": 5.4,
+        "pair_age_hours": 6.5,
         "token_name": "Long",
         "token_symbol": "LONG"
       },
@@ -6098,7 +7695,7 @@
         "buys_24h": 1938,
         "sells_24h": 1492,
         "dex_url": "https://dexscreener.com/solana/5fbgd6bsd85fpfaef1hsrf3a6zr9clirtbz2wmb2qvak",
-        "pair_age_hours": 8.5,
+        "pair_age_hours": 9.5,
         "token_name": "justice for arturo",
         "token_symbol": "ARTURO"
       },
@@ -6126,7 +7723,7 @@
         "buys_24h": 6340,
         "sells_24h": 3928,
         "dex_url": "https://dexscreener.com/solana/74xszr7jhnfppkehzugvwfvkmv193wy4dmvkccspczmt",
-        "pair_age_hours": 5.5,
+        "pair_age_hours": 6.6,
         "token_name": "The 9 Lazarean Bisons",
         "token_symbol": "BISONS"
       },
@@ -6157,7 +7754,7 @@
         "buys_24h": 198,
         "sells_24h": 92,
         "dex_url": "https://dexscreener.com/solana/dol168w99p7c4wumsg4tdnscpbbb4ymvpv1csbshismh",
-        "pair_age_hours": 4.9,
+        "pair_age_hours": 6.0,
         "token_name": "Tinted",
         "token_symbol": "TINTED"
       },
@@ -6177,21 +7774,21 @@
       "source_url": "https://dexscreener.com/solana/22jw74yvf17clm1kmavmhsqunxsmmq3s5ssmnnanpump",
       "chain_label": "Solana",
       "market": {
-        "price_usd": 8.674e-06,
+        "price_usd": 1.143e-05,
         "liquidity_usd": 0,
-        "volume_24h_usd": 45948.36,
-        "marketcap_usd": 8674.01,
-        "change_24h": 39.87,
-        "buys_24h": 478,
-        "sells_24h": 384,
+        "volume_24h_usd": 47352.94,
+        "marketcap_usd": 11432.57,
+        "change_24h": 54.35,
+        "buys_24h": 508,
+        "sells_24h": 387,
         "dex_url": "https://dexscreener.com/solana/4ealzi21xhe25mpxfgqpqfbbutxhtsp1imgwjq3kqwd5",
-        "pair_age_hours": 45.6,
+        "pair_age_hours": 46.6,
         "token_name": "Lil Pump",
         "token_symbol": "LilPump"
       },
-      "score": 12,
+      "score": 14,
       "notes": [
-        "Kaufdruck 55%"
+        "Kaufdruck 57%"
       ],
       "breakthrough": false
     },
@@ -6205,15 +7802,15 @@
       "source_url": "https://dexscreener.com/solana/cov9gqjs1hzijhtsodftpqz2fmocbmauc8xvfq3gmicg",
       "chain_label": "Solana",
       "market": {
-        "price_usd": 1.554e-06,
-        "liquidity_usd": 1515.36,
-        "volume_24h_usd": 39882.72,
-        "marketcap_usd": 1555,
-        "change_24h": -93.7,
+        "price_usd": 1.382e-06,
+        "liquidity_usd": 1368.45,
+        "volume_24h_usd": 39954.97,
+        "marketcap_usd": 1383,
+        "change_24h": -94.4,
         "buys_24h": 910,
-        "sells_24h": 843,
+        "sells_24h": 850,
         "dex_url": "https://dexscreener.com/solana/2rvefuywzulrsal2jhqshxzdtrwc6smaakjqr5v6dnpf",
-        "pair_age_hours": 3.8,
+        "pair_age_hours": 4.8,
         "token_name": "Infinite Callout Glitch",
         "token_symbol": "ICG"
       },
@@ -6243,7 +7840,7 @@
         "buys_24h": 2,
         "sells_24h": 0,
         "dex_url": "https://dexscreener.com/bsc/0xc326b1613d8f6a37ed31cdd6b2fd6b029adf5fc9",
-        "pair_age_hours": 363.6,
+        "pair_age_hours": 364.6,
         "token_name": "Tether ՍՏⅮ",
         "token_symbol": "ՍՏⅮꓔ"
       },
@@ -6271,7 +7868,7 @@
         "buys_24h": 31,
         "sells_24h": 23,
         "dex_url": "https://dexscreener.com/bsc/0x434d380b7e7e4004b0cf91a24252d3d0f9d64f33",
-        "pair_age_hours": 4.5,
+        "pair_age_hours": 5.5,
         "token_name": "伤心青蛙",
         "token_symbol": "伤心青"
       },
@@ -6299,7 +7896,7 @@
         "buys_24h": 104,
         "sells_24h": 85,
         "dex_url": "https://dexscreener.com/bsc/0xc7929308dc8f6d05480287d0df149412acb32494",
-        "pair_age_hours": 4.5,
+        "pair_age_hours": 5.5,
         "token_name": "Frog Coin",
         "token_symbol": "Frog"
       },
@@ -6330,7 +7927,7 @@
         "buys_24h": 506,
         "sells_24h": 419,
         "dex_url": "https://dexscreener.com/bsc/0xa9dc039d751381343b0c57aea3a3e0d0440a990b",
-        "pair_age_hours": 4.5,
+        "pair_age_hours": 5.5,
         "token_name": "Asian Lives Matter",
         "token_symbol": "ALM"
       },
@@ -6360,7 +7957,7 @@
         "buys_24h": 134,
         "sells_24h": 111,
         "dex_url": "https://dexscreener.com/bsc/0xbe4599d17ef8a9a6cccb6ce46daf5d3b8327aa2e",
-        "pair_age_hours": 4.5,
+        "pair_age_hours": 5.5,
         "token_name": "伤心青蛙",
         "token_symbol": "伤心青"
       },
@@ -6390,7 +7987,7 @@
         "buys_24h": 4900,
         "sells_24h": 5466,
         "dex_url": "https://dexscreener.com/solana/8zaufsaumpx7wvzfnzf5vsgkjpwra48ccc4dsslabvnd",
-        "pair_age_hours": 4.5,
+        "pair_age_hours": 5.5,
         "token_name": "Memes Into Money",
         "token_symbol": "MIM"
       },
@@ -6419,7 +8016,7 @@
         "buys_24h": 734,
         "sells_24h": 1290,
         "dex_url": "https://dexscreener.com/solana/38ne8xyrffbzmvajwvepujyrkxxekwnmxwhjrhsct3fu",
-        "pair_age_hours": 4.5,
+        "pair_age_hours": 5.6,
         "token_name": "One GIF Fits All",
         "token_symbol": "ONEGIF"
       },
@@ -6449,7 +8046,7 @@
         "buys_24h": 72,
         "sells_24h": 63,
         "dex_url": "https://dexscreener.com/solana/8l3do79neqrweal3ozezotkwomffrdczvb1n3rwbo4cu",
-        "pair_age_hours": 4.5,
+        "pair_age_hours": 5.6,
         "token_name": "HoHoHell",
         "token_symbol": "HOHO"
       },
@@ -6479,7 +8076,7 @@
         "buys_24h": 75,
         "sells_24h": 66,
         "dex_url": "https://dexscreener.com/solana/6mwkee1ene5r8nawoyoz5efhipjfzlqyx2yx96fs4lbr",
-        "pair_age_hours": 4.5,
+        "pair_age_hours": 5.6,
         "token_name": "Quant",
         "token_symbol": "QUANT"
       },
@@ -6507,7 +8104,7 @@
         "buys_24h": 3728,
         "sells_24h": 2714,
         "dex_url": "https://dexscreener.com/solana/ep7ytrxoaomfzzbrstdqsycn9sgpud8p7359ptqzqkd",
-        "pair_age_hours": 4.5,
+        "pair_age_hours": 5.6,
         "token_name": "Shitcoin",
         "token_symbol": "Shitcoin"
       },
@@ -6535,7 +8132,7 @@
         "buys_24h": 323,
         "sells_24h": 134,
         "dex_url": "https://dexscreener.com/solana/4gvq3qcaazpsazkg35dyqntbua32h9mzzjqf76j34kkj",
-        "pair_age_hours": 4.5,
+        "pair_age_hours": 5.6,
         "token_name": "BitJesus",
         "token_symbol": "BitJesus"
       },
@@ -6564,7 +8161,7 @@
         "buys_24h": 49,
         "sells_24h": 43,
         "dex_url": "https://dexscreener.com/solana/bnubp6rxmtyhfaxvsrwyjjyucrys7cbf6qfwtcecxvff",
-        "pair_age_hours": 4.5,
+        "pair_age_hours": 5.6,
         "token_name": "Late Filing",
         "token_symbol": "LATE"
       },
@@ -6593,7 +8190,7 @@
         "buys_24h": 31,
         "sells_24h": 24,
         "dex_url": "https://dexscreener.com/bsc/0xa25378ff2d915910f558975f196b6319b546b51d",
-        "pair_age_hours": 4.6,
+        "pair_age_hours": 5.6,
         "token_name": "ADIDAS",
         "token_symbol": "ADIDAS"
       },
@@ -6623,7 +8220,7 @@
         "buys_24h": 1,
         "sells_24h": 0,
         "dex_url": "https://dexscreener.com/bsc/0x269b91b5e065a9d961aede92c5739b7699a385e5",
-        "pair_age_hours": 4.6,
+        "pair_age_hours": 5.6,
         "token_name": "OZAK AI",
         "token_symbol": "OZ"
       },
@@ -6649,7 +8246,7 @@
         "buys_24h": 98,
         "sells_24h": 75,
         "dex_url": "https://dexscreener.com/bsc/0x6e4255e00171faf1208a16a9fe43b155e49405c1",
-        "pair_age_hours": 4.6,
+        "pair_age_hours": 5.6,
         "token_name": "伤心青蛙",
         "token_symbol": "伤心青"
       },
@@ -6680,7 +8277,7 @@
         "buys_24h": 20,
         "sells_24h": 5,
         "dex_url": "https://dexscreener.com/bsc/0xc905e331ab792174d0cb7ff0175d94fddf548231",
-        "pair_age_hours": 4.6,
+        "pair_age_hours": 5.6,
         "token_name": "Minimax Group Tokenized bStocks",
         "token_symbol": "MINIMAXB"
       },
@@ -6710,7 +8307,7 @@
         "buys_24h": 33,
         "sells_24h": 1,
         "dex_url": "https://dexscreener.com/bsc/0x44985b8f2c2b3cebc6307a1753465cb163a83325",
-        "pair_age_hours": 4.6,
+        "pair_age_hours": 5.6,
         "token_name": "Pe",
         "token_symbol": "Pe"
       },
@@ -6738,7 +8335,7 @@
         "buys_24h": 30,
         "sells_24h": 18,
         "dex_url": "https://dexscreener.com/bsc/0x77900a11b6612ccee95ca03d3a45a6d8af375b00",
-        "pair_age_hours": 4.6,
+        "pair_age_hours": 5.6,
         "token_name": "4",
         "token_symbol": "4"
       },
@@ -6957,1725 +8554,6 @@
         "Starker Preiseinbruch"
       ],
       "breakthrough": false
-    },
-    {
-      "source": "BNB Meme",
-      "chain": "bsc",
-      "address": "0x1fc0f8f7c6873dea60a0a753ed2e00144a6a0f6d",
-      "name": "小蚂蚁",
-      "symbol": "小蚂蚁",
-      "listed_at": "2026-12-08T15:11:01Z",
-      "source_url": "https://dexscreener.com/bsc/0x1fc0f8f7c6873dea60a0a753ed2e00144a6a0f6d",
-      "chain_label": "BNB Chain",
-      "market": {
-        "price_usd": 4.772e-12,
-        "liquidity_usd": 0,
-        "volume_24h_usd": 4001.9,
-        "marketcap_usd": 0,
-        "change_24h": -100,
-        "buys_24h": 43,
-        "sells_24h": 1,
-        "dex_url": "https://dexscreener.com/bsc/0x178a9476dbb6eb922e0ede0fad4ce1fdfa518a68",
-        "pair_age_hours": 4.7,
-        "token_name": "小蚂蚁",
-        "token_symbol": "小蚂蚁"
-      },
-      "score": 0,
-      "notes": [
-        "Starker Preiseinbruch"
-      ],
-      "breakthrough": false
-    },
-    {
-      "source": "BNB Meme",
-      "chain": "bsc",
-      "address": "0x7a84efd91d90abe37c2b6ba49007ad16c8937777",
-      "name": "José Luis",
-      "symbol": "José",
-      "listed_at": "2026-12-08T15:10:40Z",
-      "source_url": "https://dexscreener.com/bsc/0x7a84efd91d90abe37c2b6ba49007ad16c8937777",
-      "chain_label": "BNB Chain",
-      "market": {
-        "price_usd": 7.539e-11,
-        "liquidity_usd": 0,
-        "volume_24h_usd": 3808.06,
-        "marketcap_usd": 0,
-        "change_24h": -100,
-        "buys_24h": 39,
-        "sells_24h": 34,
-        "dex_url": "https://dexscreener.com/bsc/0xef0ad0919b9dd2367d098c93c1c02119b0dc1d0d",
-        "pair_age_hours": 4.7,
-        "token_name": "José Luis",
-        "token_symbol": "José"
-      },
-      "score": 0,
-      "notes": [
-        "Starker Preiseinbruch"
-      ],
-      "breakthrough": false
-    },
-    {
-      "source": "BNB Meme",
-      "chain": "bsc",
-      "address": "0x226b45e57341dcc89c2a76fb2d8843aa3e8c39f3",
-      "name": "PEDE",
-      "symbol": "PEDE",
-      "listed_at": "2026-12-08T15:10:26Z",
-      "source_url": "https://dexscreener.com/bsc/0x226b45e57341dcc89c2a76fb2d8843aa3e8c39f3",
-      "chain_label": "BNB Chain",
-      "market": {
-        "price_usd": 9.189e-12,
-        "liquidity_usd": 0,
-        "volume_24h_usd": 990.1,
-        "marketcap_usd": 0,
-        "change_24h": -100,
-        "buys_24h": 18,
-        "sells_24h": 1,
-        "dex_url": "https://dexscreener.com/bsc/0x46d0c4d7752ac750ad0dc7fd2f0b262eb69e5cd1",
-        "pair_age_hours": 4.7,
-        "token_name": "PEDE",
-        "token_symbol": "PEDE"
-      },
-      "score": 0,
-      "notes": [
-        "Starker Preiseinbruch"
-      ],
-      "breakthrough": false
-    },
-    {
-      "source": "BNB Meme",
-      "chain": "bsc",
-      "address": "0x4701ffbb513c50aff811984b227257ced4c1e777",
-      "name": "Frog Coin",
-      "symbol": "Frog",
-      "listed_at": "2026-12-08T15:10:25Z",
-      "source_url": "https://dexscreener.com/bsc/0x4701ffbb513c50aff811984b227257ced4c1e777",
-      "chain_label": "BNB Chain",
-      "market": {
-        "price_usd": 5.982e-11,
-        "liquidity_usd": 0.03,
-        "volume_24h_usd": 17165.86,
-        "marketcap_usd": 0,
-        "change_24h": -100,
-        "buys_24h": 114,
-        "sells_24h": 95,
-        "dex_url": "https://dexscreener.com/bsc/0x23e965820b165738cac811a240ae2b823e408475",
-        "pair_age_hours": 4.7,
-        "token_name": "Frog Coin",
-        "token_symbol": "Frog"
-      },
-      "score": 7,
-      "notes": [
-        "Volumen sehr hoch im Verhältnis zur Liquidität, Vorsicht",
-        "Starker Preiseinbruch",
-        "Wenig Liquidität"
-      ],
-      "breakthrough": false
-    },
-    {
-      "source": "BNB Meme",
-      "chain": "bsc",
-      "address": "0xb222c917594e47862810083bfd5f2c4d742e7777",
-      "name": "The Asian American Foundation",
-      "symbol": "TAAF",
-      "listed_at": "2026-12-08T15:10:10Z",
-      "source_url": "https://dexscreener.com/bsc/0xb222c917594e47862810083bfd5f2c4d742e7777",
-      "chain_label": "BNB Chain",
-      "market": {
-        "price_usd": 1.049e-09,
-        "liquidity_usd": 0.08,
-        "volume_24h_usd": 28374.08,
-        "marketcap_usd": 0,
-        "change_24h": -100,
-        "buys_24h": 141,
-        "sells_24h": 115,
-        "dex_url": "https://dexscreener.com/bsc/0x1d7b6a8d17745cf4cc839cf01357d0d6d52abf10",
-        "pair_age_hours": 4.7,
-        "token_name": "The Asian American Foundation",
-        "token_symbol": "TAAF"
-      },
-      "score": 8,
-      "notes": [
-        "Kaufdruck 55%",
-        "Volumen sehr hoch im Verhältnis zur Liquidität, Vorsicht",
-        "Starker Preiseinbruch",
-        "Wenig Liquidität"
-      ],
-      "breakthrough": false
-    },
-    {
-      "source": "BNB Meme",
-      "chain": "bsc",
-      "address": "0x44c70b0265d1c7ebb19dd011399394a909940b78",
-      "name": "Captain Alpaca",
-      "symbol": "CAPTAALPAC",
-      "listed_at": "2026-12-08T15:09:06Z",
-      "source_url": "https://dexscreener.com/bsc/0x44c70b0265d1c7ebb19dd011399394a909940b78",
-      "chain_label": "BNB Chain",
-      "market": {
-        "price_usd": 5.003e-13,
-        "liquidity_usd": 0,
-        "volume_24h_usd": 153.39,
-        "marketcap_usd": 0,
-        "change_24h": -100,
-        "buys_24h": 69,
-        "sells_24h": 16,
-        "dex_url": "https://dexscreener.com/bsc/0xaaf3ddf3113a741bc67241c653803a096402d24a",
-        "pair_age_hours": 4.7,
-        "token_name": "Captain Alpaca",
-        "token_symbol": "CAPTAALPAC"
-      },
-      "score": 0,
-      "notes": [
-        "Starker Preiseinbruch"
-      ],
-      "breakthrough": false
-    },
-    {
-      "source": "BNB Meme",
-      "chain": "bsc",
-      "address": "0xe3eaee9f9105bb5dec3e504b1045c08146788888",
-      "name": "LIN",
-      "symbol": "LIN",
-      "listed_at": "2026-12-08T15:08:39Z",
-      "source_url": "https://dexscreener.com/bsc/0xe3eaee9f9105bb5dec3e504b1045c08146788888",
-      "chain_label": "BNB Chain",
-      "market": {
-        "price_usd": 2.542e-05,
-        "liquidity_usd": 7.14,
-        "volume_24h_usd": 145.57,
-        "marketcap_usd": 25420,
-        "change_24h": -99.58,
-        "buys_24h": 10,
-        "sells_24h": 1,
-        "dex_url": "https://dexscreener.com/bsc/0x886786e7f5bbdedee1e4ae76bb082b9a008f7a58",
-        "pair_age_hours": 4.7,
-        "token_name": "LIN",
-        "token_symbol": "LIN"
-      },
-      "score": 0,
-      "notes": [
-        "Volumen sehr hoch im Verhältnis zur Liquidität, Vorsicht",
-        "Starker Preiseinbruch",
-        "Wenig Liquidität"
-      ],
-      "breakthrough": false
-    },
-    {
-      "source": "BNB Meme",
-      "chain": "bsc",
-      "address": "0x9e22d316036bad4f1a683039e1dfbdbb58e67777",
-      "name": "Shitcoin",
-      "symbol": "Shitcoin",
-      "listed_at": "2026-12-08T15:08:21Z",
-      "source_url": "https://dexscreener.com/bsc/0x9e22d316036bad4f1a683039e1dfbdbb58e67777",
-      "chain_label": "BNB Chain",
-      "market": {
-        "price_usd": 7.878e-11,
-        "liquidity_usd": 0,
-        "volume_24h_usd": 3631.59,
-        "marketcap_usd": 0,
-        "change_24h": -100,
-        "buys_24h": 46,
-        "sells_24h": 33,
-        "dex_url": "https://dexscreener.com/bsc/0x4c0a59443ce3b45e33e5650fd90e8fea8404f55b",
-        "pair_age_hours": 4.7,
-        "token_name": "Shitcoin",
-        "token_symbol": "Shitcoin"
-      },
-      "score": 0,
-      "notes": [
-        "Starker Preiseinbruch"
-      ],
-      "breakthrough": false
-    },
-    {
-      "source": "BNB Meme",
-      "chain": "bsc",
-      "address": "0x13f144b4e1b5bd66924069b8a32b562fce233691",
-      "name": "Wrapped wAGT V3",
-      "symbol": "wAGT",
-      "listed_at": "2026-12-08T15:08:15Z",
-      "source_url": "https://dexscreener.com/bsc/0x13f144b4e1b5bd66924069b8a32b562fce233691",
-      "chain_label": "BNB Chain",
-      "market": {
-        "price_usd": 447.96,
-        "liquidity_usd": 291747.82,
-        "volume_24h_usd": 3689.1,
-        "marketcap_usd": 452449700000,
-        "change_24h": 1.51,
-        "buys_24h": 59,
-        "sells_24h": 42,
-        "dex_url": "https://dexscreener.com/bsc/0x8c0e2f0af93df30d79966e112614b52ebffaa45d",
-        "pair_age_hours": 4.7,
-        "token_name": "Wrapped wAGT V3",
-        "token_symbol": "wAGT"
-      },
-      "score": 44,
-      "notes": [
-        "Kaufdruck 58%"
-      ],
-      "breakthrough": false
-    },
-    {
-      "source": "BNB Meme",
-      "chain": "bsc",
-      "address": "0xbde16bb331bfc2034ebb392adc804634a049b994",
-      "name": "Cat",
-      "symbol": "Cat",
-      "listed_at": "2026-12-08T15:07:58Z",
-      "source_url": "https://dexscreener.com/bsc/0xbde16bb331bfc2034ebb392adc804634a049b994",
-      "chain_label": "BNB Chain",
-      "market": {
-        "price_usd": 3.946e-12,
-        "liquidity_usd": 0,
-        "volume_24h_usd": 360.11,
-        "marketcap_usd": 0,
-        "change_24h": -100,
-        "buys_24h": 11,
-        "sells_24h": 2,
-        "dex_url": "https://dexscreener.com/bsc/0xa81dc78405dfbc3f1614c574a44c5efd27550366",
-        "pair_age_hours": 4.8,
-        "token_name": "Cat",
-        "token_symbol": "Cat"
-      },
-      "score": 0,
-      "notes": [
-        "Starker Preiseinbruch"
-      ],
-      "breakthrough": false
-    },
-    {
-      "source": "BNB Meme",
-      "chain": "bsc",
-      "address": "0xe00b6bdd8d840285acc4728aa1146f0fe3d3c685",
-      "name": "Infinity Pearl",
-      "symbol": "IFP",
-      "listed_at": "2026-12-08T15:07:15Z",
-      "source_url": "https://dexscreener.com/bsc/0xe00b6bdd8d840285acc4728aa1146f0fe3d3c685",
-      "chain_label": "BNB Chain",
-      "market": {
-        "price_usd": 5.274e-06,
-        "liquidity_usd": 0.05,
-        "volume_24h_usd": 1869.43,
-        "marketcap_usd": 5,
-        "change_24h": -99.84,
-        "buys_24h": 37,
-        "sells_24h": 17,
-        "dex_url": "https://dexscreener.com/bsc/0x671d3771ea171f38ac5614b6bb60b49fe5d0d6e6",
-        "pair_age_hours": 4.8,
-        "token_name": "Infinity Pearl",
-        "token_symbol": "IFP"
-      },
-      "score": 0,
-      "notes": [
-        "Volumen sehr hoch im Verhältnis zur Liquidität, Vorsicht",
-        "Starker Preiseinbruch",
-        "Wenig Liquidität"
-      ],
-      "breakthrough": false
-    },
-    {
-      "source": "BNB Meme",
-      "chain": "bsc",
-      "address": "0x9102f30119cf262ee6907ae51ab5ba40b2507777",
-      "name": "Bill",
-      "symbol": "Bill",
-      "listed_at": "2026-12-08T15:06:32Z",
-      "source_url": "https://dexscreener.com/bsc/0x9102f30119cf262ee6907ae51ab5ba40b2507777",
-      "chain_label": "BNB Chain",
-      "market": {
-        "price_usd": 1.219e-10,
-        "liquidity_usd": 0,
-        "volume_24h_usd": 3499.59,
-        "marketcap_usd": 0,
-        "change_24h": -100,
-        "buys_24h": 42,
-        "sells_24h": 34,
-        "dex_url": "https://dexscreener.com/bsc/0xb7004567e371db3413b322027e30fb7d6962815d",
-        "pair_age_hours": 4.8,
-        "token_name": "Bill",
-        "token_symbol": "Bill"
-      },
-      "score": 0,
-      "notes": [
-        "Starker Preiseinbruch"
-      ],
-      "breakthrough": false
-    },
-    {
-      "source": "Pump.fun",
-      "chain": "solana",
-      "address": "BuLztT62r5ybuJYoSe42s2afhmAtNnK9DMxSdTPtakN9",
-      "name": "UBF",
-      "symbol": "UBF",
-      "listed_at": "2026-12-08T14:59:38Z",
-      "source_url": "https://pump.fun/coin/BuLztT62r5ybuJYoSe42s2afhmAtNnK9DMxSdTPtakN9",
-      "chain_label": "Solana",
-      "market": {
-        "price_usd": 8.825e-07,
-        "liquidity_usd": 0,
-        "volume_24h_usd": 16906278.41,
-        "marketcap_usd": 883,
-        "change_24h": -97.19,
-        "buys_24h": 17010,
-        "sells_24h": 15024,
-        "dex_url": "https://dexscreener.com/solana/9c1bausmjeud37cukiszhzkvxp3cwqdm4qr6k8s7pobw",
-        "pair_age_hours": 4.9,
-        "token_name": "UBF",
-        "token_symbol": "UBF"
-      },
-      "score": 32,
-      "notes": [
-        "Starker Preiseinbruch"
-      ],
-      "breakthrough": false
-    },
-    {
-      "source": "BNB Meme",
-      "chain": "bsc",
-      "address": "0x9aade463cad4581fafcf887eb792b6d8a6587777",
-      "name": "The Asian American Foundation",
-      "symbol": "TAAF",
-      "listed_at": "2026-12-08T14:42:42Z",
-      "source_url": "https://dexscreener.com/bsc/0x9aade463cad4581fafcf887eb792b6d8a6587777",
-      "chain_label": "BNB Chain",
-      "market": {
-        "price_usd": 7.382e-06,
-        "liquidity_usd": 6923.22,
-        "volume_24h_usd": 364984.43,
-        "marketcap_usd": 7383,
-        "change_24h": -71.45,
-        "buys_24h": 4638,
-        "sells_24h": 4206,
-        "dex_url": "https://dexscreener.com/bsc/0xdb18b6a8696596e3b17fd8b9889ec73dfcae3768",
-        "pair_age_hours": 5.2,
-        "token_name": "The Asian American Foundation",
-        "token_symbol": "TAAF"
-      },
-      "score": 19,
-      "notes": [
-        "Volumen sehr hoch im Verhältnis zur Liquidität, Vorsicht",
-        "Starker Preiseinbruch",
-        "Wenig Liquidität"
-      ],
-      "breakthrough": false
-    },
-    {
-      "source": "Pump.fun",
-      "chain": "solana",
-      "address": "6itiiRbJ2tDdDjSdFeu1pM3wdBX4se7YSrTc7gVBskug",
-      "name": "Quantum Resistant Ledger",
-      "symbol": "QRL",
-      "listed_at": "2026-12-08T14:41:44Z",
-      "source_url": "https://pump.fun/coin/6itiiRbJ2tDdDjSdFeu1pM3wdBX4se7YSrTc7gVBskug",
-      "chain_label": "Solana",
-      "market": {
-        "price_usd": 0.0001479,
-        "liquidity_usd": 161511.22,
-        "volume_24h_usd": 28751893.39,
-        "marketcap_usd": 147992,
-        "change_24h": 366,
-        "buys_24h": 42333,
-        "sells_24h": 21105,
-        "dex_url": "https://dexscreener.com/solana/dfpjj4pk5whkmmbpkiovqrbtg1kg4ycc7sonrbnn9d3v",
-        "pair_age_hours": 5.2,
-        "token_name": "Quantum Resistant Ledger",
-        "token_symbol": "QRL"
-      },
-      "score": 63,
-      "notes": [
-        "Kaufdruck 67%",
-        "Volumen sehr hoch im Verhältnis zur Liquidität, Vorsicht"
-      ],
-      "breakthrough": false
-    },
-    {
-      "source": "BNB Meme",
-      "chain": "bsc",
-      "address": "0x2599e20731a3108c4a52c08fe363b5fa01ea7777",
-      "name": "KIT",
-      "symbol": "KIT",
-      "listed_at": "2026-12-08T14:39:07Z",
-      "source_url": "https://dexscreener.com/bsc/0x2599e20731a3108c4a52c08fe363b5fa01ea7777",
-      "chain_label": "BNB Chain",
-      "market": {
-        "price_usd": 3.018e-06,
-        "liquidity_usd": 4259.36,
-        "volume_24h_usd": 556614.04,
-        "marketcap_usd": 3019,
-        "change_24h": -92.78,
-        "buys_24h": 1266,
-        "sells_24h": 1178,
-        "dex_url": "https://dexscreener.com/bsc/0xf165afa91fdccdc4e080d9b7103f9994892ba5cb",
-        "pair_age_hours": 5.2,
-        "token_name": "KIT",
-        "token_symbol": "KIT"
-      },
-      "score": 18,
-      "notes": [
-        "Volumen sehr hoch im Verhältnis zur Liquidität, Vorsicht",
-        "Starker Preiseinbruch",
-        "Wenig Liquidität"
-      ],
-      "breakthrough": false
-    },
-    {
-      "source": "DexScreener",
-      "chain": "solana",
-      "address": "AsSWrJhrrRLMcU6F2KgUxWmWBNfnSM6CVuWWVDp6pump",
-      "name": "CORGI INU",
-      "symbol": "CORGI",
-      "listed_at": "2026-12-08T14:17:10.627267+00:00",
-      "source_url": "https://dexscreener.com/solana/asswrjhrrrlmcu6f2kguxwmwbnfnsm6cvuwwvdp6pump",
-      "chain_label": "Solana",
-      "market": {
-        "price_usd": 1.54e-05,
-        "liquidity_usd": 0,
-        "volume_24h_usd": 32702.59,
-        "marketcap_usd": 15406.07,
-        "change_24h": 50.74,
-        "buys_24h": 1224,
-        "sells_24h": 767,
-        "dex_url": "https://dexscreener.com/solana/e8nzmmsw2h4lotbx8u7s7emn2xghumkhkbr8w51havh8",
-        "pair_age_hours": 25.8,
-        "token_name": "CORGI INU",
-        "token_symbol": "CORGI"
-      },
-      "score": 16,
-      "notes": [
-        "Kaufdruck 61%"
-      ],
-      "breakthrough": false
-    },
-    {
-      "source": "DexScreener",
-      "chain": "solana",
-      "address": "J3YGucjN813yWeCER9FNKZhy8yLstFhitMn8CbAgpump",
-      "name": "Lucy",
-      "symbol": "Lucy",
-      "listed_at": "2026-12-08T14:17:10.627245+00:00",
-      "source_url": "https://dexscreener.com/solana/j3ygucjn813ywecer9fnkzhy8ylstfhitmn8cbagpump",
-      "chain_label": "Solana",
-      "market": {
-        "price_usd": 4.269e-05,
-        "liquidity_usd": 13809.71,
-        "volume_24h_usd": 79931.34,
-        "marketcap_usd": 42699,
-        "change_24h": -21.44,
-        "buys_24h": 1897,
-        "sells_24h": 1466,
-        "dex_url": "https://dexscreener.com/solana/9oweiderd9yfycfxq5pcs6jsimfoz9dwnclgc475esev",
-        "pair_age_hours": 104.9,
-        "token_name": "Lucy",
-        "token_symbol": "Lucy"
-      },
-      "score": 14,
-      "notes": [
-        "Kaufdruck 56%",
-        "Wenig Liquidität"
-      ],
-      "breakthrough": false
-    },
-    {
-      "source": "DexScreener",
-      "chain": "solana",
-      "address": "GLD4EL1xa9aFScbAiCys2Ej2T3bJhSYANfGyDxYipump",
-      "name": "catmas",
-      "symbol": "CATMAS",
-      "listed_at": "2026-12-08T14:17:10.103403+00:00",
-      "source_url": "https://dexscreener.com/solana/gld4el1xa9afscbaicys2ej2t3bjhsyanfgydxyipump",
-      "chain_label": "Solana",
-      "market": {
-        "price_usd": 1.363e-05,
-        "liquidity_usd": 0,
-        "volume_24h_usd": 55529.28,
-        "marketcap_usd": 13634.36,
-        "change_24h": 497,
-        "buys_24h": 1221,
-        "sells_24h": 657,
-        "dex_url": "https://dexscreener.com/solana/fc8azwrqvrenshmibyakfjnlfgsudpbe2sc836fajnde",
-        "pair_age_hours": 7.9,
-        "token_name": "catmas",
-        "token_symbol": "CATMAS"
-      },
-      "score": 29,
-      "notes": [
-        "Kaufdruck 65%"
-      ],
-      "breakthrough": false
-    },
-    {
-      "source": "DexScreener",
-      "chain": "solana",
-      "address": "JD96QWVWs53RtS2V3Cdn4X2BFrC4KU8LuVAbVDRppump",
-      "name": "Remix",
-      "symbol": "REMIX",
-      "listed_at": "2026-12-08T14:17:10.103399+00:00",
-      "source_url": "https://dexscreener.com/solana/jd96qwvws53rts2v3cdn4x2bfrc4ku8luvabvdrppump",
-      "chain_label": "Solana",
-      "market": {
-        "price_usd": 1.654e-06,
-        "liquidity_usd": 0,
-        "volume_24h_usd": 13990.71,
-        "marketcap_usd": 1654.9,
-        "change_24h": -44.17,
-        "buys_24h": 303,
-        "sells_24h": 277,
-        "dex_url": "https://dexscreener.com/solana/gompo92ny1ht13khh4bzzqswadgfbx5kubet22xm8dai",
-        "pair_age_hours": 6.7,
-        "token_name": "Remix",
-        "token_symbol": "REMIX"
-      },
-      "score": 6,
-      "notes": [
-        "Starker Preiseinbruch"
-      ],
-      "breakthrough": false
-    },
-    {
-      "source": "DexScreener",
-      "chain": "bsc",
-      "address": "0x08d5Aea49118C83AdE98E3139Ff6b2E4845c7777",
-      "name": "黄种人的命也是命",
-      "symbol": "黄命贵",
-      "listed_at": "2026-12-08T14:17:10.103395+00:00",
-      "source_url": "https://dexscreener.com/bsc/0x08d5aea49118c83ade98e3139ff6b2e4845c7777",
-      "chain_label": "BNB Chain",
-      "market": {
-        "price_usd": 3.741e-06,
-        "liquidity_usd": 7551.21,
-        "volume_24h_usd": 55149.42,
-        "marketcap_usd": 3742,
-        "change_24h": 1.73,
-        "buys_24h": 656,
-        "sells_24h": 535,
-        "dex_url": "https://dexscreener.com/bsc/0xfa6729627b0490e6c57fde12b6f40c87e98e9c28",
-        "pair_age_hours": 6.6,
-        "token_name": "黄种人的命也是命",
-        "token_symbol": "黄命贵"
-      },
-      "score": 14,
-      "notes": [
-        "Kaufdruck 55%",
-        "Wenig Liquidität"
-      ],
-      "breakthrough": false
-    },
-    {
-      "source": "DexScreener",
-      "chain": "solana",
-      "address": "H2Z1KXQMxe81JRbRb6h3L34f14JSK4AJdBJQFpnfpump",
-      "name": "Are Ya Winning Son?",
-      "symbol": "SON",
-      "listed_at": "2026-12-08T14:17:10.103392+00:00",
-      "source_url": "https://dexscreener.com/solana/h2z1kxqmxe81jrbrb6h3l34f14jsk4ajdbjqfpnfpump",
-      "chain_label": "Solana",
-      "market": {
-        "price_usd": 2.007e-06,
-        "liquidity_usd": 0,
-        "volume_24h_usd": 74127.55,
-        "marketcap_usd": 2007.94,
-        "change_24h": -32.4,
-        "buys_24h": 1872,
-        "sells_24h": 1353,
-        "dex_url": "https://dexscreener.com/solana/buj7fkzlquldiwwvcbur7mbcgfrl25ec3tnlbtxudws6",
-        "pair_age_hours": 6.5,
-        "token_name": "Are Ya Winning Son?",
-        "token_symbol": "SON"
-      },
-      "score": 15,
-      "notes": [
-        "Kaufdruck 58%"
-      ],
-      "breakthrough": false
-    },
-    {
-      "source": "DexScreener",
-      "chain": "solana",
-      "address": "2kW6nRqPE19JGyhTMcATWUGbpn8FHiVApuhmxaRR2p1R",
-      "name": "Safemoon",
-      "symbol": "SFM",
-      "listed_at": "2026-12-08T14:17:10.103388+00:00",
-      "source_url": "https://dexscreener.com/solana/2kw6nrqpe19jgyhtmcatwugbpn8fhivapuhmxarr2p1r",
-      "chain_label": "Solana",
-      "market": {
-        "price_usd": 5.242e-06,
-        "liquidity_usd": 0,
-        "volume_24h_usd": 21893.76,
-        "marketcap_usd": 5242.08,
-        "change_24h": 22.74,
-        "buys_24h": 273,
-        "sells_24h": 263,
-        "dex_url": "https://dexscreener.com/solana/gtcj6h6npkykq7dqycr4wxskpcufh45pg4qiuaqxchne",
-        "pair_age_hours": 6.4,
-        "token_name": "Safemoon",
-        "token_symbol": "SFM"
-      },
-      "score": 8,
-      "notes": [],
-      "breakthrough": false
-    },
-    {
-      "source": "DexScreener",
-      "chain": "solana",
-      "address": "3h86s8kwBv4nX5DMD25kHyPHDLANfcwepLX8XpzpWw6c",
-      "name": "Post-Quantum Meme",
-      "symbol": "PQM",
-      "listed_at": "2026-12-08T14:17:10.103382+00:00",
-      "source_url": "https://dexscreener.com/solana/3h86s8kwbv4nx5dmd25khyphdlanfcweplx8xpzpww6c",
-      "chain_label": "Solana",
-      "market": {
-        "price_usd": 2.631e-06,
-        "liquidity_usd": 2431.31,
-        "volume_24h_usd": 379214.08,
-        "marketcap_usd": 2629,
-        "change_24h": -89.31,
-        "buys_24h": 8911,
-        "sells_24h": 6167,
-        "dex_url": "https://dexscreener.com/solana/jazjnsmjqqnxprlrbxhcx5mdjjwxpehqm56vsjnu4mw6",
-        "pair_age_hours": 6.2,
-        "token_name": "Post-Quantum Meme",
-        "token_symbol": "PQM"
-      },
-      "score": 22,
-      "notes": [
-        "Kaufdruck 59%",
-        "Volumen sehr hoch im Verhältnis zur Liquidität, Vorsicht",
-        "Starker Preiseinbruch",
-        "Wenig Liquidität"
-      ],
-      "breakthrough": false
-    },
-    {
-      "source": "DexScreener",
-      "chain": "solana",
-      "address": "H8ZiNxjziPCfC5RQwgRuT17M2d3LsUC6ci7cSDzPpump",
-      "name": "Space Dog",
-      "symbol": "SPACEDOG",
-      "listed_at": "2026-12-08T14:17:10.103378+00:00",
-      "source_url": "https://dexscreener.com/solana/h8zinxjzipcfc5rqwgrut17m2d3lsuc6ci7csdzppump",
-      "chain_label": "Solana",
-      "market": {
-        "price_usd": 1.298e-06,
-        "liquidity_usd": 1407.95,
-        "volume_24h_usd": 348979.74,
-        "marketcap_usd": 1299,
-        "change_24h": -94.74,
-        "buys_24h": 12946,
-        "sells_24h": 7809,
-        "dex_url": "https://dexscreener.com/solana/45fuetd8cvgb9q3bvhotswtgpc8wxsbnmkj9k69dqxha",
-        "pair_age_hours": 6.3,
-        "token_name": "Space Dog",
-        "token_symbol": "SPACEDOG"
-      },
-      "score": 24,
-      "notes": [
-        "Kaufdruck 62%",
-        "Volumen sehr hoch im Verhältnis zur Liquidität, Vorsicht",
-        "Starker Preiseinbruch",
-        "Wenig Liquidität"
-      ],
-      "breakthrough": false
-    },
-    {
-      "source": "DexScreener",
-      "chain": "solana",
-      "address": "7jMv7t4ZP5s8af1inz4rBqWukKgKNxF4Pg73eqZbpump",
-      "name": "starky",
-      "symbol": "STARKY",
-      "listed_at": "2026-12-08T14:17:10.103374+00:00",
-      "source_url": "https://dexscreener.com/solana/7jmv7t4zp5s8af1inz4rbqwukkgknxf4pg73eqzbpump",
-      "chain_label": "Solana",
-      "market": {
-        "price_usd": 1.903e-06,
-        "liquidity_usd": 0,
-        "volume_24h_usd": 58234.87,
-        "marketcap_usd": 1903.85,
-        "change_24h": 9.36,
-        "buys_24h": 1089,
-        "sells_24h": 1031,
-        "dex_url": "https://dexscreener.com/solana/hhsqhekwme2mb9euhunurw7cgk6s128j3mohg7gpdlru",
-        "pair_age_hours": 6.0,
-        "token_name": "starky",
-        "token_symbol": "STARKY"
-      },
-      "score": 13,
-      "notes": [],
-      "breakthrough": false
-    },
-    {
-      "source": "DexScreener",
-      "chain": "solana",
-      "address": "3NDqZNuNHuHvzXPdxxoP3QDb4rQuRQuSuhkwEd9iBotS",
-      "name": "QuBots",
-      "symbol": "QUBOTS",
-      "listed_at": "2026-12-08T14:17:10.103369+00:00",
-      "source_url": "https://dexscreener.com/solana/3ndqznunhuhvzxpdxxop3qdb4rqurqusuhkwed9ibots",
-      "chain_label": "Solana",
-      "market": {
-        "price_usd": 2.628e-06,
-        "liquidity_usd": 0,
-        "volume_24h_usd": 8276.54,
-        "marketcap_usd": 2628.42,
-        "change_24h": -33.66,
-        "buys_24h": 73,
-        "sells_24h": 73,
-        "dex_url": "https://dexscreener.com/solana/49tveidz5xcprsptd8rw2r8w7lyqrnmih8iiws8ghxcl",
-        "pair_age_hours": 52.1,
-        "token_name": "QuBots",
-        "token_symbol": "QUBOTS"
-      },
-      "score": 5,
-      "notes": [],
-      "breakthrough": false
-    },
-    {
-      "source": "DexScreener",
-      "chain": "solana",
-      "address": "26fF1MMy3w1m2VniEcGDX1W9a2bUG412LsSWgERQpump",
-      "name": "Shitcoin",
-      "symbol": "Shitcoin",
-      "listed_at": "2026-12-08T14:17:10.103351+00:00",
-      "source_url": "https://dexscreener.com/solana/26ff1mmy3w1m2vniecgdx1w9a2bug412lsswgerqpump",
-      "chain_label": "Solana",
-      "market": {
-        "price_usd": 3.924e-05,
-        "liquidity_usd": 13867.97,
-        "volume_24h_usd": 1542322.86,
-        "marketcap_usd": 39246,
-        "change_24h": 61.11,
-        "buys_24h": 31965,
-        "sells_24h": 23469,
-        "dex_url": "https://dexscreener.com/solana/byedlitxmcwe5cpgjbak2hragh8uchygy3s4ifzahbpk",
-        "pair_age_hours": 5.8,
-        "token_name": "Shitcoin",
-        "token_symbol": "Shitcoin"
-      },
-      "score": 34,
-      "notes": [
-        "Kaufdruck 58%",
-        "Volumen sehr hoch im Verhältnis zur Liquidität, Vorsicht",
-        "Wenig Liquidität"
-      ],
-      "breakthrough": false
-    },
-    {
-      "source": "Pump.fun",
-      "chain": "solana",
-      "address": "3Ynb6qsGbAvAWrYkCitEbPVka6xReoZj44F3i2TbtgJq",
-      "name": "OFFCLOCK",
-      "symbol": "OFFC",
-      "listed_at": "2026-12-08T14:13:17Z",
-      "source_url": "https://pump.fun/coin/3Ynb6qsGbAvAWrYkCitEbPVka6xReoZj44F3i2TbtgJq",
-      "chain_label": "Solana",
-      "market": {
-        "price_usd": 3.046e-05,
-        "liquidity_usd": 0,
-        "volume_24h_usd": 140215.3,
-        "marketcap_usd": 30463,
-        "change_24h": 201,
-        "buys_24h": 2427,
-        "sells_24h": 1528,
-        "dex_url": "https://dexscreener.com/solana/3g6xspssqmnpprxzurfywvzrc8h5frr3a58p78drnwjz",
-        "pair_age_hours": 5.7,
-        "token_name": "OFFCLOCK",
-        "token_symbol": "OFFC"
-      },
-      "score": 27,
-      "notes": [
-        "Kaufdruck 61%"
-      ],
-      "breakthrough": false
-    },
-    {
-      "source": "BNB Meme",
-      "chain": "bsc",
-      "address": "0x39de155ff10ffe92e67e7ed46052e394133dcaec",
-      "name": "HappyWan Al",
-      "symbol": "HappyWan Al",
-      "listed_at": "2026-12-08T14:13:02Z",
-      "source_url": "https://dexscreener.com/bsc/0x39de155ff10ffe92e67e7ed46052e394133dcaec",
-      "chain_label": "BNB Chain",
-      "market": {
-        "price_usd": 6.198e-14,
-        "liquidity_usd": 0,
-        "volume_24h_usd": 2352.67,
-        "marketcap_usd": 0,
-        "change_24h": -100,
-        "buys_24h": 28,
-        "sells_24h": 1,
-        "dex_url": "https://dexscreener.com/bsc/0x215c9ee647a721f9c7085b394592644314d7adec",
-        "pair_age_hours": 5.7,
-        "token_name": "HappyWan Al",
-        "token_symbol": "HappyWan Al"
-      },
-      "score": 0,
-      "notes": [
-        "Starker Preiseinbruch"
-      ],
-      "breakthrough": false
-    },
-    {
-      "source": "BNB Meme",
-      "chain": "bsc",
-      "address": "0xc27678309564e3ed8f37b523e1364fbb270313c4",
-      "name": "Soqucoin",
-      "symbol": "SOQ",
-      "listed_at": "2026-12-08T14:12:52Z",
-      "source_url": "https://dexscreener.com/bsc/0xc27678309564e3ed8f37b523e1364fbb270313c4",
-      "chain_label": "BNB Chain",
-      "market": {
-        "price_usd": 8.779e-17,
-        "liquidity_usd": 0.15,
-        "volume_24h_usd": 9388.19,
-        "marketcap_usd": 0,
-        "change_24h": -100,
-        "buys_24h": 20,
-        "sells_24h": 5,
-        "dex_url": "https://dexscreener.com/bsc/0xb8d8319fb3b5bd06292cffd3f05b2698523afdf1",
-        "pair_age_hours": 5.7,
-        "token_name": "Soqucoin",
-        "token_symbol": "SOQ"
-      },
-      "score": 0,
-      "notes": [
-        "Volumen sehr hoch im Verhältnis zur Liquidität, Vorsicht",
-        "Starker Preiseinbruch",
-        "Wenig Liquidität"
-      ],
-      "breakthrough": false
-    },
-    {
-      "source": "Pump.fun",
-      "chain": "solana",
-      "address": "ANw1QPpRMWj7zYNDxVCe13kLXBwXEdBWD85AcFwpwFBx",
-      "name": "Santa Hat",
-      "symbol": "SANTAHAT",
-      "listed_at": "2026-12-08T14:12:28Z",
-      "source_url": "https://pump.fun/coin/ANw1QPpRMWj7zYNDxVCe13kLXBwXEdBWD85AcFwpwFBx",
-      "chain_label": "Solana",
-      "market": {
-        "price_usd": 0.01269,
-        "liquidity_usd": 0,
-        "volume_24h_usd": 34986.11,
-        "marketcap_usd": 12694435,
-        "change_24h": 131312,
-        "buys_24h": 1516,
-        "sells_24h": 156,
-        "dex_url": "https://dexscreener.com/solana/eeodseerdrwkxyprlmnm24zum7iymk83s484zit5tkp2",
-        "pair_age_hours": 5.7,
-        "token_name": "Santa Hat",
-        "token_symbol": "SANTAHAT"
-      },
-      "score": 40,
-      "notes": [
-        "Kaufdruck 91%"
-      ],
-      "breakthrough": false
-    },
-    {
-      "source": "BNB Meme",
-      "chain": "bsc",
-      "address": "0x46bc90a2785f6370c804e64e8b19ade5f074ffff",
-      "name": "Asian Lives Matter",
-      "symbol": "ALM",
-      "listed_at": "2026-12-08T14:12:16Z",
-      "source_url": "https://dexscreener.com/bsc/0x46bc90a2785f6370c804e64e8b19ade5f074ffff",
-      "chain_label": "BNB Chain",
-      "market": {
-        "price_usd": 3.367e-10,
-        "liquidity_usd": 0.04,
-        "volume_24h_usd": 28654.95,
-        "marketcap_usd": 0,
-        "change_24h": -100,
-        "buys_24h": 138,
-        "sells_24h": 109,
-        "dex_url": "https://dexscreener.com/bsc/0x08fe25151542bd55eb503e7393f7601ca925ffe5",
-        "pair_age_hours": 5.7,
-        "token_name": "Asian Lives Matter",
-        "token_symbol": "ALM"
-      },
-      "score": 8,
-      "notes": [
-        "Kaufdruck 56%",
-        "Volumen sehr hoch im Verhältnis zur Liquidität, Vorsicht",
-        "Starker Preiseinbruch",
-        "Wenig Liquidität"
-      ],
-      "breakthrough": false
-    },
-    {
-      "source": "BNB Meme",
-      "chain": "bsc",
-      "address": "0x19c12f1c3711cc4c646a5a2fc31c031def7affff",
-      "name": "1 Share of SpaceX",
-      "symbol": "1 Share of SpaceX",
-      "listed_at": "2026-12-08T14:11:51Z",
-      "source_url": "https://dexscreener.com/bsc/0x19c12f1c3711cc4c646a5a2fc31c031def7affff",
-      "chain_label": "BNB Chain",
-      "market": {
-        "price_usd": 7.959e-10,
-        "liquidity_usd": 0.85,
-        "volume_24h_usd": 49142.49,
-        "marketcap_usd": 1,
-        "change_24h": -100,
-        "buys_24h": 122,
-        "sells_24h": 64,
-        "dex_url": "https://dexscreener.com/bsc/0x72feaa8b7c383f787c25ff3a98d1fd71462d2ad8",
-        "pair_age_hours": 5.7,
-        "token_name": "1 Share of SpaceX",
-        "token_symbol": "1 Share of SpaceX"
-      },
-      "score": 13,
-      "notes": [
-        "Kaufdruck 66%",
-        "Volumen sehr hoch im Verhältnis zur Liquidität, Vorsicht",
-        "Starker Preiseinbruch",
-        "Wenig Liquidität"
-      ],
-      "breakthrough": false
-    },
-    {
-      "source": "BNB Meme",
-      "chain": "bsc",
-      "address": "0x9fcc879859b9d9c401f10b86192b6cd30246fe87",
-      "name": "1 Share of SpaceX",
-      "symbol": "1 Share of SpaceX",
-      "listed_at": "2026-12-08T14:11:04Z",
-      "source_url": "https://dexscreener.com/bsc/0x9fcc879859b9d9c401f10b86192b6cd30246fe87",
-      "chain_label": "BNB Chain",
-      "market": {
-        "price_usd": 1.382e-12,
-        "liquidity_usd": 0,
-        "volume_24h_usd": 16159.6,
-        "marketcap_usd": 0,
-        "change_24h": -100,
-        "buys_24h": 39,
-        "sells_24h": 2,
-        "dex_url": "https://dexscreener.com/bsc/0x9d90e4ce4ca987b5ce26abcee94c675dc62a645d",
-        "pair_age_hours": 5.7,
-        "token_name": "1 Share of SpaceX",
-        "token_symbol": "1 Share of SpaceX"
-      },
-      "score": 0,
-      "notes": [
-        "Starker Preiseinbruch"
-      ],
-      "breakthrough": false
-    },
-    {
-      "source": "BNB Meme",
-      "chain": "bsc",
-      "address": "0xd5fa66ff6bd4ddc46bd4963432b9c5d0fc8989d4",
-      "name": "Tencent Holdings Tokenized bStocks",
-      "symbol": "TENCENTB",
-      "listed_at": "2026-12-08T14:08:14Z",
-      "source_url": "https://dexscreener.com/bsc/0xd5fa66ff6bd4ddc46bd4963432b9c5d0fc8989d4",
-      "chain_label": "BNB Chain",
-      "market": {
-        "price_usd": 8.819e-16,
-        "liquidity_usd": 0.15,
-        "volume_24h_usd": 9241.5,
-        "marketcap_usd": 0,
-        "change_24h": -100,
-        "buys_24h": 21,
-        "sells_24h": 4,
-        "dex_url": "https://dexscreener.com/bsc/0x7e37522c7f955e58415660291daaa5906276fd52",
-        "pair_age_hours": 5.7,
-        "token_name": "Tencent Holdings Tokenized bStocks",
-        "token_symbol": "TENCENTB"
-      },
-      "score": 0,
-      "notes": [
-        "Volumen sehr hoch im Verhältnis zur Liquidität, Vorsicht",
-        "Starker Preiseinbruch",
-        "Wenig Liquidität"
-      ],
-      "breakthrough": false
-    },
-    {
-      "source": "BNB Meme",
-      "chain": "bsc",
-      "address": "0x6b98dae666eb10a5623a72cd8bbb622f67e3f7aa",
-      "name": "Degen Shark",
-      "symbol": "DSHARK",
-      "listed_at": "2026-12-08T14:08:12Z",
-      "source_url": "https://dexscreener.com/bsc/0x6b98dae666eb10a5623a72cd8bbb622f67e3f7aa",
-      "chain_label": "BNB Chain",
-      "market": {
-        "price_usd": 5.617e-08,
-        "liquidity_usd": 0.06,
-        "volume_24h_usd": 2490.13,
-        "marketcap_usd": 6,
-        "change_24h": -99.88,
-        "buys_24h": 32,
-        "sells_24h": 19,
-        "dex_url": "https://dexscreener.com/bsc/0x6bd60ad447286b5f3538819e5d51541d499a8e9e",
-        "pair_age_hours": 5.8,
-        "token_name": "Degen Shark",
-        "token_symbol": "DSHARK"
-      },
-      "score": 0,
-      "notes": [
-        "Volumen sehr hoch im Verhältnis zur Liquidität, Vorsicht",
-        "Starker Preiseinbruch",
-        "Wenig Liquidität"
-      ],
-      "breakthrough": false
-    },
-    {
-      "source": "BNB Meme",
-      "chain": "bsc",
-      "address": "0xb2d3ae4475f5d627b0fde3d0ce1d53de7f92a9fe",
-      "name": "MEME",
-      "symbol": "MEME",
-      "listed_at": "2026-12-08T14:07:25Z",
-      "source_url": "https://dexscreener.com/bsc/0xb2d3ae4475f5d627b0fde3d0ce1d53de7f92a9fe",
-      "chain_label": "BNB Chain",
-      "market": {
-        "price_usd": 5.955e-13,
-        "liquidity_usd": 0,
-        "volume_24h_usd": 3004.7,
-        "marketcap_usd": 0,
-        "change_24h": -100,
-        "buys_24h": 45,
-        "sells_24h": 2,
-        "dex_url": "https://dexscreener.com/bsc/0x3605c1b3bd6ae520a3ce6f8269e6e163ef07565a",
-        "pair_age_hours": 5.8,
-        "token_name": "MEME",
-        "token_symbol": "MEME"
-      },
-      "score": 0,
-      "notes": [
-        "Starker Preiseinbruch"
-      ],
-      "breakthrough": false
-    },
-    {
-      "source": "BNB Meme",
-      "chain": "bsc",
-      "address": "0x00695953afeadf58196e6a0a95c3f6723172a777",
-      "name": "Frog Coin",
-      "symbol": "Frog",
-      "listed_at": "2026-12-08T14:07:16Z",
-      "source_url": "https://dexscreener.com/bsc/0x00695953afeadf58196e6a0a95c3f6723172a777",
-      "chain_label": "BNB Chain",
-      "market": {
-        "price_usd": 6.458e-11,
-        "liquidity_usd": 0.03,
-        "volume_24h_usd": 15551.92,
-        "marketcap_usd": 0,
-        "change_24h": -100,
-        "buys_24h": 108,
-        "sells_24h": 87,
-        "dex_url": "https://dexscreener.com/bsc/0x50576ba11a2a929232b278a99a5c8ea96492d4f7",
-        "pair_age_hours": 5.8,
-        "token_name": "Frog Coin",
-        "token_symbol": "Frog"
-      },
-      "score": 8,
-      "notes": [
-        "Kaufdruck 55%",
-        "Volumen sehr hoch im Verhältnis zur Liquidität, Vorsicht",
-        "Starker Preiseinbruch",
-        "Wenig Liquidität"
-      ],
-      "breakthrough": false
-    },
-    {
-      "source": "BNB Meme",
-      "chain": "bsc",
-      "address": "0xb4118409c56017ca99db1c0eaa80e94cb8aa7777",
-      "name": "Shitcoin",
-      "symbol": "Shitcoin",
-      "listed_at": "2026-12-08T14:06:11Z",
-      "source_url": "https://dexscreener.com/bsc/0xb4118409c56017ca99db1c0eaa80e94cb8aa7777",
-      "chain_label": "BNB Chain",
-      "market": {
-        "price_usd": 3.776e-10,
-        "liquidity_usd": 0.03,
-        "volume_24h_usd": 13235.52,
-        "marketcap_usd": 0,
-        "change_24h": -100,
-        "buys_24h": 138,
-        "sells_24h": 108,
-        "dex_url": "https://dexscreener.com/bsc/0x3e3da4e644f8f2f233912a733bb851d7bd9827da",
-        "pair_age_hours": 5.8,
-        "token_name": "Shitcoin",
-        "token_symbol": "Shitcoin"
-      },
-      "score": 8,
-      "notes": [
-        "Kaufdruck 56%",
-        "Volumen sehr hoch im Verhältnis zur Liquidität, Vorsicht",
-        "Starker Preiseinbruch",
-        "Wenig Liquidität"
-      ],
-      "breakthrough": false
-    },
-    {
-      "source": "BNB Meme",
-      "chain": "bsc",
-      "address": "0x8a8344ec5889e30792fc2a1139d3c76d94dbffff",
-      "name": "Asian Lives Matter",
-      "symbol": "ALM",
-      "listed_at": "2026-12-08T14:05:53Z",
-      "source_url": "https://dexscreener.com/bsc/0x8a8344ec5889e30792fc2a1139d3c76d94dbffff",
-      "chain_label": "BNB Chain",
-      "market": {
-        "price_usd": 5.794e-10,
-        "liquidity_usd": 0.06,
-        "volume_24h_usd": 23663.42,
-        "marketcap_usd": 0,
-        "change_24h": -100,
-        "buys_24h": 130,
-        "sells_24h": 110,
-        "dex_url": "https://dexscreener.com/bsc/0x2f4134e64f72ecb6cb6b778f65fb15ada51f344d",
-        "pair_age_hours": 5.8,
-        "token_name": "Asian Lives Matter",
-        "token_symbol": "ALM"
-      },
-      "score": 7,
-      "notes": [
-        "Volumen sehr hoch im Verhältnis zur Liquidität, Vorsicht",
-        "Starker Preiseinbruch",
-        "Wenig Liquidität"
-      ],
-      "breakthrough": false
-    },
-    {
-      "source": "Pump.fun",
-      "chain": "solana",
-      "address": "HLkwixSPAEGDbjjaJmbMmnEHa4Q2Zq4oVtuVVmmLwubc",
-      "name": "Antseed",
-      "symbol": "ANTS",
-      "listed_at": "2026-12-08T14:04:12Z",
-      "source_url": "https://pump.fun/coin/HLkwixSPAEGDbjjaJmbMmnEHa4Q2Zq4oVtuVVmmLwubc",
-      "chain_label": "Solana",
-      "market": {
-        "price_usd": 5.189e-06,
-        "liquidity_usd": 0,
-        "volume_24h_usd": 9437223.25,
-        "marketcap_usd": 5189,
-        "change_24h": -91.46,
-        "buys_24h": 14787,
-        "sells_24h": 11195,
-        "dex_url": "https://dexscreener.com/solana/9cztfwm6o8v5uzpfa85d1hrdihbabtrmofjhgviavaqj",
-        "pair_age_hours": 5.8,
-        "token_name": "Antseed",
-        "token_symbol": "ANTS"
-      },
-      "score": 33,
-      "notes": [
-        "Kaufdruck 57%",
-        "Starker Preiseinbruch"
-      ],
-      "breakthrough": false
-    },
-    {
-      "source": "BNB Meme",
-      "chain": "bsc",
-      "address": "0x1bfc76b4fa8c61c1a99c4806b2905f13baa3ffff",
-      "name": "HappyWan Al",
-      "symbol": "HappyWan Al",
-      "listed_at": "2026-12-08T14:02:34Z",
-      "source_url": "https://dexscreener.com/bsc/0x1bfc76b4fa8c61c1a99c4806b2905f13baa3ffff",
-      "chain_label": "BNB Chain",
-      "market": {
-        "price_usd": 8.77e-09,
-        "liquidity_usd": 2.81,
-        "volume_24h_usd": 55599.43,
-        "marketcap_usd": 9,
-        "change_24h": -100,
-        "buys_24h": 153,
-        "sells_24h": 50,
-        "dex_url": "https://dexscreener.com/bsc/0xfc22024151fab7038e4c21e07d0d93e546c469bc",
-        "pair_age_hours": 5.8,
-        "token_name": "HappyWan Al",
-        "token_symbol": "HappyWan Al"
-      },
-      "score": 21,
-      "notes": [
-        "Kaufdruck 75%",
-        "Volumen sehr hoch im Verhältnis zur Liquidität, Vorsicht",
-        "Starker Preiseinbruch",
-        "Wenig Liquidität"
-      ],
-      "breakthrough": false
-    },
-    {
-      "source": "BNB Meme",
-      "chain": "bsc",
-      "address": "0x32e9855ccdd8cdc45b434a7613c1d4a03e986ca3",
-      "name": "GhostLayer Net",
-      "symbol": "GLNT",
-      "listed_at": "2026-12-08T14:02:19Z",
-      "source_url": "https://dexscreener.com/bsc/0x32e9855ccdd8cdc45b434a7613c1d4a03e986ca3",
-      "chain_label": "BNB Chain",
-      "market": {
-        "price_usd": 3.678e-07,
-        "liquidity_usd": 0.03,
-        "volume_24h_usd": 1215.14,
-        "marketcap_usd": 4,
-        "change_24h": -99.87,
-        "buys_24h": 19,
-        "sells_24h": 6,
-        "dex_url": "https://dexscreener.com/bsc/0x979f1c088300154232e845bd403e5803805a6e68",
-        "pair_age_hours": 5.8,
-        "token_name": "GhostLayer Net ",
-        "token_symbol": "GLNT"
-      },
-      "score": 0,
-      "notes": [
-        "Volumen sehr hoch im Verhältnis zur Liquidität, Vorsicht",
-        "Starker Preiseinbruch",
-        "Wenig Liquidität"
-      ],
-      "breakthrough": false
-    },
-    {
-      "source": "BNB Meme",
-      "chain": "bsc",
-      "address": "0xbd1e423c99bdc0ef4a74c2ce07f2006091527777",
-      "name": "Frog Coin",
-      "symbol": "Frog",
-      "listed_at": "2026-12-08T14:01:43Z",
-      "source_url": "https://dexscreener.com/bsc/0xbd1e423c99bdc0ef4a74c2ce07f2006091527777",
-      "chain_label": "BNB Chain",
-      "market": {
-        "price_usd": 3.726e-10,
-        "liquidity_usd": 0.04,
-        "volume_24h_usd": 28754.53,
-        "marketcap_usd": 0,
-        "change_24h": -100,
-        "buys_24h": 135,
-        "sells_24h": 110,
-        "dex_url": "https://dexscreener.com/bsc/0x997c8664ec95c6b68fe2a10db00f9ee6b34cced2",
-        "pair_age_hours": 5.9,
-        "token_name": "Frog Coin",
-        "token_symbol": "Frog"
-      },
-      "score": 8,
-      "notes": [
-        "Kaufdruck 55%",
-        "Volumen sehr hoch im Verhältnis zur Liquidität, Vorsicht",
-        "Starker Preiseinbruch",
-        "Wenig Liquidität"
-      ],
-      "breakthrough": false
-    },
-    {
-      "source": "BNB Meme",
-      "chain": "bsc",
-      "address": "0x9986011eb92ea8afa8021ddc1cd0530bd9ee6f4a",
-      "name": "Arab Quantum",
-      "symbol": "AQT",
-      "listed_at": "2026-12-08T14:01:06Z",
-      "source_url": "https://dexscreener.com/bsc/0x9986011eb92ea8afa8021ddc1cd0530bd9ee6f4a",
-      "chain_label": "BNB Chain",
-      "market": {
-        "price_usd": 6.231e-09,
-        "liquidity_usd": 0.04,
-        "volume_24h_usd": 1494.42,
-        "marketcap_usd": 6,
-        "change_24h": -99.82,
-        "buys_24h": 34,
-        "sells_24h": 15,
-        "dex_url": "https://dexscreener.com/bsc/0x513a3ba8c33c82b3d90647b6d3cf3e1329a8066a",
-        "pair_age_hours": 5.9,
-        "token_name": "Arab Quantum",
-        "token_symbol": "AQT"
-      },
-      "score": 0,
-      "notes": [
-        "Volumen sehr hoch im Verhältnis zur Liquidität, Vorsicht",
-        "Starker Preiseinbruch",
-        "Wenig Liquidität"
-      ],
-      "breakthrough": false
-    },
-    {
-      "source": "BNB Meme",
-      "chain": "bsc",
-      "address": "0xe7cb98ceb6049db04d56b30da89c07402887dfe6",
-      "name": "Trump Meme",
-      "symbol": "TRUMP",
-      "listed_at": "2026-12-08T13:59:09Z",
-      "source_url": "https://dexscreener.com/bsc/0xe7cb98ceb6049db04d56b30da89c07402887dfe6",
-      "chain_label": "BNB Chain",
-      "market": {
-        "price_usd": 2.671e-19,
-        "liquidity_usd": 0,
-        "volume_24h_usd": 161974.66,
-        "marketcap_usd": 0,
-        "change_24h": -100,
-        "buys_24h": 110,
-        "sells_24h": 39,
-        "dex_url": "https://dexscreener.com/bsc/0xb9fed68da3f3a5b2f88c8747184e5a85f477df75",
-        "pair_age_hours": 5.9,
-        "token_name": "Trump Meme",
-        "token_symbol": "TRUMP"
-      },
-      "score": 21,
-      "notes": [
-        "Kaufdruck 74%",
-        "Starker Preiseinbruch"
-      ],
-      "breakthrough": false
-    },
-    {
-      "source": "BNB Meme",
-      "chain": "bsc",
-      "address": "0x801459851643a37030d40452d97415f81afdb777",
-      "name": "Frog Coin",
-      "symbol": "Frog",
-      "listed_at": "2026-12-08T13:59:09Z",
-      "source_url": "https://dexscreener.com/bsc/0x801459851643a37030d40452d97415f81afdb777",
-      "chain_label": "BNB Chain",
-      "market": {
-        "price_usd": 6.223e-11,
-        "liquidity_usd": 0.02,
-        "volume_24h_usd": 14232.1,
-        "marketcap_usd": 0,
-        "change_24h": -100,
-        "buys_24h": 95,
-        "sells_24h": 78,
-        "dex_url": "https://dexscreener.com/bsc/0x28c7938def3816314246bba14628d4158ad6876e",
-        "pair_age_hours": 5.9,
-        "token_name": "Frog Coin",
-        "token_symbol": "Frog"
-      },
-      "score": 7,
-      "notes": [
-        "Volumen sehr hoch im Verhältnis zur Liquidität, Vorsicht",
-        "Starker Preiseinbruch",
-        "Wenig Liquidität"
-      ],
-      "breakthrough": false
-    },
-    {
-      "source": "BNB Meme",
-      "chain": "bsc",
-      "address": "0x3fccc625abc8a9dafb2715522aa974418fca96c6",
-      "name": "DragonChain",
-      "symbol": "DRAG",
-      "listed_at": "2026-12-08T13:58:23Z",
-      "source_url": "https://dexscreener.com/bsc/0x3fccc625abc8a9dafb2715522aa974418fca96c6",
-      "chain_label": "BNB Chain",
-      "market": {
-        "price_usd": 4.008e-10,
-        "liquidity_usd": 0.14,
-        "volume_24h_usd": 131235.38,
-        "marketcap_usd": 0,
-        "change_24h": -100,
-        "buys_24h": 290,
-        "sells_24h": 432,
-        "dex_url": "https://dexscreener.com/bsc/0x6c4e8a1986bf4e253299230713011a5ee3f830f3",
-        "pair_age_hours": 5.9,
-        "token_name": "DragonChain",
-        "token_symbol": "DRAG"
-      },
-      "score": 6,
-      "notes": [
-        "Volumen sehr hoch im Verhältnis zur Liquidität, Vorsicht",
-        "Starker Preiseinbruch",
-        "Wenig Liquidität"
-      ],
-      "breakthrough": false
-    },
-    {
-      "source": "BNB Meme",
-      "chain": "bsc",
-      "address": "0xfcb9c3028d0868b67ebbd2c305eeb68975785f06",
-      "name": "MONDRA",
-      "symbol": "MNDR",
-      "listed_at": "2026-12-08T13:57:33Z",
-      "source_url": "https://dexscreener.com/bsc/0xfcb9c3028d0868b67ebbd2c305eeb68975785f06",
-      "chain_label": "BNB Chain",
-      "market": {
-        "price_usd": 0.0009109,
-        "liquidity_usd": 11397.95,
-        "volume_24h_usd": 3509.41,
-        "marketcap_usd": 32793,
-        "change_24h": 269,
-        "buys_24h": 328,
-        "sells_24h": 304,
-        "dex_url": "https://dexscreener.com/bsc/0x58501df6341822934576897a3450a7f23ad1ac6a",
-        "pair_age_hours": 5.9,
-        "token_name": "MONDRA",
-        "token_symbol": "MNDR"
-      },
-      "score": 16,
-      "notes": [
-        "Wenig Liquidität"
-      ],
-      "breakthrough": false
-    },
-    {
-      "source": "BNB Meme",
-      "chain": "bsc",
-      "address": "0x1cd49c54b1f1689c14ea20f62c34a3e79ece5619",
-      "name": "BULL X",
-      "symbol": "BULL X",
-      "listed_at": "2026-12-08T13:57:06Z",
-      "source_url": "https://dexscreener.com/bsc/0x1cd49c54b1f1689c14ea20f62c34a3e79ece5619",
-      "chain_label": "BNB Chain",
-      "market": {
-        "price_usd": 5.392e-11,
-        "liquidity_usd": 0,
-        "volume_24h_usd": 2402.21,
-        "marketcap_usd": 0,
-        "change_24h": -100,
-        "buys_24h": 45,
-        "sells_24h": 1,
-        "dex_url": "https://dexscreener.com/bsc/0xfa333e2e4b89745d39f524c62e73440a92a0e763",
-        "pair_age_hours": 5.9,
-        "token_name": "BULL X",
-        "token_symbol": "BULL X"
-      },
-      "score": 0,
-      "notes": [
-        "Starker Preiseinbruch"
-      ],
-      "breakthrough": false
-    },
-    {
-      "source": "BNB Meme",
-      "chain": "bsc",
-      "address": "0x9b1b4fb3be18c5c08b73c2a12640fa3456bed5d7",
-      "name": "1 Share of SpaceX",
-      "symbol": "1 Share of SpaceX",
-      "listed_at": "2026-12-08T13:55:46Z",
-      "source_url": "https://dexscreener.com/bsc/0x9b1b4fb3be18c5c08b73c2a12640fa3456bed5d7",
-      "chain_label": "BNB Chain",
-      "market": {
-        "price_usd": 1.07e-12,
-        "liquidity_usd": 0,
-        "volume_24h_usd": 15941.87,
-        "marketcap_usd": 0,
-        "change_24h": -100,
-        "buys_24h": 38,
-        "sells_24h": 1,
-        "dex_url": "https://dexscreener.com/bsc/0xf2397c8bdf2ea9b016bb30b3ebd896932e5b12be",
-        "pair_age_hours": 6.0,
-        "token_name": "1 Share of SpaceX",
-        "token_symbol": "1 Share of SpaceX"
-      },
-      "score": 0,
-      "notes": [
-        "Starker Preiseinbruch"
-      ],
-      "breakthrough": false
-    },
-    {
-      "source": "BNB Meme",
-      "chain": "bsc",
-      "address": "0x502642ca6d89c35efecff265921e107345d0ffff",
-      "name": "ALM",
-      "symbol": "ALM",
-      "listed_at": "2026-12-08T13:55:14Z",
-      "source_url": "https://dexscreener.com/bsc/0x502642ca6d89c35efecff265921e107345d0ffff",
-      "chain_label": "BNB Chain",
-      "market": {
-        "price_usd": 7.966e-10,
-        "liquidity_usd": 0.85,
-        "volume_24h_usd": 55276.04,
-        "marketcap_usd": 1,
-        "change_24h": -100,
-        "buys_24h": 145,
-        "sells_24h": 55,
-        "dex_url": "https://dexscreener.com/bsc/0x76cb5b6c824483db1a859e11d01af60fc2b82c9c",
-        "pair_age_hours": 6.0,
-        "token_name": "ALM",
-        "token_symbol": "ALM"
-      },
-      "score": 21,
-      "notes": [
-        "Kaufdruck 72%",
-        "Volumen sehr hoch im Verhältnis zur Liquidität, Vorsicht",
-        "Starker Preiseinbruch",
-        "Wenig Liquidität"
-      ],
-      "breakthrough": false
-    },
-    {
-      "source": "BNB Meme",
-      "chain": "bsc",
-      "address": "0x7b398eb32f9c0135a543bfbf9ff99abb40187777",
-      "name": "Post-Quantum Meme",
-      "symbol": "PQM",
-      "listed_at": "2026-12-08T13:54:32Z",
-      "source_url": "https://dexscreener.com/bsc/0x7b398eb32f9c0135a543bfbf9ff99abb40187777",
-      "chain_label": "BNB Chain",
-      "market": {
-        "price_usd": 4.019e-10,
-        "liquidity_usd": 0.03,
-        "volume_24h_usd": 13910.08,
-        "marketcap_usd": 0,
-        "change_24h": -100,
-        "buys_24h": 138,
-        "sells_24h": 112,
-        "dex_url": "https://dexscreener.com/bsc/0x3753aed688c5a971356a284dc80de04daadaea58",
-        "pair_age_hours": 6.0,
-        "token_name": "Post-Quantum Meme",
-        "token_symbol": "PQM"
-      },
-      "score": 8,
-      "notes": [
-        "Kaufdruck 55%",
-        "Volumen sehr hoch im Verhältnis zur Liquidität, Vorsicht",
-        "Starker Preiseinbruch",
-        "Wenig Liquidität"
-      ],
-      "breakthrough": false
-    },
-    {
-      "source": "BNB Meme",
-      "chain": "bsc",
-      "address": "0xead176f366eba146248f31c935913b90a2cd7777",
-      "name": "Frog Coin",
-      "symbol": "Frog",
-      "listed_at": "2026-12-08T13:54:14Z",
-      "source_url": "https://dexscreener.com/bsc/0xead176f366eba146248f31c935913b90a2cd7777",
-      "chain_label": "BNB Chain",
-      "market": {
-        "price_usd": 6.763e-10,
-        "liquidity_usd": 0.07,
-        "volume_24h_usd": 24318.2,
-        "marketcap_usd": 0,
-        "change_24h": -100,
-        "buys_24h": 141,
-        "sells_24h": 112,
-        "dex_url": "https://dexscreener.com/bsc/0x920da376f05f40794c82e786f8b6837dce9295f2",
-        "pair_age_hours": 6.0,
-        "token_name": "Frog Coin",
-        "token_symbol": "Frog"
-      },
-      "score": 8,
-      "notes": [
-        "Kaufdruck 56%",
-        "Volumen sehr hoch im Verhältnis zur Liquidität, Vorsicht",
-        "Starker Preiseinbruch",
-        "Wenig Liquidität"
-      ],
-      "breakthrough": false
-    },
-    {
-      "source": "BNB Meme",
-      "chain": "bsc",
-      "address": "0x234bb83f1c9d3b73f7000e72691ffd42899e414a",
-      "name": "BLUE CHIP (basebluechip.com)",
-      "symbol": "BLUECHIP",
-      "listed_at": "2026-12-08T13:53:34Z",
-      "source_url": "https://dexscreener.com/bsc/0x234bb83f1c9d3b73f7000e72691ffd42899e414a",
-      "chain_label": "BNB Chain",
-      "market": {
-        "price_usd": 3.939e-15,
-        "liquidity_usd": 0.04,
-        "volume_24h_usd": 4737.31,
-        "marketcap_usd": 0,
-        "change_24h": -100,
-        "buys_24h": 21,
-        "sells_24h": 4,
-        "dex_url": "https://dexscreener.com/bsc/0x4e41eebee16e18fc32627b731d853a7fb22abe45",
-        "pair_age_hours": 6.0,
-        "token_name": "BLUE CHIP (basebluechip.com)",
-        "token_symbol": "BLUECHIP"
-      },
-      "score": 0,
-      "notes": [
-        "Volumen sehr hoch im Verhältnis zur Liquidität, Vorsicht",
-        "Starker Preiseinbruch",
-        "Wenig Liquidität"
-      ],
-      "breakthrough": false
-    },
-    {
-      "source": "Pump.fun",
-      "chain": "solana",
-      "address": "DZDRQPeUU3unKzKTsbg8MAZX8FNH5jVgqZ1DuoRyP4JH",
-      "name": "Post-Quantum Meme",
-      "symbol": "PQM",
-      "listed_at": "2026-12-08T13:49:54Z",
-      "source_url": "https://pump.fun/coin/DZDRQPeUU3unKzKTsbg8MAZX8FNH5jVgqZ1DuoRyP4JH",
-      "chain_label": "Solana",
-      "market": {
-        "price_usd": 1.882e-05,
-        "liquidity_usd": 0,
-        "volume_24h_usd": 13830339.32,
-        "marketcap_usd": 18822,
-        "change_24h": -56.67,
-        "buys_24h": 20046,
-        "sells_24h": 10184,
-        "dex_url": "https://dexscreener.com/solana/3wuk63kewzkbpdsgdv9msgvjq8adwz4n7bl8utm9xk4l",
-        "pair_age_hours": 6.1,
-        "token_name": "Post-Quantum Meme",
-        "token_symbol": "PQM"
-      },
-      "score": 38,
-      "notes": [
-        "Kaufdruck 66%",
-        "Starker Preiseinbruch"
-      ],
-      "breakthrough": false
-    },
-    {
-      "source": "Pump.fun",
-      "chain": "solana",
-      "address": "9JfTpr1bbvdCndgUQCSyx9TL1Yg1dhetncQVxYhReQf3",
-      "name": "The Persistent Pеnguins",
-      "symbol": "PENGUINS",
-      "listed_at": "2026-12-08T13:44:22Z",
-      "source_url": "https://pump.fun/coin/9JfTpr1bbvdCndgUQCSyx9TL1Yg1dhetncQVxYhReQf3",
-      "chain_label": "Solana",
-      "market": {
-        "price_usd": 2.251e-05,
-        "liquidity_usd": 0,
-        "volume_24h_usd": 13545570.91,
-        "marketcap_usd": 22510,
-        "change_24h": -47.33,
-        "buys_24h": 14269,
-        "sells_24h": 12016,
-        "dex_url": "https://dexscreener.com/solana/2wzvvmzm2nyhqdh4bu2yxy4xzgxcrud4gvdrfmmzhybu",
-        "pair_age_hours": 6.1,
-        "token_name": "The Persistent Pеnguins",
-        "token_symbol": "PENGUINS"
-      },
-      "score": 32,
-      "notes": [
-        "Starker Preiseinbruch"
-      ],
-      "breakthrough": false
-    },
-    {
-      "source": "Pump.fun",
-      "chain": "solana",
-      "address": "3aWqoxgCJmr8VBDM8sQpeyBUcsi16tgt2HepaHoebGEt",
-      "name": "Post-Quantum Meme",
-      "symbol": "PQM",
-      "listed_at": "2026-12-08T13:42:48Z",
-      "source_url": "https://pump.fun/coin/3aWqoxgCJmr8VBDM8sQpeyBUcsi16tgt2HepaHoebGEt",
-      "chain_label": "Solana",
-      "market": {
-        "price_usd": 2.156e-05,
-        "liquidity_usd": 0,
-        "volume_24h_usd": 13553194.85,
-        "marketcap_usd": 21569,
-        "change_24h": -40.16,
-        "buys_24h": 15060,
-        "sells_24h": 12164,
-        "dex_url": "https://dexscreener.com/solana/3c96beemanacewsxeaeqgcv8hauklmjc1khktgahqphz",
-        "pair_age_hours": 6.2,
-        "token_name": "Post-Quantum Meme",
-        "token_symbol": "PQM"
-      },
-      "score": 33,
-      "notes": [
-        "Kaufdruck 55%",
-        "Starker Preiseinbruch"
-      ],
-      "breakthrough": false
     }
   ],
   "settings": {
@@ -8686,10 +8564,10 @@
   },
   "stats": {
     "cmc_found": 69,
-    "Pump.fun_found": 64,
-    "BNB Meme_found": 58,
+    "Pump.fun_found": 63,
+    "BNB Meme_found": 73,
     "gecko_requests": 21,
-    "gecko_errors": 1,
-    "DexScreener_found": 39
+    "gecko_errors": 2,
+    "DexScreener_found": 41
   }
 }
