@@ -1,53 +1,13 @@
 {
-  "last_run": "2026-12-19T03:32:29.569338+00:00",
+  "last_run": "2026-12-19T04:21:01.606408+00:00",
   "watch": {
-    "polygon:0x1bf6634969eb3877759d31eefe60b974e57a8b28": {
-      "first_seen": "2026-12-18T04:15:49.395418+00:00",
-      "alerted": false
-    },
-    "base:0x6c83dd253f2f882b9884fd1ac3a7754ed6405de5": {
-      "first_seen": "2026-12-18T04:15:49.395418+00:00",
-      "alerted": false
-    },
-    "ethereum:0x0b57b7333c43fe900d17a81bddc67c88c825afd6": {
-      "first_seen": "2026-12-18T04:15:49.395418+00:00",
-      "alerted": true
-    },
-    "ethereum:0xa038a26bf960451b8ce75ec4c92013c6307f8e4e": {
-      "first_seen": "2026-12-18T04:15:49.395418+00:00",
-      "alerted": true
-    },
-    "solana:zbeu8aubtpcgcpbxt31liwfgbofdtpsbn7pkgwjpump": {
-      "first_seen": "2026-12-18T04:15:49.395418+00:00",
-      "alerted": true
-    },
-    "bsc:0xff0063425a603d4450405ce65c97b5f2fe6b5c74": {
-      "first_seen": "2026-12-18T04:15:49.395418+00:00",
-      "alerted": true
-    },
     "ethereum:0xfa8a6a57fc83e416cf45b04b7b92b4f48da9e7b8": {
       "first_seen": "2026-12-18T05:13:25.300154+00:00",
       "alerted": false
     },
-    "solana:s3ufnforbebgwnrfaqryvxo3aevtmtxgyvktgegpump": {
-      "first_seen": "2026-12-18T05:13:25.300154+00:00",
-      "alerted": true
-    },
     "solana:cz3lehsv5enhmwomezg5jucvnu7rrk52oxkkrm3tpump": {
       "first_seen": "2026-12-18T05:13:25.300154+00:00",
       "alerted": true
-    },
-    "solana:xcpabaxepo1ytym4rhimbhtkg6vfuajz42hvspepump": {
-      "first_seen": "2026-12-18T05:13:25.300154+00:00",
-      "alerted": false
-    },
-    "solana:fcurnhgymnlehemtvm1p3wvllz7pzejpa6ma7d2jpump": {
-      "first_seen": "2026-12-18T05:13:25.300154+00:00",
-      "alerted": true
-    },
-    "solana:r5qkjiwb1fkpg8msduxppunb9d9heqe4pzivt6qcunq": {
-      "first_seen": "2026-12-18T05:13:25.300154+00:00",
-      "alerted": false
     },
     "solana:9ybzctcrqlj2car9pamjvvbktcngf4hfc92cp2d4eele": {
       "first_seen": "2026-12-18T05:13:25.300154+00:00",
@@ -273,10 +233,6 @@
       "first_seen": "2026-12-18T12:40:26.177503+00:00",
       "alerted": false
     },
-    "solana:hyeu9oihogln6mkak819zyplhbh7oqsdusxqp3wxz442": {
-      "first_seen": "2026-12-18T12:40:26.177503+00:00",
-      "alerted": false
-    },
     "solana:ck9gn2bvmaxuhyo7txfspyt6yqw7cej1xbt1e6wfpump": {
       "first_seen": "2026-12-18T13:36:54.193846+00:00",
       "alerted": false
@@ -481,26 +437,6 @@
       "first_seen": "2026-12-18T22:25:55.891496+00:00",
       "alerted": false
     },
-    "solana:autqcaxu5c2mspa9jhsiqe13wvxadp7uyiah8brspump": {
-      "first_seen": "2026-12-18T22:25:55.891496+00:00",
-      "alerted": false
-    },
-    "solana:9lnazvfepup1vkqqvotwnmcrr9dxrvjqyxbxxsyumbra": {
-      "first_seen": "2026-12-18T22:25:55.891496+00:00",
-      "alerted": false
-    },
-    "solana:8yg19mfvsuiuvsv2qcieg6x5qrixec2fhl5gnosbpump": {
-      "first_seen": "2026-12-18T22:25:55.891496+00:00",
-      "alerted": false
-    },
-    "solana:en4hg5vuaf4fd5rzx8mfja39fyivrkgnanue3vckpump": {
-      "first_seen": "2026-12-18T22:25:55.891496+00:00",
-      "alerted": false
-    },
-    "solana:j4bpysiqggb5ibdnhprjsumhk4pxfwtlhzd4anipump": {
-      "first_seen": "2026-12-18T22:25:55.891496+00:00",
-      "alerted": false
-    },
     "solana:61zexsqwkqdbsbdjkpyya4ufhgvctdctazz34iyuf4a4": {
       "first_seen": "2026-12-18T23:00:23.164466+00:00",
       "alerted": false
@@ -521,179 +457,7 @@
       "first_seen": "2026-12-18T23:00:23.164466+00:00",
       "alerted": false
     },
-    "solana:hhdx9nizy1tnydphxepv1ggnj36up9dvt6w1vac32fq9": {
-      "first_seen": "2026-12-18T23:00:23.164466+00:00",
-      "alerted": false
-    },
-    "solana:e395vd2fd5i6ppwym3yayyq1eswm36wwfdgwtxsbynvx": {
-      "first_seen": "2026-12-18T23:00:23.164466+00:00",
-      "alerted": false
-    },
-    "solana:brq9lqtgskmfeksyubqtyb72ietnzlxenklwhavu5f9v": {
-      "first_seen": "2026-12-18T23:00:23.164466+00:00",
-      "alerted": false
-    },
-    "solana:337syeoakncdstxjkj5mu3yw9b14mp5rbp6z3z8cvxac": {
-      "first_seen": "2026-12-18T23:00:23.164466+00:00",
-      "alerted": false
-    },
-    "solana:4x5uyn9fgmzepnff9jqstman1kw2m8jegm2tlkkxpump": {
-      "first_seen": "2026-12-18T23:00:23.164466+00:00",
-      "alerted": false
-    },
-    "solana:j7rsdtksioijco2ojjmrwhazqasiqnztfu2rjslyeynp": {
-      "first_seen": "2026-12-18T23:00:23.164466+00:00",
-      "alerted": false
-    },
-    "solana:77f3isjphwvettszvv5c6svyvee58rgfbft6dveafhwg": {
-      "first_seen": "2026-12-18T23:00:23.164466+00:00",
-      "alerted": false
-    },
-    "bsc:0x685fe3380293755eba961a5ca180288a5838bbba": {
-      "first_seen": "2026-12-18T23:00:23.164466+00:00",
-      "alerted": false
-    },
-    "bsc:0x3206e3fb5de5563c27120813c5092cf949ef8292": {
-      "first_seen": "2026-12-18T23:00:23.164466+00:00",
-      "alerted": false
-    },
-    "bsc:0xb4a526a8005e107da243fed6e4a776ca37fa1495": {
-      "first_seen": "2026-12-18T23:00:23.164466+00:00",
-      "alerted": false
-    },
-    "bsc:0x98eed86616dd8b2a2b878d08fb6f6c7cad2e8015": {
-      "first_seen": "2026-12-18T23:00:23.164466+00:00",
-      "alerted": false
-    },
-    "bsc:0xc58b6809b3cd36ce01e872ede8c46d9edb117777": {
-      "first_seen": "2026-12-18T23:00:23.164466+00:00",
-      "alerted": false
-    },
-    "bsc:0x080229ba0582024276b9e86998ed5871f3e47d0e": {
-      "first_seen": "2026-12-18T23:00:23.164466+00:00",
-      "alerted": false
-    },
-    "bsc:0xbd04908a25c885281bcee799d58efb046b1ba7b5": {
-      "first_seen": "2026-12-18T23:00:23.164466+00:00",
-      "alerted": false
-    },
-    "bsc:0xc4e1168bb36944dc33e996a6bcbc78a4735fdb0f": {
-      "first_seen": "2026-12-18T23:00:23.164466+00:00",
-      "alerted": false
-    },
-    "bsc:0x424c10828f948e0e14b07bb78aa6d0a69bb3bd8b": {
-      "first_seen": "2026-12-18T23:00:23.164466+00:00",
-      "alerted": false
-    },
-    "bsc:0x62092ecafb0a0f0230330f961869c7ca799699a8": {
-      "first_seen": "2026-12-18T23:00:23.164466+00:00",
-      "alerted": false
-    },
-    "bsc:0x43b1852bee3df03b32f1a7f5cdd8e0e11b3a7777": {
-      "first_seen": "2026-12-18T23:00:23.164466+00:00",
-      "alerted": false
-    },
-    "bsc:0x793d26f9ebce9737804b52d385399b1b3bef31a9": {
-      "first_seen": "2026-12-18T23:00:23.164466+00:00",
-      "alerted": false
-    },
-    "bsc:0x37d87aeee8e5808e7cf75ba92f6f33fdb60fa228": {
-      "first_seen": "2026-12-18T23:00:23.164466+00:00",
-      "alerted": false
-    },
-    "bsc:0x2a72d363296e3e20efb8d61dd141e6d1cbfc21eb": {
-      "first_seen": "2026-12-18T23:00:23.164466+00:00",
-      "alerted": false
-    },
-    "bsc:0xb1e3a09b367d5ae4305a019a0244b444e6137777": {
-      "first_seen": "2026-12-18T23:00:23.164466+00:00",
-      "alerted": false
-    },
-    "bsc:0x39779fec17503f1c873be8a5d417e6cc820653bd": {
-      "first_seen": "2026-12-18T23:00:23.164466+00:00",
-      "alerted": false
-    },
-    "bsc:0x772f780a5081d6e2f66d0d6ef0f92f7347e028bf": {
-      "first_seen": "2026-12-18T23:00:23.164466+00:00",
-      "alerted": false
-    },
-    "bsc:0xea8ebe9932acb238e15cfb3e04d8f1c1748d5531": {
-      "first_seen": "2026-12-18T23:00:23.164466+00:00",
-      "alerted": false
-    },
-    "bsc:0x2267834e2b4e040dede0129411324e5f842528a4": {
-      "first_seen": "2026-12-18T23:00:23.164466+00:00",
-      "alerted": false
-    },
-    "bsc:0x71a283178597f4e6272ae26e2cb2638b85f67777": {
-      "first_seen": "2026-12-18T23:00:23.164466+00:00",
-      "alerted": false
-    },
-    "bsc:0xd12bc23302b1645434435ebf02034844e684cc24": {
-      "first_seen": "2026-12-18T23:00:23.164466+00:00",
-      "alerted": false
-    },
-    "bsc:0xecfa821ed6b15c2d1e822fe312f8459626a57777": {
-      "first_seen": "2026-12-18T23:00:23.164466+00:00",
-      "alerted": false
-    },
-    "bsc:0x45717b52d7112fe74f523845f72c2ac8ff929504": {
-      "first_seen": "2026-12-18T23:00:23.164466+00:00",
-      "alerted": false
-    },
-    "bsc:0x066f8e1c6d8bd7df68e25ae88174e7280a987777": {
-      "first_seen": "2026-12-18T23:00:23.164466+00:00",
-      "alerted": false
-    },
-    "bsc:0xac7ec62b755ce54349fabea8c8075fa19372a374": {
-      "first_seen": "2026-12-18T23:00:23.164466+00:00",
-      "alerted": false
-    },
-    "bsc:0xac1da9d32efcfee591d41570bfb2d62c72183b27": {
-      "first_seen": "2026-12-18T23:00:23.164466+00:00",
-      "alerted": false
-    },
-    "bsc:0xd8a27d15efff7f3866761c789ead2d5b6ce80c20": {
-      "first_seen": "2026-12-18T23:00:23.164466+00:00",
-      "alerted": false
-    },
-    "bsc:0x2d9ec7cd267dd4f594d1f1cf74981c262c21a9ae": {
-      "first_seen": "2026-12-18T23:00:23.164466+00:00",
-      "alerted": false
-    },
-    "bsc:0x17c7e0cb2a6531f4cbdbe9df1ef6ad9479e0130c": {
-      "first_seen": "2026-12-18T23:00:23.164466+00:00",
-      "alerted": false
-    },
-    "bsc:0x395d6e27fb54a7c8156d4be5aff8cded990607c6": {
-      "first_seen": "2026-12-18T23:00:23.164466+00:00",
-      "alerted": false
-    },
-    "bsc:0x66229430c71ed8266773cede54bb45fe27a98315": {
-      "first_seen": "2026-12-18T23:00:23.164466+00:00",
-      "alerted": false
-    },
-    "bsc:0xcc6cccf209d60690477fc2d09d1e83a836b37777": {
-      "first_seen": "2026-12-18T23:00:23.164466+00:00",
-      "alerted": false
-    },
-    "bsc:0x77bd7d8521da4655d3760db13707018af52c7777": {
-      "first_seen": "2026-12-18T23:00:23.164466+00:00",
-      "alerted": false
-    },
-    "bsc:0xd3eff07c6c5b2d8fbf80d8e2f441116db2db7777": {
-      "first_seen": "2026-12-18T23:00:23.164466+00:00",
-      "alerted": false
-    },
-    "solana:9hpvbbqceiyquubqjaguhu8qjz8bt9kgomabukrvpump": {
-      "first_seen": "2026-12-18T23:00:23.164466+00:00",
-      "alerted": false
-    },
     "solana:292dwopq5nsfcmhmsqq1gnuttxacvkxaeujpepu4pump": {
-      "first_seen": "2026-12-18T23:00:23.164466+00:00",
-      "alerted": false
-    },
-    "solana:gj9nwyspgbfwyuhdnrdytv8xxwwwjck3tlz9uldqpump": {
       "first_seen": "2026-12-18T23:00:23.164466+00:00",
       "alerted": false
     },
@@ -703,10 +467,6 @@
     },
     "solana:l1tb9wdy4etjrhtpnlcnq55qnelvmn2qstpjemqm7re": {
       "first_seen": "2026-12-18T23:00:23.164466+00:00",
-      "alerted": false
-    },
-    "solana:e5nkvmm2qqditub43mcxr1b7ssigmj4n37bxzclm94vf": {
-      "first_seen": "2026-12-18T23:41:27.495759+00:00",
       "alerted": false
     },
     "solana:ary2xcwrqxmgrdbw8mugxyjfkn156rgv6enn2vptpump": {
@@ -1835,6 +1595,142 @@
     },
     "solana:7acq9bghpct33twc6yaxlx5cfnqbbfachy9xkd7spump": {
       "first_seen": "2026-12-19T03:32:29.569338+00:00",
+      "alerted": false
+    },
+    "solana:baav1pfen1psc3cmqohtlwabcihhmgqvsn9gpyzkw9z8": {
+      "first_seen": "2026-12-19T04:21:01.606408+00:00",
+      "alerted": false
+    },
+    "bsc:0xecda8e2d26bc0d47504ae5a822f0484f7f11e859": {
+      "first_seen": "2026-12-19T04:21:01.606408+00:00",
+      "alerted": false
+    },
+    "bsc:0x929488e6d920737f3d9980c1de91da31e534d430": {
+      "first_seen": "2026-12-19T04:21:01.606408+00:00",
+      "alerted": false
+    },
+    "polygon:0x8e4d909e4ad9d9dfb9c101eb0923f1f739b89f12": {
+      "first_seen": "2026-12-19T04:21:01.606408+00:00",
+      "alerted": false
+    },
+    "solana:5kqi4kdq56h9ufhq14jxtmy189zpyxaydxcq4qhvdthw": {
+      "first_seen": "2026-12-19T04:21:01.606408+00:00",
+      "alerted": false
+    },
+    "solana:6camplpkewbig35xvcknvhzcaym81jtd5jxfqwub2n23": {
+      "first_seen": "2026-12-19T04:21:01.606408+00:00",
+      "alerted": false
+    },
+    "solana:2tqyge84tqjstmbl9uzpimydtjcqrrqgs9kte6wtyrpb": {
+      "first_seen": "2026-12-19T04:21:01.606408+00:00",
+      "alerted": false
+    },
+    "solana:hew9kmwjyw5p7rksbrdtcad6b8tko8fuwnecqmqdkmjf": {
+      "first_seen": "2026-12-19T04:21:01.606408+00:00",
+      "alerted": false
+    },
+    "solana:8j1rjyzn5s3zhfqm19mmy3pb7gw3cjj3cm6vxczgpump": {
+      "first_seen": "2026-12-19T04:21:01.606408+00:00",
+      "alerted": false
+    },
+    "solana:d6rexm4ecz4neeydsaxsmacx14hvutkheleda9egn3xe": {
+      "first_seen": "2026-12-19T04:21:01.606408+00:00",
+      "alerted": false
+    },
+    "bsc:0x80e788d39c51afaa1c06ce5f05d8967b9a4cf969": {
+      "first_seen": "2026-12-19T04:21:01.606408+00:00",
+      "alerted": false
+    },
+    "bsc:0xe64ac137e8bdaf1defca4cdba95b0b727b608dc2": {
+      "first_seen": "2026-12-19T04:21:01.606408+00:00",
+      "alerted": false
+    },
+    "bsc:0xec3739fc48a703f0bc72516f1a690e46223f7ff9": {
+      "first_seen": "2026-12-19T04:21:01.606408+00:00",
+      "alerted": false
+    },
+    "bsc:0xf159101aee811b2e9fe03e72b50eda8d6cc94be4": {
+      "first_seen": "2026-12-19T04:21:01.606408+00:00",
+      "alerted": false
+    },
+    "bsc:0x70d2af8d7c9dabc2d5b3f3c3ea308246ad1f34d7": {
+      "first_seen": "2026-12-19T04:21:01.606408+00:00",
+      "alerted": false
+    },
+    "bsc:0x7d6667feec724806caf25ac7cc221c8e141eb649": {
+      "first_seen": "2026-12-19T04:21:01.606408+00:00",
+      "alerted": false
+    },
+    "bsc:0x33e20fc591d3c800101129e3cbd4b315c24c7777": {
+      "first_seen": "2026-12-19T04:21:01.606408+00:00",
+      "alerted": false
+    },
+    "bsc:0x880a373adf13a2ea17eab3de04f73c20c66b7777": {
+      "first_seen": "2026-12-19T04:21:01.606408+00:00",
+      "alerted": false
+    },
+    "bsc:0xfc63fd808721d319e2eea70a65d232fc9c3ae5ba": {
+      "first_seen": "2026-12-19T04:21:01.606408+00:00",
+      "alerted": false
+    },
+    "bsc:0x3aba2d6c2f85c45b4a48c3b5ad99613a1a457af9": {
+      "first_seen": "2026-12-19T04:21:01.606408+00:00",
+      "alerted": false
+    },
+    "bsc:0xc1a55ee991f7d54b65567dbc2be6ce730bbe13cb": {
+      "first_seen": "2026-12-19T04:21:01.606408+00:00",
+      "alerted": false
+    },
+    "bsc:0xf9ce1d1252c8f9e596d9aa6663b46c7af6993805": {
+      "first_seen": "2026-12-19T04:21:01.606408+00:00",
+      "alerted": false
+    },
+    "bsc:0xca9019c2b8e206e8b1b9847f49e8adc6680d8994": {
+      "first_seen": "2026-12-19T04:21:01.606408+00:00",
+      "alerted": false
+    },
+    "bsc:0xc448946edf8cc59ab143ee54e61506a4f8427777": {
+      "first_seen": "2026-12-19T04:21:01.606408+00:00",
+      "alerted": false
+    },
+    "bsc:0xffbcf96c3e4fe48bebb84d7316b89c76bde0e5ba": {
+      "first_seen": "2026-12-19T04:21:01.606408+00:00",
+      "alerted": false
+    },
+    "solana:hetqefqmkgmv5qxnceysm89ujguo6n2f5wscfv6dpump": {
+      "first_seen": "2026-12-19T04:21:01.606408+00:00",
+      "alerted": false
+    },
+    "solana:41yhjmthexiwnsax4tvno4v8tct1xbd8ygxi67q6pump": {
+      "first_seen": "2026-12-19T04:21:01.606408+00:00",
+      "alerted": false
+    },
+    "solana:emz57unspentmedw3ncfcqfcbwjayvepfmx9d5nutor": {
+      "first_seen": "2026-12-19T04:21:01.606408+00:00",
+      "alerted": false
+    },
+    "solana:749z4iaub95wxls81h82jvx7fttbdc6i4exr27jcpump": {
+      "first_seen": "2026-12-19T04:21:01.606408+00:00",
+      "alerted": false
+    },
+    "solana:zgakjxln32emmrfzfvyrqo317ziuxjyaf1kcvsrpump": {
+      "first_seen": "2026-12-19T04:21:01.606408+00:00",
+      "alerted": false
+    },
+    "solana:62ko9prpcorfpygpe7gtrop7fzgqspen8ybjaygdpump": {
+      "first_seen": "2026-12-19T04:21:01.606408+00:00",
+      "alerted": false
+    },
+    "solana:8eum4fbsfqlkevyc1cmtque5jrnicsjwzcymwvmjpump": {
+      "first_seen": "2026-12-19T04:21:01.606408+00:00",
+      "alerted": false
+    },
+    "solana:7vyeg5w8vqhk9fnu6tzxvtfmsncfdiwkjvwfxb4fpump": {
+      "first_seen": "2026-12-19T04:21:01.606408+00:00",
+      "alerted": false
+    },
+    "bsc:0x6bbcaf6df66bf3d2103006f9cc97532b837e7777": {
+      "first_seen": "2026-12-19T04:21:01.606408+00:00",
       "alerted": false
     }
   },
